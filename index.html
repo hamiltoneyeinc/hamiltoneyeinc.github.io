@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
-  <meta name="description" content="Machine-checked lattice packing proofs, QArena quantum circuit certificates, DNA barcode libraries, and deterministic verification tooling built on a single CPU server.">
+  <meta name="description" content="Nine machine-checked open-science repositories built on one CPU server: #1 on ECDLP.ai secp256k1 point addition, 3 exact DNA minimizers, cake_lpr Ramsey &amp; lattice packing proofs, QArena quantum circuits, and DNA barcode libraries.">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts">
-  <meta property="og:description" content="Six reproducible open-science repositories built on one CPU server: cake_lpr lattice packing proofs, 13 accepted QArena quantum circuits (11 live #1 at 2026-11-27 21:45 ET), and 10/10 PNAS 2018 DNA barcode gains.">
+  <meta property="og:description" content="Nine reproducible open-science repositories with Zenodo DOIs: #1 on ECDLP.ai (-7.77% secp256k1 point add), 3 exact DNA minimizers, 293 cake_lpr proofs, QArena quantum circuits, and 10/10 PNAS 2018 DNA barcode gains.">
   <meta property="og:url" content="https://hamiltoneyeinc.github.io/">
   <meta property="og:image" content="https://hamiltoneyeinc.github.io/assets/qarena-profile-20261127.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +21,8 @@
       <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/" aria-current="page">Overview</a>
-        <a href="/posts/72-hours-verifier-gated-research/">Full Write-Up</a>
+        <a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/">Nov 28 Release</a>
+        <a href="/posts/72-hours-verifier-gated-research/">Nov 27 Write-Up</a>
         <a href="https://qarena.ai/u/christopherhamilton_r">QArena Profile</a>
         <a href="https://github.com/hamiltoneyeinc">GitHub</a>
       </nav>
@@ -37,6 +38,28 @@
       $0 billable cloud compute) under one rule: no model grades its own work. Every accepted result must pass
       an independent deterministic checker anyone can rerun locally.
     </p>
+
+    <!-- START_POST_secp256k1-dna-minimizers-ramsey-20261128 -->
+<div class="card featured-card">
+  <div class="meta-line">
+    <span class="badge badge-live">Published 2026-11-28</span> &middot;
+    Verified on local CPU server (0 GPUs, no paid cloud compute)
+  </div>
+  <h3>
+    <a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/">
+      New #1 on ECDLP.ai (&minus;7.77% secp256k1 point add), 3 exact DNA minimizers, and a cake_lpr Ramsey proof
+    </a>
+  </h3>
+  <p>
+    1,306-qubit hardened LFA2 secp256k1 point-addition circuit accepted at live #1 on ECDLP.ai (<code>sub_mx0xvhq1_j3kq2n</code>, score 1,083,444,540; 0/7.69M distinct local shots = 25/25 upstream 102,400-shot draws [2.56M] + 5.13M dual-verifier shots),
+    three single-strand DNA minimizer orders matching Kille's exact forward-scheme lower bound (gap 0) plus two dual-verified upper-bound witnesses improving pinned GreedyMini baselines, and a
+    <code>cake_lpr</code> + <code>kissat</code> verified 1-vertex non-extendability certificate for Cremer's 134-vertex R(6,8) graph.
+  </p>
+  <p style="margin-bottom:0;">
+    <strong><a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/">Read the full write-up &rarr;</a></strong>
+  </p>
+</div>
+<!-- END_POST_secp256k1-dna-minimizers-ramsey-20261128 -->
 
     <div class="card featured-card">
       <div class="meta-line">
@@ -61,16 +84,16 @@
 
     <div class="stats-grid">
       <div class="stat-box">
-        <div class="stat-num">11 live #1s</div>
+        <div class="stat-num">ECDLP.ai #1</div>
+        <div class="stat-label"><code>sub_mx0xvhq1_j3kq2n</code> (&minus;7.770%, 1,083,444,540; 2026-11-28 16:59 ET)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">293 proofs</div>
+        <div class="stat-label">212 main + 72 addendum + 8 R4 + 1 Ramsey <code>cake_lpr</code> LRAT proofs</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">11 QArena #1s</div>
         <div class="stat-label">13 accepted on QArena (all 13 entered #1; snapshot 2026-11-27 21:45 ET)</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">292 proofs</div>
-        <div class="stat-label">212 main + 72 addendum + 8 R4 <code>cake_lpr</code> LRAT proofs</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-num">10 / 10</div>
-        <div class="stat-label">DNA barcode libraries beating Hawkins et al. (PNAS 2018)</div>
       </div>
       <div class="stat-box">
         <div class="stat-num">$0 cloud</div>
@@ -78,10 +101,52 @@
       </div>
     </div>
 
-    <h2>Live Published Repositories (All 6 Verified with Zenodo DOIs)</h2>
+    <h2>Live Published Repositories (All 9 Verified with Zenodo DOIs)</h2>
 
     <div class="card">
-      <h3>1. Triangular-Grid Packing Coloring Proofs (<code>v1.0.0</code> + <code>v1.1.1</code> Addendum)</h3>
+      <h3>1. Hardened Low-Error secp256k1 Quantum Point-Addition Circuit (<code>v1.0.0</code>, ECDLP.ai #1)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/ecdlp-secp256k1-certs">ecdlp-secp256k1-certs</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24637256">DOI 10.5281/zenodo.24637256</a> &middot;
+        <a href="https://github.com/ecdlp-contest/ecdlp-point-add/commit/f2b22a43e97aaf9866217da127a5aa50b884d599">ECDLP.ai #1 Commit</a>
+      </p>
+      <p>
+        1,306-qubit hardened LFA2 secp256k1 point-addition circuit accepted at live #1 on ECDLP.ai (<code>sub_mx0xvhq1_j3kq2n</code>,
+        score <strong>1,083,444,540</strong>, &minus;7.770% vs. prior #1 1,174,723,120; commitment Draw 00 score 1,083,453,682).
+        Verified with 0 / 7,693,120 distinct local failures (25/25 upstream 102,400-shot draws = 2.56M + 5.13M dual C++17 verifier shots),
+        pristine unified diffs against Apache 2.0 upstream <code>zuiris</code> base, and archived Track B exact compiler note.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>2. Single-Strand DNA Minimizer Orders Meeting the Kille Lower Bound (<code>v1.0.0</code>)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/dna-minimizer-certs">dna-minimizer-certs</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24637268">DOI 10.5281/zenodo.24637268</a>
+      </p>
+      <p>
+        Five dual-verified single-strand native DNA (&sigma; = 4) k-mer minimizer orders: three exact optima attaining Kille et al.'s
+        (<em>Bioinformatics</em> 2025) forward-scheme lower bound with gap 0 (<code>(4,3,2)=616</code>, <code>(4,4,3)=7,024</code>,
+        <code>(4,5,2)=9,364</code>) plus two tighter upper-bound witnesses (<code>(4,5,4)=87,385</code> gap +1; <code>(4,6,5)=1,143,921</code>
+        gap +17) improving pinned reproduced GreedyMini baselines.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>3. Machine-Checked Ramsey R(6,8) One-Vertex Non-Extendability Proof (<code>ramsey-n134-ext-unsat-v1.0.0</code>)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.0.0/experiments/ramsey-n134-ext-unsat">verified-research (pinned tag)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24636966">DOI 10.5281/zenodo.24636966</a>
+      </p>
+      <p>
+        HOL4/CakeML <code>cake_lpr</code>-verified (<code>s VERIFIED UNSAT</code>) 59.30 MB canonical LRAT refutation plus independent
+        <code>kissat 4.0.4</code> cross-solve and polarity check proving Cremer's fixed 134-vertex R(6,8) graph (312,826 clauses)
+        admits no one-vertex extension preserving its existing edges (not an upper bound on R(6,8)).
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>4. Triangular-Grid Packing Coloring Proofs (<code>v1.0.0</code> + <code>v1.1.1</code> Addendum)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24570796">DOI 10.5281/zenodo.24570796</a> &middot;
@@ -97,7 +162,7 @@
     </div>
 
     <div class="card">
-      <h3>2. Hexagonal &amp; Triangular Lattice Packing Lower Bounds (<code>v1.0.1</code>)</h3>
+      <h3>5. Hexagonal &amp; Triangular Lattice Packing Lower Bounds (<code>v1.0.1</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24598975">DOI 10.5281/zenodo.24598975</a>
@@ -110,7 +175,7 @@
     </div>
 
     <div class="card">
-      <h3>3. Fault-Tolerant Reversible Arithmetic &amp; Coherent AES Oracles (<code>v1.0.1</code>)</h3>
+      <h3>6. Fault-Tolerant Reversible Arithmetic &amp; Coherent AES Oracles (<code>v1.0.1</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24598971">DOI 10.5281/zenodo.24598971</a> &middot;
@@ -125,7 +190,7 @@
     </div>
 
     <div class="card">
-      <h3>4. Lab-Constrained FREE-Divergence DNA Barcode Libraries (<code>v1.0.1</code>)</h3>
+      <h3>7. Lab-Constrained FREE-Divergence DNA Barcode Libraries (<code>v1.0.1</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24598974">DOI 10.5281/zenodo.24598974</a>
@@ -138,7 +203,7 @@
     </div>
 
     <div class="card">
-      <h3>5. Deterministic BN254 R1CS Output-Uniqueness Auditor (<code>v1.0.1</code>, Synthetic Z0 Suite)</h3>
+      <h3>8. Deterministic BN254 R1CS Output-Uniqueness Auditor (<code>v1.0.1</code>, Synthetic Z0 Suite)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/zk-r1cs-auditor">zk-r1cs-auditor</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24598985">DOI 10.5281/zenodo.24598985</a>

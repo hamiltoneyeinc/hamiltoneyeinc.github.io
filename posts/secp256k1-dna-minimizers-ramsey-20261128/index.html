@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hardened secp256k1 Point-Addition Circuit, Exact DNA Minimizers, and a cake_lpr Ramsey Proof — Christopher Hamilton, O.D.</title>
+  <meta name="description" content="A 1,306-qubit hardened secp256k1 point-addition circuit (-7.77% on ECDLP.ai), three single-strand DNA minimizer orders matching the Kille forward-scheme lower bound, and a cake_lpr + Kissat Ramsey non-extendability certificate.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/secp256k1-dna-minimizers-ramsey-20261128/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Hardened secp256k1 Point-Addition Circuit, Exact DNA Minimizers, and a cake_lpr Ramsey Proof">
+  <meta property="og:description" content="Three independently verified open-science releases from one local CPU server: -7.77% on ECDLP.ai secp256k1 point addition (0/7.69M shots), 3 exact Kille-bound DNA minimizers, and a cake_lpr + Kissat R(6,8) non-extendability certificate.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/secp256k1-dna-minimizers-ramsey-20261128/">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/" aria-current="page">Latest Release</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <h1>Hardened secp256k1 Point Addition, Exact DNA Minimizers, and a Machine-Checked Ramsey Certificate</h1>
+      <p class="meta-line">
+        Christopher Hamilton, O.D. &middot; Independent Researcher &middot; November 28, 2026
+      </p>
+
+      <p>
+        Three machine-checked open-science results whose verification and search ran on a single local CPU workstation
+        (hard-capped 8 E-core isolated offline KVM slice, 0 GPUs, no paid cloud compute), with cloud-hosted AI models
+        assisting code generation, independent verifier authoring, and drafting: no model grades its own output, and every
+        claim rests on deterministic checkers anyone can rerun locally.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Scope &amp; review disclosure:</strong> None of this work has undergone formal academic peer review.
+          Cloud-hosted AI models (Gemini 4 Neon, OpenAI Codex/GPT-6.2, and Claude Opus 5.5) assisted with search, compiler
+          passes, clean-room verifiers, and drafting; I select all problems, invariants, and stop gates and take full
+          responsibility for every claim. The secp256k1 circuit optimizes a single mixed affine point-addition primitive
+          (logical qubits only, approximate low-error on uniform random inputs, no implication for current ECDSA security).
+        </p>
+      </div>
+
+      <h2>1. Low-Error Reversible secp256k1 Point-Addition Circuit (ECDLP.ai)</h2>
+      <p>
+        Porting <code>zuiris</code>'s 124-tick <code>LFA2</code>/<code>Q62</code>/chained-row square architecture
+        (<code>Layr-Labs/ecdsafail-challenge@b4f4db0a76</code>) onto unmodified upstream
+        <code>ecdlp-contest/ecdlp-point-add@534e0baa4355</code>, extending to 138 ticks, and applying <code>@gnuchev</code>'s
+        low-error hardening and 25-draw validation methodology closes four sparse-error classes (50M-walk training census,
+        exact rail seams <code>LFQ_RW=0</code>, exact square carry chains <code>G0..G18</code> to column 258, 44-bit borrow
+        guards), disables all 12 SHA3-bound and empirical tables, strips the inherited 96-op <code>TAIL_NONCE</code> tail,
+        and runs dynamic exact post-passes. Most of the &minus;7.769% margin comes from porting <code>zuiris</code>'s
+        1,227q &times; 721,696T base; our low-error hardening adds +79 qubits and +107,901 Draw-0 <code>CCX+CCZ</code> (+14.95%).
+      </p>
+      <ul>
+        <li><strong>Official live #1 on ECDLP.ai (2026-11-28 21:59 UTC):</strong> Accepted by the trusted worker on a fresh private 102,400-shot seed as <code>sub_mx0xvhq1_j3kq2n</code> (merged to <code>ecdlp-contest/ecdlp-point-add</code> commit <code>f2b22a43</code>) at <strong>1,306 peak logical qubits &times; 829,590 avg <code>CCX+CCZ</code> = 1,083,444,540</strong> (<strong>&minus;91,278,580 / &minus;7.770%</strong> below prior #1 <code>@gnuchev</code> at 1,174,723,120).</li>
+        <li><strong>Commitment-only Draw 00 metrics (least favorable of 25 local draws):</strong> <strong>1,306 peak logical qubits</strong> (&minus;54 vs. 1,360), 2,015 classical bits, 12,756,958 emitted ops, and <strong>829,597.153</strong> average executed <code>CCX+CCZ</code> gates (rounded 829,597; serial depth equals count on each seed, while the ECDLP.ai API displays trusted-worker count 829,590 alongside submitted Draw-00 depth 829,597) &rarr; score <strong>1,083,453,682</strong> (<strong>&minus;91,269,438 / &minus;7.769%</strong> below <code>@gnuchev</code>, <code>sub_mvhtk0hd_3ka8qy</code>).</li>
+        <li><strong>Verification:</strong> Local unmodified upstream <code>eval_circuit</code> across 25 fixed seeds (2,560,000 shots, 0/0/0; 25-draw mean 829,592.570, stdev 3.181, min 829,582.500 on <code>draw_15</code> bit-for-bit replayed under <code>env -i</code>, score from rounded mean 1,083,448,458, &minus;7.770%) plus 5,133,120 shots across two clean-room C++17 verifiers (<code>ecdsa_v1</code>: 2,569,024; blind <code>ecdsa_v2</code>: 2,560,000; sampled equivalence: 4,096) totaling <strong>0 / 7,693,120</strong> distinct-input local failures across 3 disjoint SHAKE256 domains (95% Clopper-Pearson UB &le; 3.90&times;10<sup>&minus;7</sup>/shot) and 0 / 2,048 output disagreements vs. <code>@gnuchev</code>; 1 clean <code>env -i</code> Cargo build + 3 independent <code>env -i</code> runs reproduce <code>ops.bin</code> SHA-256 <code>620f32334ba86293...6910579</code>.</li>
+        <li><strong>Corrected 100M dual-schedule holdouts &amp; hybrid model:</strong> Matching <code>leapfrog.rs::t0_m_on</code>'s 12-bit tick-0 compare yields <strong>0 / 100M</strong> overflows on <code>Q62_DIV (0..126)</code> (0 unparked; 95% UB &le; 3.00&times;10<sup>&minus;8</sup>) and <strong>2 / 100M</strong> overflows on <code>Q62_MUL (36..126)</code> (tick 64: 1, tick 70: 1; 0 unparked; 95% CI [2.42&times;10<sup>&minus;9</sup>, 7.22&times;10<sup>&minus;8</sup>], 95% UB &le; 6.30&times;10<sup>&minus;8</sup>). Combining both walks with the analytical non-walk model (~9.2&times;10<sup>&minus;9</sup>/shot) gives a hybrid point estimate of <strong>~2.9&times;10<sup>&minus;8</sup>/shot</strong> (~0.3%/draw) and companion upper bound <strong>~1.0&times;10<sup>&minus;7</sup>&ndash;1.1&times;10<sup>&minus;7</sup>/shot</strong> (~1.1%/draw); we do not claim a &gt;10&times; error reduction over <code>@gnuchev</code>'s modeled ~1.2&times;10<sup>&minus;7</sup>/shot (1.2%/draw).</li>
+        <li><strong>Track B honesty note:</strong> A zero-measurement exact compiler overlay on pristine <code>b4f4db0a76</code> (reproducible via our +82/&minus;2 <code>mod.rs</code> patch + 4 original files; SHA-256 <code>917aa76c...ccb48c</code>) cuts &minus;26.000 <code>CCX+CCZ</code> (&minus;31,902 unbiased rounded Q&times;T) and &minus;1,408,260 total emitted ops (&minus;1,408,234 non-Toffoli/Clifford ops) with identical 101/64/0 errors over 50,176 unbiased shots (12/11/0 in offline KVM without nonce grinding), and is explicitly <em>not</em> submitted to <code>ecdsa.fail</code>.</li>
+      </ul>
+      <p class="meta-line">
+        Repo: <a href="https://github.com/hamiltoneyeinc/ecdlp-secp256k1-certs">ecdlp-secp256k1-certs</a> &middot;
+        Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.24637256">10.5281/zenodo.24637256</a> &middot; ECDLP.ai receipt: <a href="https://github.com/ecdlp-contest/ecdlp-point-add/commit/f2b22a43e97aaf9866217da127a5aa50b884d599">Verified ECDLP.ai #1 acceptance commit</a> (Official #1 score 1,083,444,540, sub_mx0xvhq1_j3kq2n)
+      </p>
+
+      <h2>2. Five Dual-Verified Single-Strand DNA Minimizer Orders (&sigma; = 4)</h2>
+      <p>
+        Under single-strand, non-canonical uniform i.i.d. DNA sequences (<code>k = 1 mod w</code>) and leftmost tie-breaking,
+        three explicit linear-order minimizers attain the exact Kille et al. (<em>Bioinformatics</em> 2025) forward-scheme
+        lower bound with gap 0 (hence optimal among all forward sampling schemes and all (4<sup>k</sup>)! minimizers for
+        those parameters), while two larger dual-verified upper-bound witnesses (optimality open) strictly improve pinned
+        reproduced <code>OrensteinLab/Minimizers</code> (<code>GreedyMini</code>) baselines:
+      </p>
+      <ul>
+        <li><strong>(4, 3, 2):</strong> <strong>616 / 1,024</strong> (77/128, gap 0, exact forward optimum; baseline 624; Kille et al. archived an ILP forward scheme at 77/128)</li>
+        <li><strong>(4, 4, 3):</strong> <strong>7,024 / 16,384</strong> (439/1,024, gap 0, exact forward optimum; baseline 7,162)</li>
+        <li><strong>(4, 5, 2):</strong> <strong>9,364 / 16,384</strong> (2,341/4,096, gap 0, exact forward optimum; baseline 9,408; Kille et al. archived an ILP forward scheme at 2,341/4,096)</li>
+        <li><strong>(4, 5, 4):</strong> <strong>87,385 / 262,144</strong> (gap +1 above 87,384, upper-bound witness; &minus;614 vs. 87,999; 29,119/29,120 pure 9-cycles tight; sole excess cycle <code>AAAGAGAAG</code>)</li>
+        <li><strong>(4, 6, 5):</strong> <strong>1,143,921 / 4,194,304</strong> (gap +17 above 1,143,904, upper-bound witness; &minus;9,831 vs. 1,153,752)</li>
+      </ul>
+      <p>
+        All five rank arrays pass two independent exhaustive verifiers (direct cyclic-context enumeration and blind de Bruijn
+        walk identity) strictly enforcing <code>mode == "minimizer"</code> (with a negative regression test rejecting the
+        non-minimizer forward scheme <code>f'(s) = 1 - f(reverse(s))</code> at score 616) and fail bit-plane product
+        factorization across all 24 alphabet-to-bit-pair encodings.
+      </p>
+      <p class="meta-line">
+        Repo: <a href="https://github.com/hamiltoneyeinc/dna-minimizer-certs">dna-minimizer-certs</a> &middot;
+        Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.24637268">10.5281/zenodo.24637268</a>
+      </p>
+
+      <h2>3. Machine-Checked Ramsey R(6,8) Non-Extendability Certificate</h2>
+      <p>
+        Encoding exact one-vertex extendability of Fritz Cremer's fixed 134-vertex R(6,8) &ge; 135 graph
+        (<code>arXiv:2610.12122</code>, CC-BY-4.0, 3,913 red edges) yields 134 variables and 312,826 clauses (57,919 red K<sub>5</sub>
+        + 254,907 blue K<sub>7</sub>), cross-checked for exact canonical clause-multiset equality by independent C++ and Python
+        encoders on both the 134-vertex target and the 133-vertex SAT positive control (291,611 clauses). <code>CaDiCaL 3.1.0</code>
+        emitted the canonical 59.30 MB LRAT proof <code>n134_ext.lrat</code> (15.6 MB compressed, SHA-256 <code>65d61425...b961636</code>),
+        which HOL4/CakeML <code>cake_lpr</code> verified as <code>s VERIFIED UNSAT</code> while rejecting both the wrong-CNF pair
+        <code>(n133_control.cnf, n134_ext.lrat)</code> and a 1-byte corrupted proof. Independent cross-solving with
+        <code>kissat 4.0.4</code> confirms <code>n134_ext.cnf</code> UNSAT (<code>rc=20</code>) and <code>n133_control.cnf</code> SAT
+        (<code>rc=10</code>), with its decoded one-vertex extension of the 133-vertex graph verified end-to-end under both <code>ramsey_v1</code> and blind
+        <code>ramsey_v2</code>. This proves Cremer's fixed 134-vertex coloring admits no one-vertex extension preserving its
+        existing edges; it is not an upper bound on R(6,8).
+      </p>
+      <p class="meta-line">
+        Archive: <a href="https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/ramsey-n134-ext-unsat">verified-research/experiments/ramsey-n134-ext-unsat</a>
+        (<a href="https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.0.0/experiments/ramsey-n134-ext-unsat">pinned tag <code>ramsey-n134-ext-unsat-v1.0.0</code></a>) &middot;
+        Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.24636966">10.5281/zenodo.24636966</a>
+      </p>
+
+      <h2 id="honesty-ledger">4. Honesty Ledger &amp; Stopped Tracks</h2>
+      <ul>
+        <li><strong>Track B (<code>ecdsa.fail</code> 9,024-shot Fiat-Shamir track &mdash; not submitted):</strong> Our zero-measurement exact compiler overlay on pristine <code>b4f4db0a76</code> cuts &minus;26.000 <code>CCX+CCZ</code> (&minus;31,902 unbiased rounded Q&times;T) and &minus;1,408,260 total ops with identical 101/64/0 unbiased errors over 50,176 shots (12/11/0 in offline KVM without nonce grinding). Archived strictly as a compiler research note and explicitly withheld from <code>ecdsa.fail</code> under our zero-nonce-grinding policy.</li>
+        <li><strong>Superseded Track A fallback (<code>opt1</code> on <code>@gnuchev</code>'s <code>e &le; 3</code> base):</strong> Reached 1,353q &times; 864,512 = 1,169,684,736 (&minus;0.429%, 102,400 shots 0/0/0); retained as a diagnostic only and superseded by the 1,306q <code>LFA2</code> circuit.</li>
+        <li><strong>Paused Ramsey searches:</strong> Local-search probes on R(6,8) at 135 vertices (81 red-K<sub>6</sub> / 0 blue-K<sub>8</sub> conflicts), R(5,6) at 59 vertices (48 conflicts), R(3,3,3,3) at 51 vertices (41 conflicts), and structured orbit sweeps were cleanly paused to focus compute on the verified certificates above.</li>
+        <li><strong>DNA non-claims &amp; refuted conjecture:</strong> Self-product bit-plane lift gaps for <code>w &ge; 3</code> (+2, +66, +848) are empirical simulated-annealing bounds, not impossibility proofs; exact optimality applies only to single-strand non-canonical (4,3,2), (4,4,3), and (4,5,2), while (4,5,4) and (4,6,5) remain dual-verified upper-bound witnesses.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    Contact for bug reports, verifier issues, missed prior work, or reproductions:
+    <a href="mailto:christopherhamiltonresearch@gmail.com">christopherhamiltonresearch@gmail.com</a>
+  </footer>
+</body>
+</html>
