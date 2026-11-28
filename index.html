@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
+  <meta name="description" content="Machine-checked lattice packing proofs, QArena quantum circuit certificates, DNA barcode libraries, and deterministic verification tooling built on a single CPU server.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts">
+  <meta property="og:description" content="Six reproducible open-science repositories built on one CPU server: cake_lpr lattice packing proofs, 13 accepted QArena quantum circuits (11 live #1 at 2026-11-27 21:45 ET), and 10/10 PNAS 2018 DNA barcode gains.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/assets/qarena-profile-20261127.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/" aria-current="page">Overview</a>
+        <a href="/posts/72-hours-verifier-gated-research/">Full Write-Up</a>
+        <a href="https://qarena.ai/u/christopherhamilton_r">QArena Profile</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Verifier-Gated Research &amp; Machine-Checked Artifacts</h1>
+    <p class="lead">
+      I am Christopher Hamilton, O.D., a practicing optometrist and independent researcher publishing through
+      <a href="https://github.com/hamiltoneyeinc">github.com/hamiltoneyeinc</a>. I use a multi-model workflow
+      (Claude, OpenAI Codex/GPT-6.2, and Gemini 4 Neon) on one local CPU server (8 E-core isolated slice, 0 GPUs,
+      $0 billable cloud compute) under one rule: no model grades its own work. Every accepted result must pass
+      an independent deterministic checker anyone can rerun locally.
+    </p>
+
+    <div class="card featured-card">
+      <div class="meta-line">
+        <span class="badge badge-live">Published 2026-11-27</span> &middot;
+        Snapshot verified 2026-11-27 21:45 ET
+      </div>
+      <h3>
+        <a href="/posts/72-hours-verifier-gated-research/">
+          Six reproducible results from a verifier-gated multi-model workflow on one CPU server
+        </a>
+      </h3>
+      <p>
+        Full technical write-up covering all 6 published repositories and Zenodo archives, live QArena receipts
+        (13 accepted submissions; 11 holding live #1 and 2 tied on Toffoli count at #2 as of 2026-11-27 21:45 ET),
+        exact 1-command reproduction instructions, stopped and killed tracks, and pending work (arXiv, IACR ePrint,
+        bioRxiv, and SAT-SYNTH-BENCH).
+      </p>
+      <p style="margin-bottom:0;">
+        <strong><a href="/posts/72-hours-verifier-gated-research/">Read the full post &rarr;</a></strong>
+      </p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="stat-num">11 live #1s</div>
+        <div class="stat-label">13 accepted on QArena (all 13 entered #1; snapshot 2026-11-27 21:45 ET)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">292 proofs</div>
+        <div class="stat-label">212 main + 72 addendum + 8 R4 <code>cake_lpr</code> LRAT proofs</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">10 / 10</div>
+        <div class="stat-label">DNA barcode libraries beating Hawkins et al. (PNAS 2018)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">$0 cloud</div>
+        <div class="stat-label">Single local CPU box (8 E-core isolated slice, 0 GPUs)</div>
+      </div>
+    </div>
+
+    <h2>Live Published Repositories (All 6 Verified with Zenodo DOIs)</h2>
+
+    <div class="card">
+      <h3>1. Triangular-Grid Packing Coloring Proofs (<code>v1.0.0</code> + <code>v1.1.1</code> Addendum)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24570796">DOI 10.5281/zenodo.24570796</a> &middot;
+        <a href="https://github.com/hamiltoneyeinc/packing-c1-addendum">packing-c1-addendum</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24598982">DOI 10.5281/zenodo.24598982</a>
+      </p>
+      <p>
+        Tightens the (2,3)-packing chromatic number of the infinite triangular grid from [14, 24] to <strong>[15, 21]</strong>,
+        establishes <strong>[13, 18]</strong> for 2-quasi-packing colorings (lowering the upper bound from 33 published / 25 uncertified to 18
+        with a 164-leaf <code>cake_lpr</code> lower bound of 13), certifies the exact finite-ball sequence 1, 3, 6, 8, 9, 10, 11, 12
+        for r = 0..7, and adds a symmetry-free 72-leaf <code>cake_lpr</code> proof of B<sub>5</sub>(k=9) plus wrong-origin-pin negative controls.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>2. Hexagonal &amp; Triangular Lattice Packing Lower Bounds (<code>v1.0.1</code>)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24598975">DOI 10.5281/zenodo.24598975</a>
+      </p>
+      <p>
+        Eight compact binary LRAT proofs (verified by <code>cake_lpr</code> in 0.06 s total) paired with a finite single common-ball
+        exact rational argument certifying <strong>11</strong> (d, n)-packing lower bounds exceeding both Gastineau&ndash;Kheddouci&ndash;Togni (2015)
+        and Kor&zcaron;e&ndash;Vesel (2018), including H(4,2) &ge; 70 and T(2,2) &ge; 133.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>3. Fault-Tolerant Reversible Arithmetic &amp; Coherent AES Oracles (<code>v1.0.1</code>)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24598971">DOI 10.5281/zenodo.24598971</a> &middot;
+        <a href="https://qarena.ai/u/christopherhamilton_r">Live QArena Profile</a>
+      </p>
+      <p>
+        18 exact QArena circuits dual-verified offline (<code>V1 == blind V2</code>, 50 tamper tests, 38.35M FIPS-197 gate updates):
+        13 accepted on QArena as of 2026-11-27 21:45 ET (all 13 entered #1; 11 hold live #1 across AES-128/192/256,
+        a 4/4 Reed&ndash;Solomon locator sweep, and integer square root; 2 tied on Toffoli count at #2; 5 skipped before upload).
+        QArena's automated account <code>qarena_auto_research</code> built on <code>aes#14</code> in four follow-ups (<code>aes#17</code>&ndash;<code>#20</code>).
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>4. Lab-Constrained FREE-Divergence DNA Barcode Libraries (<code>v1.0.1</code>)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24598974">DOI 10.5281/zenodo.24598974</a>
+      </p>
+      <p>
+        Strict capacity improvements across <strong>10 of 10</strong> parameter pairs (n = 6..10, e &isin; {1, 2}) vs. Hawkins et al.
+        (<em>PNAS</em> 2018, PMID 29925596), obeying all four biochemical filters and verified with 0 decode-sphere overlaps
+        across up to all 4<sup>10</sup> = 1,048,576 DNA strings in ~6 seconds with zero external dependencies.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>5. Deterministic BN254 R1CS Output-Uniqueness Auditor (<code>v1.0.1</code>, Synthetic Z0 Suite)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/zk-r1cs-auditor">zk-r1cs-auditor</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24598985">DOI 10.5281/zenodo.24598985</a>
+      </p>
+      <p>
+        Deterministic Z3 <code>QF_NIA</code> output-uniqueness auditor paired with a zero-shared-code blind R1CS witness-pair verifier
+        for binary iden3 R1CS over BN254. Synthetic suite only: catches 3/3 planted under-constrained bugs, proves 3/3 controls
+        <code>SOUND_UNSAT</code> (0 false positives), and rejects a tampered witness.
+      </p>
+    </div>
+
+    <h2>Pending &amp; In-Progress Work</h2>
+    <ul>
+      <li><span class="badge badge-pending">Pending</span> <strong>arXiv <code>math.CO</code>:</strong> Triangular-grid packing manuscript awaiting endorsement (<code>4DKXSS</code>); R4 companion prepared.</li>
+      <li><span class="badge badge-pending">Under review</span> <strong>IACR ePrint:</strong> Coherent AES-128/192/256 &amp; reversible arithmetic manuscript submission <code>xxxx/113581</code> (submitted Nov 27).</li>
+      <li><span class="badge badge-pending">Pre-upload</span> <strong>bioRxiv:</strong> DNA barcode manuscript package ready for portal upload.</li>
+      <li><span class="badge badge-pending">Paused 173/216</span> <strong>Experiment B (<code>SAT-SYNTH-BENCH</code>):</strong> Locally frozen (not externally preregistered) 216-call multi-model SAT-encoding study; paused on a Claude Fable 5.2 rate limit as of 2026-11-27 21:45 ET with 60 held-out instances still locked and zero results yet.</li>
+    </ul>
+
+    <div class="callout">
+      <p>
+        <strong>Disclosure &amp; Licenses:</strong> None of this work has undergone formal academic peer review; model audits are internal
+        adversarial checks, not peer review. AI models assisted code generation, verification scripts, and drafting this site; I choose
+        problems, invariants, stop/kill gates, and take responsibility for every claim. Original code is MIT; original proofs, data, and
+        manuscripts are CC-BY-4.0; archived QArena incumbents keep their original licenses per each repository's <code>NOTICE</code>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    Contact for bug reports, verifier issues, missed prior work, or reproductions:
+    <a href="mailto:christopherhamiltonresearch@gmail.com">christopherhamiltonresearch@gmail.com</a>
+  </footer>
+</body>
+</html>

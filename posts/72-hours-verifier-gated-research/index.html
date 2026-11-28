@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Six reproducible results from a verifier-gated multi-model workflow on one CPU server — Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Machine-checked cake_lpr packing coloring bounds, 13 accepted QArena quantum circuits (11 live #1 at 2026-11-27 21:45 ET), 10/10 PNAS 2018 DNA barcode gains, killed tracks, and pending work.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/72-hours-verifier-gated-research/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Six reproducible results from a verifier-gated multi-model workflow on one CPU server">
+  <meta property="og:description" content="cake_lpr lattice packing proofs, 13 accepted QArena quantum circuits (11 live #1 at 2026-11-27 21:45 ET), 10/10 PNAS 2018 DNA barcode gains, killed tracks, and 1-command verifiers.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/72-hours-verifier-gated-research/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/assets/qarena-profile-20261127.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/72-hours-verifier-gated-research/" aria-current="page">Full Write-Up</a>
+        <a href="https://qarena.ai/u/christopherhamilton_r">QArena Profile</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <article>
+      <h1>Six reproducible results from a verifier-gated multi-model workflow on one CPU server</h1>
+      <p class="meta-line">
+        Christopher Hamilton, O.D. &middot; Independent Researcher &middot; Published 2026-11-27 &middot;
+        Live standings snapshot: <strong>2026-11-27 21:45 ET</strong>
+      </p>
+
+      <p>
+        As of <strong>2026-11-27 21:45 ET</strong>, <a href="https://qarena.ai/u/christopherhamilton_r">QArena's</a>
+        server-side verifier has accepted 13 of my quantum circuit submissions. All 13 entered at #1 upon acceptance;
+        11 still hold live #1 and two are ranked #2 while tied on Toffoli count after same-day follow-ups. QArena's
+        automated account <code>qarena_auto_research</code> formally credited one of those circuits (<code>aes#14</code>)
+        in four follow-up submissions (<code>aes#17</code> through <code>aes#20</code>).
+      </p>
+      <p>
+        Over the same 72-hour window, I archived <code>cake_lpr</code>-checked binary LRAT proofs on Zenodo tightening
+        published packing-coloring bounds on the infinite triangular and hexagonal lattices, published 10 DNA sequencing
+        barcode libraries that strictly improve all 10 comparable libraries from Hawkins et al. (<em>PNAS</em> 2018),
+        and released a synthetic-suite zero-knowledge R1CS output-uniqueness auditor.
+      </p>
+      <p>
+        Everything ran on a single local CPU server (a hard-capped 8 E-core isolated Linux/KVM slice, 0 GPUs, $0 billable
+        cloud compute). The workflow uses three model families (Claude, OpenAI Codex/GPT-6.2, and Gemini 4 Neon) under
+        one strict rule: no model is allowed to grade its own work. A result counts only when an independent deterministic
+        checker accepts it. Every checker is public so you can rerun it yourself.
+      </p>
+
+      <div class="callout">
+        <p>
+          <strong>Identity &amp; review disclosure:</strong> I am Christopher Hamilton, O.D., a practicing optometrist
+          and independent researcher publishing these research repositories through the GitHub account
+          <a href="https://github.com/hamiltoneyeinc">hamiltoneyeinc</a>. None of this work has undergone formal
+          academic peer review; the multi-model checks described below are internal adversarial audits, not peer review.
+          Models also assisted in drafting and fact-checking this write-up. I am accountable for every claim here.
+        </p>
+      </div>
+
+      <h2>1. Live verifiable results</h2>
+
+      <h3>A. Packing colorings of the triangular and hexagonal lattices</h3>
+      <p>
+        In a packing coloring, vertices sharing color <em>i</em> must lie at pairwise graph distance strictly greater
+        than a threshold <em>s<sub>i</sub></em>. The packing chromatic number is the smallest number of colors needed to
+        partition the entire infinite lattice.
+      </p>
+      <p class="meta-line">
+        Main archive: <a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs v1.0.0</a>
+        &middot; DOI <a href="https://doi.org/10.5281/zenodo.24570796">10.5281/zenodo.24570796</a> (8.41 GB, 212 <code>cake_lpr</code> LRAT proofs, 22.6 CPU-hours)
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Quantity on infinite triangular grid T</th>
+              <th>Prior literature</th>
+              <th>Verified result</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>(2,3)-packing chromatic number &chi;<sup>2,3</sup><sub>&rho;</sub>(T)</td>
+              <td>[14, 24] (Kor&zcaron;e, Marku&scaron; &amp; Vesel, 2019)</td>
+              <td><strong>15 &le; &chi; &le; 21</strong></td>
+            </tr>
+            <tr>
+              <td>2-quasi-packing &chi;<sub>S<sub>2</sub></sub>(T), S<sub>2</sub> = (1, 1, 2, 3, 4, &hellip;)</td>
+              <td>&le; 33 published (Grochowski &amp; Junosza-Szaniawski, 2025); 25 uncertified (Han, Zheng &amp; Zhang, 2025)</td>
+              <td><strong>[13, 18]</strong></td>
+            </tr>
+            <tr>
+              <td>Exact finite-ball sequence &chi;<sub>S<sub>2</sub></sub>(B<sub>r</sub><sup>T</sup>(0)), r = 0..7</td>
+              <td>&mdash;</td>
+              <td><strong>1, 3, 6, 8, 9, 10, 11, 12</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li><strong>Lower bound &ge; 15 for (2,3)-packing:</strong> Five explicit diameter-bounded tiles, a symmetry-breaking-free 294-variable / 3,518-clause SAT refutation (24 KB binary LRAT checked by <code>cake_lpr</code>), and exact rational double-counting on B<sub>5403</sub> with zero periodicity assumptions.</li>
+        <li><strong>Upper bound &le; 21 for (2,3)-packing:</strong> An explicit periodic coloring on a 14 &times; 28 torus (392 vertices), checked across 22,236 directed offsets by two independent infinite-lift verifiers.</li>
+        <li><strong>Upper bound &le; 18 and lower bound &ge; 13 for 2-quasi-packing:</strong> An explicit periodic coloring on a 24 &times; 48 torus (1,152 vertices, checked across 53,652 offsets) paired with an independent 164-leaf cube-and-conquer <code>cake_lpr</code> proof (plus 71 KB cover proof). For context: on November 27, Han, Zheng &amp; Zhang revised their reported uncertified lower bound from 14 to 13 in Zenodo record <a href="https://doi.org/10.5281/zenodo.24142929">10.5281/zenodo.24142929</a>, noting that it supplies no proof certificates. Our [13, 18] interval rests solely on our independently checked lower-bound certificate and checked periodic coloring.</li>
+        <li><strong>Exact finite-ball sequence:</strong> Certifies &chi;<sub>S<sub>2</sub></sub>(B<sub>r</sub><sup>T</sup>(0)) = 1, 3, 6, 8, 9, 10, 11, 12 for r = 0..7 (B<sub>7</sub> via a 37-leaf <code>cake_lpr</code> proof and 17.4 KB cover proof).</li>
+      </ul>
+
+      <p>
+        <strong>Symmetry-free addendum</strong>
+        (<a href="https://github.com/hamiltoneyeinc/packing-c1-addendum">packing-c1-addendum v1.1.1</a> &middot;
+        DOI <a href="https://doi.org/10.5281/zenodo.24598982">10.5281/zenodo.24598982</a>):
+        Provides a complete symmetry-free, dominance-free, auxiliary-variable-free <code>cake_lpr</code> proof of
+        B<sub>5</sub>(k=9) (72/72 leaves + cover tautology, 1.669 GB binary LRAT, 92.75 s summed checker wall time / 42.45 s
+        parallel on 8 cores) under S<sub>2</sub> = (1, 1, 2, 3, 4, &hellip;) (s<sub>i</sub> = max(1, i &minus; 1)),
+        wrong-origin-pin negative controls on B<sub>2</sub>&ndash;B<sub>4</sub> showing how arbitrary pinning on non-vertex-transitive
+        finite balls produces spurious UNSAT bounds, 100% clause provenance on all 32,190 clauses of B<sub>7</sub>(k=11),
+        and a SAT CLI witness-printing interoperability note on CaDiCaL 3.1.0's default <code>--modelalllits=false</code>
+        (which has zero effect on UNSAT LRAT proof soundness).
+      </p>
+
+      <p>
+        <strong>Hexagonal and triangular companion bounds</strong>
+        (<a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4 v1.0.1</a> &middot;
+        DOI <a href="https://doi.org/10.5281/zenodo.24598975">10.5281/zenodo.24598975</a>):
+        Eight compact binary LRAT proofs (all 8/8 <code>cake_lpr</code> <code>s VERIFIED UNSAT</code> in 0.06 s total)
+        combined with a finite single common-ball exact rational double-counting proof certify <strong>11</strong>
+        (d, n)-packing lower bounds strictly exceeding both Gastineau&ndash;Kheddouci&ndash;Togni (2015, Tables 1 &amp; 3)
+        and Kor&zcaron;e&ndash;Vesel (2018, Tables 2 &amp; 3):
+        H(3,2) &ge; 16, H(4,2) &ge; 70 (vs. 61), H(4,3) &ge; 21, H(4,4) &ge; 16, H(4,5) &ge; 14, H(4,6) &ge; 13,
+        H(5,3) &ge; 41 (vs. 40), H(5,4) &ge; 26, T(2,2) &ge; 133 (vs. 127), T(3,5) &ge; 21 (vs. 20), and T(3,6) &ge; 18 (vs. 17),
+        plus an independent common-ball re-proof of T(2,3) &ge; 15.
+      </p>
+
+      <h3>B. Fault-tolerant quantum circuits on QArena</h3>
+      <p class="meta-line">
+        Repo: <a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs v1.0.1</a> &middot;
+        DOI <a href="https://doi.org/10.5281/zenodo.24598971">10.5281/zenodo.24598971</a> &middot;
+        Live profile: <a href="https://qarena.ai/u/christopherhamilton_r">qarena.ai/u/christopherhamilton_r</a>
+      </p>
+
+      <figure class="screenshot">
+        <img src="../../assets/qarena-profile-20261127.png" alt="Live QArena profile for christopherhamilton_r showing 11 current #1 records held on 2026-11-27 21:45 ET">
+        <figcaption>
+          Live QArena profile screenshot captured 2026-11-27 21:47 ET (standings verified 2026-11-27 21:45 ET):
+          11 live #1 records held out of 13 accepted submissions (all 13 entered at #1; 2 tied on Toffoli count at #2
+          after same-day follow-ups).
+        </figcaption>
+      </figure>
+
+      <p>
+        Before any upload, all 18 portfolio circuits (8 <code>intsqrt</code>, 4 <code>rslocator</code> t=2, and 6 exact
+        coherent AES-128/192/256 encryption oracles) were dual-verified offline (<code>V1 == blind V2</code>, archived
+        incumbent replays, 26 arithmetic + 24 AES tamper tests, 38.35M expanded FIPS-197 B/C.1/C.2/C.3 gate updates,
+        and byte-for-byte deterministic regeneration). Live standings as of <strong>2026-11-27 21:45 ET</strong>:
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Receipt</th>
+              <th>Instance</th>
+              <th>Verified score</th>
+              <th>vs. archived baseline</th>
+              <th>Status (21:45 ET)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="https://qarena.ai/b/aes/s/15">aes#15</a></td><td><code>aes128-exact-narrow-v1</code></td><td>22,280 CCX, depth 3,220</td><td>&minus;15.9% CCX (26,496)</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/aes/s/16">aes#16</a></td><td><code>aes192-exact-wide-v1</code></td><td>12,284 CCX, depth 96</td><td>&minus;12.1% CCX, &minus;51.0% depth</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/aes/s/21">aes#21</a></td><td><code>aes192-exact-narrow-v1</code></td><td>27,058 CCX, depth 2,440</td><td>&minus;14.5% CCX (31,648)</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/aes/s/22">aes#22</a></td><td><code>aes256-exact-wide-v1</code></td><td>15,196 CCX, depth 112</td><td>&minus;12.2% CCX, &minus;49.1% depth</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/aes/s/23">aes#23</a></td><td><code>aes256-exact-narrow-v1</code></td><td>34,282 CCX, depth 2,828</td><td>&minus;12.9% CCX (39,376)</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/aes/s/14">aes#14</a></td><td><code>aes128-exact-wide-v1</code></td><td>10,940 CCX, depth 82</td><td>&minus;12.1% CCX, &minus;52.3% depth</td><td>#2 (tied on CCX)</td></tr>
+            <tr><td><a href="https://qarena.ai/b/rslocator/s/27">rslocator#27</a></td><td><code>rs-q16-t2-a64</code></td><td>88 CCX</td><td>&minus;15.4% (104)</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/rslocator/s/29">rslocator#29</a></td><td><code>rs-q16-t2-a64-mx</code></td><td>88 CCX</td><td>&minus;21.4% (112)</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/rslocator/s/26">rslocator#26</a></td><td><code>rs-q32-t2-a96</code></td><td>140 CCX</td><td>&minus;4.1% (146)</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/rslocator/s/28">rslocator#28</a></td><td><code>rs-q32-t2-a96-mx</code></td><td>140 CCX</td><td>&minus;28.6% (196)</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/intsqrt/s/23">intsqrt#23</a></td><td><code>isqrt-n20-a80</code></td><td>110 CCX</td><td>&minus;44.4% (198); 5.53&times; below 608 ref</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/intsqrt/s/25">intsqrt#25</a></td><td><code>isqrt-n20-a80-mx</code></td><td>110 CCX</td><td>&minus;28.6% (154)</td><td><strong>#1</strong></td></tr>
+            <tr><td><a href="https://qarena.ai/b/intsqrt/s/24">intsqrt#24</a></td><td><code>isqrt-n16-a64</code></td><td>72 CCX</td><td>&minus;42.9% (126)</td><td>#2 (tied on CCX)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul>
+        <li><strong>Same-day turnover and attributions:</strong> The automated QArena account <code>qarena_auto_research</code> formally credited <code>aes#14</code> in four follow-up submissions (<code>aes#17</code>&ndash;<code>#20</code>), matching 10,940 CCX / depth 82 on <code>aes#20</code> while using 7,696 vs. 8,028 qubits. (These are four automated build-on attributions, distinct from independent human citations.) On <code>isqrt-n16-a64</code>, <code>yicheng</code>'s follow-up <code>#31</code> matched 72 CCX using 496 vs. 528 total gates. Five tighter-ancilla <code>intsqrt</code> circuits were skipped automatically before upload after stronger live records appeared the same day.</li>
+        <li><strong>Upstream attribution &amp; scope:</strong> AES circuits use S-box straight-line programs published by the NIST Circuit Complexity Project (Milad Nasr's 28-AND and <code>umizame</code>'s 29-AND circuits); <code>rslocator</code> circuits explicitly credit <code>qarena_auto_research</code>'s <code>rslocator#19</code> and <code>rslocator#21</code> (CC-BY-4.0). None of these circuits is claimed to be optimal; they are constructive upper bounds under QArena's exact specifications.</li>
+      </ul>
+
+      <h3>C. Lab-constrained DNA sequencing barcode libraries</h3>
+      <p class="meta-line">
+        Repo: <a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs v1.0.1</a> &middot;
+        DOI <a href="https://doi.org/10.5281/zenodo.24598974">10.5281/zenodo.24598974</a>
+      </p>
+      <p>
+        These 10 libraries are strictly larger than all 10 comparable FREE-divergence barcode libraries published by
+        Hawkins, Jones, Finkelstein &amp; Press (<em>PNAS</em> 2018,
+        <a href="https://pubmed.ncbi.nlm.nih.gov/29925596/">PMID 29925596</a>), obeying all four biochemical filters
+        (GC balance, no <code>AAA</code>/<code>CCC</code>/<code>GGG</code>/<code>TTT</code> homopolymers, no <code>GGC</code>
+        Illumina error motif, no 3-bp hairpins) and exact disjoint radius-<em>e</em> FREE decoding spheres.
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th class="num">Length n</th>
+              <th>e = 2 (PNAS 2018 &rarr; new)</th>
+              <th>e = 1 (PNAS 2018 &rarr; new)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="num">6</td><td>2 &rarr; <strong>3</strong> (+50.0%)</td><td>27 &rarr; <strong>33</strong> (+22.2%)</td></tr>
+            <tr><td class="num">7</td><td>4 &rarr; <strong>5</strong> (+25.0%)</td><td>67 &rarr; <strong>78</strong> (+16.4%)</td></tr>
+            <tr><td class="num">8</td><td>7 &rarr; <strong>9</strong> (+28.6%)</td><td>213 &rarr; <strong>236</strong> (+10.8%)</td></tr>
+            <tr><td class="num">9</td><td>12 &rarr; <strong>16</strong> (+33.3%)</td><td>554 &rarr; <strong>596</strong> (+7.6%)</td></tr>
+            <tr><td class="num">10</td><td>31 &rarr; <strong>35</strong> (+12.9%)</td><td>1,903 &rarr; <strong>1,968</strong> (+3.4%, +65 barcodes)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        Every library passes exhaustive verification over all 4<sup>n</sup> DNA strings (up to 4<sup>10</sup> = 1,048,576
+        strings at n=10) with 0 decode-sphere overlaps plus 8/8 tamper tests. Each library is maximal under
+        single-barcode addition (0 words can be added), though a larger library could exist under a different selection;
+        no optimality or wet-lab performance claim is made.
+      </p>
+
+      <h3>D. Deterministic BN254 R1CS output-uniqueness auditor (synthetic suite only)</h3>
+      <p class="meta-line">
+        Repo: <a href="https://github.com/hamiltoneyeinc/zk-r1cs-auditor">zk-r1cs-auditor v1.0.1</a> &middot;
+        DOI <a href="https://doi.org/10.5281/zenodo.24598985">10.5281/zenodo.24598985</a>
+      </p>
+      <p>
+        Pairs a deterministic Z3 <code>QF_NIA</code> output-uniqueness auditor (<code>auditor_v1.py</code>) with a
+        separately written blind R1CS witness-pair verifier (<code>verifier_v2.py</code>) sharing zero parsing or
+        field-arithmetic code for binary iden3 R1CS v1 over BN254. The reported evaluation covers six synthetic Circom
+        fixtures in Z0: 3/3 planted under-constrained bugs caught and dual-verified, 3/3 deterministic controls proved
+        <code>SOUND_UNSAT</code> (0 false positives), and a corrupted witness rejected. No claims are made about
+        production circuits.
+      </p>
+
+      <h2>2. Verification and reproducibility matrix</h2>
+      <p>Run each command from a fresh checkout of the matching repository:</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Repository &amp; Zenodo DOI</th>
+              <th>Quick verification command</th>
+              <th>Runtime &amp; scope</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs</a> <code>v1.0.0</code><br><a href="https://doi.org/10.5281/zenodo.24570796">10.5281/zenodo.24570796</a></td>
+              <td><code>python3 verify_all.py</code></td>
+              <td>Seconds (Python 3.10+ stdlib). Checks CNF regeneration, finite arithmetic, lift witnesses, and covers. Add <code>--full --replay-leaves</code> with <code>cake_lpr</code> to replay all 212 LRAT proofs.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/hamiltoneyeinc/packing-c1-addendum">packing-c1-addendum</a> <code>v1.1.1</code><br><a href="https://doi.org/10.5281/zenodo.24598982">10.5281/zenodo.24598982</a></td>
+              <td><code>python3 c1_audit/reproduce_b5_72leaves.py --hashes-only</code></td>
+              <td>&lt;1 s (zero external deps, hash &amp; cube check). Add <code>--cover-only --cake-lpr</code> (~1 s) or <code>--full</code> with CaDiCaL + <code>cake_lpr</code> (~42 s on 8 cores) for all 72 leaves.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4</a> <code>v1.0.1</code><br><a href="https://doi.org/10.5281/zenodo.24598975">10.5281/zenodo.24598975</a></td>
+              <td><code>python3 verify_r4_all.py --require-cake-lpr</code></td>
+              <td>~1 s (Python 3.10+ + <code>cake_lpr</code>). Without <code>cake_lpr</code>, checks CNF regeneration, rational inequalities, and 6 negative tests conditionally; <code>--require-cake-lpr</code> replays all 8/8 LRAT proofs in 0.06 s.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs</a> <code>v1.0.1</code><br><a href="https://doi.org/10.5281/zenodo.24598971">10.5281/zenodo.24598971</a></td>
+              <td><code>python3 aes/verify_aes_all.py</code><br><code>python3 arithmetic/verify_all.py --mx-tampers</code></td>
+              <td>~8 s (AES) / ~7&ndash;8 min (arithmetic), Python 3.10+ stdlib. Runs dual offline verifiers, baselines, FIPS-197 vectors, and tamper suites. Live ranks come from QArena receipts.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs</a> <code>v1.0.1</code><br><a href="https://doi.org/10.5281/zenodo.24598974">10.5281/zenodo.24598974</a></td>
+              <td><code>python3 verify_all.py</code></td>
+              <td>~6 s (Python 3.10+, zero dependencies). Checks all 10 libraries for filters, exhaustive 4<sup>n</sup> sphere disjointness, and 8 tamper tests.</td>
+            </tr>
+            <tr>
+              <td><a href="https://github.com/hamiltoneyeinc/zk-r1cs-auditor">zk-r1cs-auditor</a> <code>v1.0.1</code><br><a href="https://doi.org/10.5281/zenodo.24598985">10.5281/zenodo.24598985</a></td>
+              <td><code>python3 verify_z0_only.py</code><br><code>python3 run_pilot2_z0.py</code></td>
+              <td><code>verify_z0_only.py</code> checks fixture inventory and archived summary consistency only (no solver). Full from-scratch replay via <code>run_pilot2_z0.py</code> requires <code>circom</code> 2.x and <code>z3</code>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. How the verifier-gated workflow works</h2>
+      <p>
+        Three model families (Claude, OpenAI Codex/GPT-6.2, and Gemini 4 Neon) propose search heuristics, circuit
+        schedules, encodings, and verifier implementations. A proposal becomes a claim only if it clears an independent
+        deterministic gate:
+      </p>
+      <ol>
+        <li><strong>Formally verified proof checking:</strong> Binary LRAT proofs replayed by <code>cake_lpr</code> (verified in HOL4/CakeML).</li>
+        <li><strong>Dual clean-room verification (<code>V1 == blind V2</code>):</strong> Two verifiers written independently with zero shared code must agree on every candidate, replay archived baselines, and reject adversarial tamper suites.</li>
+        <li><strong>Independent SMT witness checking:</strong> Concrete witness pairs checked by a separate zero-shared-code verifier.</li>
+      </ol>
+      <p>
+        Different model families also audit each other blindly before publication, catching subtle framing and encoding
+        errors early (though internal model audits are never a substitute for deterministic checkers or formal peer review).
+        Across these projects, I choose the problems, define invariants, adversarial test rules, and stop/kill gates;
+        models help draft candidate search code, schedules, independent verifiers, and prose; deterministic checkers
+        decide what survives. The real trusted base is the bridge from mathematical statement to encoding, which is why
+        the verification scripts regenerate formulas from scratch and check finite arithmetic in exact rationals.
+      </p>
+
+      <h2>4. What was stopped, killed, or left open</h2>
+      <ul>
+        <li><strong>Experiment A (QArena #507 <code>[[256, 44, &le;16]]</code> CSS code distance): stopped at 1.31 CPU-hours.</strong> Pure CDCL + LRAT proof size scaled 3.57&times; per weight, projecting ~31&ndash;40 GB at w=11 against QArena's 2.0 GB cap. Recorded cleanly as a negative feasibility stop.</li>
+        <li><strong>Pilot #3 (covering arrays CA(N; 4, k, 2)): killed 3&ndash;0 in internal review.</strong> Our dual-verified 69&ndash;71-row arrays beat NIST's IPOG-F baseline (71&ndash;77 rows), but literature cross-checks found published 46&ndash;53-row arrays (Torres-Jim&eacute;nez et al., Table 4). Beating a default software baseline is not beating the literature.</li>
+        <li><strong>Open boundaries in packing proofs:</strong> In <code>packing-c1-addendum</code>, the symmetry-free proof of B<sub>6</sub>(k=10) remains partial (1 of 90 leaves solved under a 185 s wall-time cap), and machine-checked VeriPB/CakePB justification for the B<sub>7</sub>(k=11) dominance clauses remains open.</li>
+        <li><strong>Excluded R4 check:</strong> H(3,3) &ge; 10 is retained solely as a consistency check and excluded from the 11 improved bounds because Shao's published value H(3,3) = 11 (in Kor&zcaron;e&ndash;Vesel 2018) supersedes it.</li>
+        <li><strong>Synthetic ZK scope:</strong> <code>zk-r1cs-auditor</code> is evaluated only on six synthetic Z0 fixtures.</li>
+      </ul>
+
+      <h2>5. Pending and in-progress work</h2>
+      <ul>
+        <li><strong>arXiv (<code>math.CO</code>):</strong> Triangular-grid packing manuscript awaiting endorsement (code <code>4DKXSS</code>); R4 companion manuscript prepared.</li>
+        <li><strong>IACR ePrint:</strong> Coherent AES-128/192/256 and reversible-arithmetic manuscript submission <code>xxxx/113581</code> (submitted November 27, under editorial review).</li>
+        <li><strong>bioRxiv:</strong> DNA barcode manuscript package prepared and awaiting portal upload.</li>
+        <li><strong>Experiment B (<code>SAT-SYNTH-BENCH</code>):</strong> Tests whether blind synthesis across three model families beats single-family blind synthesis and single-model iterative revision across six unseen combinatorial, coding, and quantum families (216 scored model calls across Claude Fable 5.2, GPT-6.2 Sol, and Gemini 4 Neon, followed by 60 hash-locked held-out instances evaluated offline with CaDiCaL 3.1.0 + <code>cake_lpr</code>). The protocol freeze is strictly local (not externally preregistered). As of <strong>2026-11-27 21:45 ET</strong>, <strong>173 of 216</strong> scored calls are complete (80.1%), paused on a Claude Fable 5.2 rate limit; all 60 held-out instances remain locked with zero results yet. The final report will be published regardless of outcome (positive, null, or mixed) with every dated protocol deviation disclosed.</li>
+        <li><strong>Grants:</strong> Submitted applications to the RenPhil AI for Math Seed Grant ($35,000) and Anthropic AI for Science ($6,000 API credits, December 7 review), with a Unitary Foundation microgrant ($4,000) queued behind live QArena receipts.</li>
+      </ul>
+
+      <h2>Licenses &amp; contact</h2>
+      <p>
+        Original code and verifiers are licensed under <strong>MIT</strong>; original proofs, data, circuits, barcode
+        libraries, and manuscripts are licensed under <strong>CC-BY-4.0</strong>. Redistributed archived QArena
+        incumbents preserve their original Apache-2.0 or CC-BY-4.0 licenses per each repository's <code>NOTICE</code>.
+      </p>
+      <p>
+        Bug reports on verifiers, encoding edge cases, or missed prior literature are welcome at
+        <a href="mailto:christopherhamiltonresearch@gmail.com">christopherhamiltonresearch@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <a href="/">&larr; Back to overview</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc">GitHub</a> &middot;
+    <a href="https://qarena.ai/u/christopherhamilton_r">QArena</a> &middot;
+    <a href="mailto:christopherhamiltonresearch@gmail.com">christopherhamiltonresearch@gmail.com</a>
+  </footer>
+</body>
+</html>
