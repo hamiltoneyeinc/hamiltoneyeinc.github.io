@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lean 4 Formal Proofs, 300 cake_lpr Certificates, and SAT-SYNTH-BENCH — Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Three newly released verified research archives: Lean 4 proofs & exhaustive n<=8 certification for Fonollosa Conjecture 1, Lean 4 r<=3 bounds & 300 cake_lpr UNSAT proofs for Gowers-Long, and SAT-SYNTH-BENCH Wave 3.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/formal-proofs-sat-certs-and-bench-20261130/" aria-current="page">Nov 30 Release</a>
+        <a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/">Nov 28 Release</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Lean 4 Formal Proofs, 300 <code>cake_lpr</code> Certificates, and <code>SAT-SYNTH-BENCH</code></h1>
+    <p class="lead">
+      Three new standalone open-science archives released with complete manuscripts, deterministic offline verifiers,
+      standalone Lean 4 (<code>v4.33.1</code>, Mathlib) kernel builds, and formally checked binary LRAT certificates.
+      As always, every claim is separated cleanly by verification tier and every open boundary or null result is reported verbatim.
+    </p>
+
+    <div class="card">
+      <h2>1. Fonollosa Unique Multiset-Sum Conjecture (<code>min-modulus-lean-certs</code>)</h2>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/min-modulus-lean-certs">GitHub Repository</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/min-modulus-lean-certs/main/paper/main.pdf">Manuscript PDF</a> &middot;
+        Target: <code>arXiv:2607.08366</code> / <code>FormalConjectures</code>
+      </p>
+      <p>
+        8,830 lines of standalone Lean 4 (<code>v4.33.1</code>, Mathlib; 15 audited theorems, zero <code>sorry</code>,
+        standard axioms only): unconditional proof of Conjecture 1 for all <code>n &le; 6</code> without finite enumeration at <code>n = 6</code>,
+        unconditional top-layer growth <code>|K_{n-1}| &ge; |S_{n-2}|</code> for all <code>n &ge; 3</code> via self-contained Sidon&ndash;Vosper,
+        unconditional all-<code>n</code> doubling-injective lower bound <code>N &ge; 2^{n-1} + 2n - 2</code> (sharp at <code>n = 4</code>),
+        and complete reduction to small-modulus middle layers (and <code>j = 4</code> alone for <code>n &le; 8</code>).
+        Paired with a clean-room C++17 exhaustive cyclic census of all 192 moduli for <code>n &in; {7, 8}</code>
+        (<code>N_min(7) = 124</code>, <code>N_min(8) = 248</code>, 20 + 36 = 56 normalized terminal sets, affine rigidity),
+        verified tight extremizers <code>Z_14, Z_62, Z_254</code>, and four structural barriers.
+        <em>Conjecture 1 for general <code>n &ge; 9</code> remains open.</em>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>2. Loh / Gowers&ndash;Long 2-Increasing Triples Conjecture (<code>gowers-long-2inc-certs</code>)</h2>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/gowers-long-2inc-certs">GitHub Repository</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/gowers-long-2inc-certs/main/paper/main.pdf">Manuscript PDF</a> &middot;
+        Target: <code>arXiv:1609.08688</code> / <code>FormalConjectures</code>
+      </p>
+      <p>
+        1,069 lines of standalone Lean 4 (7 audited theorems, standard axioms only): 3-fold cyclic mixed-radix box lift
+        (<code>L^3 &le; F(rqt)</code>) plus sharp discharging proofs of both <code>5L &le; 4(Y+Z)</code> and independently
+        <code>L^2 &le; 3YZ</code> for all boxes with smallest side <code>r &le; 3</code> (sharp on <code>(3, 3m, m)</code>).
+        Certified <strong>300 / 300 <code>s VERIFIED UNSAT</code></strong> via <code>CaDiCaL 3.1.0</code> binary LRAT +
+        <code>cake_lpr</code> (4.56 GB checked; 8 representative pairs [10.5 MB] bundled for immediate live replay):
+        all 293 non-cubic boxes with <code>r &ge; 3, rst &le; 600, L = isqrt(rst)+1 &le; rs</code> (62 with <code>rst &le; 220</code>
+        and 231 with <code>221 &le; rst &le; 600</code>), cubes <code>n = 4..8</code>, sharpened <code>F(8) &le; 21</code>,
+        and post-600 tight box <code>(6, 8, 13; 25)</code>.
+        Includes five verified proof-mechanism barriers (including the 15-point exact-rational refutation of coordinate-split
+        entropy across all 157 binary cuts). <em>General <code>r &ge; 4</code> remains open.</em>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>3. <code>SAT-SYNTH-BENCH</code> Wave 3 (<code>sat-synth-bench</code>)</h2>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/sat-synth-bench">GitHub Repository</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/sat-synth-bench/main/paper/main.pdf">Manuscript PDF</a> &middot;
+        216 frozen calls, 0 fallbacks, 60 post-collection held-out instances
+      </p>
+      <p>
+        Zero-leakage controlled benchmark comparing cross-family blind synthesis (<code>triharness_3fam</code>) against
+        matched-budget single-family blind diversity (<code>samefam_blind</code>) and iterative self-revision
+        (<code>single_iterative</code>) across <code>claude-fable-5-2</code>, <code>gpt-6.2-sol</code>, and
+        <code>gemini-4-neon-high</code> under offline KVM evaluation with dual SAT/LRAT (<code>cake_lpr</code> +
+        <code>lrat-check</code>) verification. <code>triharness_3fam</code> achieved the highest three-provider mean
+        (<strong>76.11%</strong> vs. 65.56% and 66.11%) and <strong>18/18 (100%) soundness</strong>, with
+        <code>neon triharness_3fam</code> solving 49/60 (81.67%, every solvable instance) and <code>claude</code> jumping
+        from 1/10 to 9/10 on CSS quantum code distance synthesis. However, under the pre-specified exact <code>2^6 = 64</code>
+        sign-flip permutation test and conjunctive intersection&ndash;union rule, <strong><code>triharness_3fam</code> did not
+        meet the joint-win criterion</strong> due to two zero-spread tied families and a &minus;3.89 pp gap against dev-selected
+        <code>neon samefam_blind</code> (80.00%). All six operational/analytical deviations are transparently disclosed.
+      </p>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+</body>
+</html>
