@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
-  <meta name="description" content="Nine machine-checked open-science repositories built on one CPU server: #1 on ECDLP.ai secp256k1 point addition, 3 exact DNA minimizers, cake_lpr Ramsey &amp; lattice packing proofs, QArena quantum circuits, and DNA barcode libraries.">
+  <meta name="description" content="Twelve machine-checked open-science repositories built on one CPU server: 9,899 lines of Lean 4, 593 cake_lpr proofs, #1 on ECDLP.ai secp256k1 point addition, 3 exact DNA minimizers, QArena quantum circuits, DNA barcodes, and SAT-SYNTH-BENCH.">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts">
-  <meta property="og:description" content="Nine reproducible open-science repositories with Zenodo DOIs: #1 on ECDLP.ai (-7.77% secp256k1 point add), 3 exact DNA minimizers, 293 cake_lpr proofs, QArena quantum circuits, and 10/10 PNAS 2018 DNA barcode gains.">
+  <meta property="og:description" content="Twelve reproducible open-science repositories with Zenodo DOIs: 9,899 lines of Lean 4, 593 cake_lpr proofs, #1 on ECDLP.ai (-7.77% secp256k1 point add), 3 exact DNA minimizers, QArena quantum circuits, 10/10 PNAS 2018 DNA barcode gains, and SAT-SYNTH-BENCH.">
   <meta property="og:url" content="https://hamiltoneyeinc.github.io/">
   <meta property="og:image" content="https://hamiltoneyeinc.github.io/assets/qarena-profile-20261127.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,6 +21,7 @@
       <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/" aria-current="page">Overview</a>
+        <a href="/posts/formal-proofs-sat-certs-and-bench-20261130/">Nov 30 Release</a>
         <a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/">Nov 28 Release</a>
         <a href="/posts/72-hours-verifier-gated-research/">Nov 27 Write-Up</a>
         <a href="https://qarena.ai/u/christopherhamilton_r">QArena Profile</a>
@@ -113,8 +114,8 @@
         <div class="stat-label"><code>sub_mx0xvhq1_j3kq2n</code> (&minus;7.770%, 1,083,444,540; 2026-11-28 16:59 ET)</div>
       </div>
       <div class="stat-box">
-        <div class="stat-num">293 proofs</div>
-        <div class="stat-label">212 main + 72 addendum + 8 R4 + 1 Ramsey <code>cake_lpr</code> LRAT proofs</div>
+        <div class="stat-num">593 proofs</div>
+        <div class="stat-label">300 Gowers&ndash;Long + 212 main + 72 addendum + 8 R4 + 1 Ramsey <code>cake_lpr</code> LRAT proofs + 9,899 lines Lean 4</div>
       </div>
       <div class="stat-box">
         <div class="stat-num">11 QArena #1s</div>
@@ -126,10 +127,55 @@
       </div>
     </div>
 
-    <h2>Live Published Repositories (All 9 Verified with Zenodo DOIs)</h2>
+    <h2>Live Published Repositories (All 12 Verified with Zenodo DOIs)</h2>
 
     <div class="card">
-      <h3>1. Hardened Low-Error secp256k1 Quantum Point-Addition Circuit (<code>v1.0.0</code>, ECDLP.ai #1)</h3>
+      <h3>1. Fonollosa Unique Multiset-Sum Conjecture — Lean 4 &amp; Exhaustive <code>n &le; 8</code> (<code>v1.0.0</code>)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/min-modulus-lean-certs">min-modulus-lean-certs</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24685638">DOI 10.5281/zenodo.24685638</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/min-modulus-lean-certs/main/paper/main.pdf">Manuscript PDF</a>
+      </p>
+      <p>
+        8,830-line standalone Lean 4 (<code>v4.33.1</code>, Mathlib; 15 audited theorems, zero <code>sorry</code>, standard axioms only)
+        proving Conjecture 1 unconditionally for <code>n &le; 6</code>, top-layer growth <code>|K_{n-1}| &ge; |S_{n-2}|</code> for all <code>n &ge; 3</code>,
+        <code>N &ge; 2^{n-1} + 2n - 2</code> for all <code>n &ge; 4</code>, and complete reduction to middle layers; paired with exhaustive C++17 cyclic
+        verification through <code>n &le; 8</code> (<code>N_min(7) = 124</code>, <code>N_min(8) = 248</code>, affine rigidity), extremizers <code>Z_14/62/254</code>,
+        and four barriers. General <code>n &ge; 9</code> remains open.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>2. Gowers&ndash;Long 2-Increasing Triples — Lean 4 &amp; 300 <code>cake_lpr</code> Proofs (<code>v1.0.0</code>)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/gowers-long-2inc-certs">gowers-long-2inc-certs</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24685665">DOI 10.5281/zenodo.24685665</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/gowers-long-2inc-certs/main/paper/main.pdf">Manuscript PDF</a>
+      </p>
+      <p>
+        1,069-line standalone Lean 4 (7 audited theorems, standard axioms only) proving the 3-fold cyclic box lift (<code>L^3 &le; F(rqt)</code>)
+        and sharp <code>r &le; 3</code> discharging bounds (<code>5L &le; 4(Y+Z)</code> and <code>L^2 &le; 3YZ</code>), paired with <strong>300/300
+        <code>cake_lpr</code></strong> verified UNSAT box certificates (293 non-cubic <code>r &ge; 3, rst &le; 600</code>, cubes <code>n = 4..8</code>,
+        sharpened <code>F(8) &le; 21</code>, and <code>(6,8,13;25)</code>) plus five verified proof-mechanism barriers. General <code>r &ge; 4</code> remains open.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>3. <code>SAT-SYNTH-BENCH</code> Wave 3 Controlled Multi-Model Benchmark (<code>v1.0.0</code>)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/sat-synth-bench">sat-synth-bench</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24685682">DOI 10.5281/zenodo.24685682</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/sat-synth-bench/main/paper/main.pdf">Manuscript PDF</a>
+      </p>
+      <p>
+        216 frozen calls, 0 fallbacks, and 60 post-collection held-out instances evaluating cross-family blind synthesis (<code>triharness_3fam</code>,
+        76.11% mean, 18/18 soundness) against matched-budget single-family diversity (65.56%) and iterative revision (66.11%) under offline KVM
+        <code>cake_lpr</code> verification. Reports an observed null conjunctive outcome under the pre-specified exact permutation test and all six deviations.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>4. Hardened Low-Error secp256k1 Quantum Point-Addition Circuit (<code>v1.0.0</code>, ECDLP.ai #1)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/ecdlp-secp256k1-certs">ecdlp-secp256k1-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24637256">DOI 10.5281/zenodo.24637256</a> &middot;
@@ -144,7 +190,7 @@
     </div>
 
     <div class="card">
-      <h3>2. Single-Strand DNA Minimizer Orders Meeting the Kille Lower Bound (<code>v1.0.0</code>)</h3>
+      <h3>5. Single-Strand DNA Minimizer Orders Meeting the Kille Lower Bound (<code>v1.0.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/dna-minimizer-certs">dna-minimizer-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24637268">DOI 10.5281/zenodo.24637268</a>
@@ -158,7 +204,7 @@
     </div>
 
     <div class="card">
-      <h3>3. Machine-Checked Ramsey R(6,8) One-Vertex Non-Extendability Proof (<code>ramsey-n134-ext-unsat-v1.0.0</code>)</h3>
+      <h3>6. Machine-Checked Ramsey R(6,8) One-Vertex Non-Extendability Proof (<code>ramsey-n134-ext-unsat-v1.0.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.0.0/experiments/ramsey-n134-ext-unsat">verified-research (pinned tag)</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24636966">DOI 10.5281/zenodo.24636966</a>
@@ -171,7 +217,7 @@
     </div>
 
     <div class="card">
-      <h3>4. Triangular-Grid Packing Coloring Proofs (<code>v1.0.0</code> + <code>v1.1.1</code> Addendum)</h3>
+      <h3>7. Triangular-Grid Packing Coloring Proofs (<code>v1.0.0</code> + <code>v1.1.1</code> Addendum — 2 Repositories)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24570796">DOI 10.5281/zenodo.24570796</a> &middot;
@@ -187,7 +233,7 @@
     </div>
 
     <div class="card">
-      <h3>5. Hexagonal &amp; Triangular Lattice Packing Lower Bounds (<code>v1.0.1</code>)</h3>
+      <h3>8. Hexagonal &amp; Triangular Lattice Packing Lower Bounds (<code>v1.0.1</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24598975">DOI 10.5281/zenodo.24598975</a>
@@ -200,7 +246,7 @@
     </div>
 
     <div class="card">
-      <h3>6. Fault-Tolerant Reversible Arithmetic &amp; Coherent AES Oracles (<code>v1.0.1</code>)</h3>
+      <h3>9. Fault-Tolerant Reversible Arithmetic &amp; Coherent AES Oracles (<code>v1.0.1</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24598971">DOI 10.5281/zenodo.24598971</a> &middot;
@@ -215,7 +261,7 @@
     </div>
 
     <div class="card">
-      <h3>7. Lab-Constrained FREE-Divergence DNA Barcode Libraries (<code>v1.0.1</code>)</h3>
+      <h3>10. Lab-Constrained FREE-Divergence DNA Barcode Libraries (<code>v1.0.1</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24598974">DOI 10.5281/zenodo.24598974</a>
@@ -228,7 +274,7 @@
     </div>
 
     <div class="card">
-      <h3>8. Deterministic BN254 R1CS Output-Uniqueness Auditor (<code>v1.0.1</code>, Synthetic Z0 Suite)</h3>
+      <h3>11. Deterministic BN254 R1CS Output-Uniqueness Auditor (<code>v1.0.1</code>, Synthetic Z0 Suite)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/zk-r1cs-auditor">zk-r1cs-auditor</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24598985">DOI 10.5281/zenodo.24598985</a>
@@ -245,7 +291,6 @@
       <li><span class="badge badge-pending">Pending</span> <strong>arXiv <code>math.CO</code>:</strong> Triangular-grid packing manuscript awaiting endorsement (<code>4DKXSS</code>); R4 companion prepared.</li>
       <li><span class="badge badge-pending">Under review</span> <strong>IACR ePrint:</strong> Coherent AES-128/192/256 &amp; reversible arithmetic manuscript submission <code>xxxx/113581</code> (submitted Nov 27).</li>
       <li><span class="badge badge-pending">Pre-upload</span> <strong>bioRxiv:</strong> DNA barcode manuscript package ready for portal upload.</li>
-      <li><span class="badge badge-pending">Paused 173/216</span> <strong>Experiment B (<code>SAT-SYNTH-BENCH</code>):</strong> Locally frozen (not externally preregistered) 216-call multi-model SAT-encoding study; paused on a Claude Fable 5.2 rate limit as of 2026-11-27 21:45 ET with 60 held-out instances still locked and zero results yet.</li>
     </ul>
 
     <div class="callout">
