@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pure-Kernel Lean 4 Formalization of Erdős Problem #883 (Parts i &amp; ii) — Christopher Hamilton, O.D.</title>
-  <meta name="description" content="Complete pure-kernel Lean 4 (v4.33.1) formalization of both parts of Erdős Problem #883 verbatim against FormalConjectures: 7,048 lines, standard axioms only, 23/23 leanchecker passed, replacing 99 external SAT/LRAT files.">
+  <title>Pure-Kernel Lean 4 Formalizations of Erdős #883 (Complete) &amp; #504 (Milestone) — Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Complete pure-kernel Lean 4 (v4.33.1) formalization of both parts of Erdős Problem #883 (JSP-000734 PR #5661, 7,048 lines, 23/23 leanchecker) plus open-research Lean 4 milestone for Erdős Problem #504 (6,141 lines, 10/10 leanchecker).">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/erdos883-pure-kernel-lean4-20261202/">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
@@ -23,18 +23,22 @@
   </header>
 
   <main>
-    <h1>Pure-Kernel Lean 4 Formalization of Erd&odblac;s Problem #883 (Parts i &amp; ii)</h1>
+    <h1>Pure-Kernel Lean 4 Formalizations of Erd&odblac;s #883 (Complete) &amp; #504 (Open-Research Milestone)</h1>
     <p class="lead">
-      A complete, unconditional Lean 4 (<code>v4.33.1</code>) formalization of both questions of Erd&odblac;s Problem #883,
-      matching Google DeepMind's <code>FormalConjectures/ErdosProblems/883.lean</code> verbatim, verified by
-      <code>leanchecker</code> (23/23 modules) using standard Lean foundations only — zero <code>sorry</code>,
-      zero custom axioms, and zero <code>native_decide</code> / <code>Lean.ofReduceBool</code>.
+      A complete, unconditional Lean 4 (<code>v4.33.1</code>) formalization of both questions of Erd&odblac;s Problem #883
+      (<a href="https://github.com/TheJustinSunPrize/awards/pull/5661">Justin Sun Prize PR #5661</a>), matching Google DeepMind's
+      <code>FormalConjectures/ErdosProblems/883.lean</code> verbatim, alongside a 6,141-line pure-kernel open-research milestone
+      for Erd&odblac;s Problem #504 (Blumenthal's minimax-angle problem) — all verified by <code>leanchecker</code> using standard
+      Lean foundations only (zero <code>sorry</code>, zero custom axioms, zero <code>native_decide</code> / <code>Lean.ofReduceBool</code>).
     </p>
 
     <div class="card">
-      <h2><code>erdos883-lean</code> — Complete Formalization &amp; Certificate Compression</h2>
+      <h2><code>erdos883-lean</code> (<code>v1.0.0</code>) — Complete Formalization &amp; Certificate Compression</h2>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/erdos883-lean">GitHub Repository</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24760128">DOI 10.5281/zenodo.24760128</a> &middot;
+        <a href="https://github.com/TheJustinSunPrize/awards/pull/5661">JSP-000734 PR #5661</a> &middot;
+        <a href="https://www.erdosproblems.com/883">Erd&odblac;s #883</a> &middot;
         Commit <code>7309ba56</code> &middot;
         7,048 lines Lean 4 (<code>v4.33.1</code>) &middot;
         Apache-2.0
@@ -65,22 +69,47 @@
       <p>
         <strong>Attribution:</strong> This repository claims <em>Lean formalization credit only</em>. Mathematical authorship
         of the problem and proofs belongs to P. Erd&odblac;s and G. N. S&aacute;rk&ouml;zy (1997), G. N. S&aacute;rk&ouml;zy
-        (1999), Cecil Jentges (2026), and Donald Della Pietra.
+        (1999), Cecil Jentges (2026, <a href="https://github.com/TheJustinSunPrize/awards/pull/5021">PR #5021</a>), and Donald Della Pietra.
       </p>
+    </div>
+
+    <div class="card">
+      <h2><code>erdos504-lean</code> (<code>v0.1.0</code>) — Erd&odblac;s Problem #504 Open-Research Milestone</h2>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/erdos504-lean">GitHub Repository</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24760130">DOI 10.5281/zenodo.24760130</a> &middot;
+        <a href="https://www.erdosproblems.com/504">Erd&odblac;s #504</a> &middot;
+        <a href="https://github.com/TheJustinSunPrize/awards/issues/5656">JSP #5656 Gap Note</a> &middot;
+        6,141 lines Lean 4 (<code>v4.33.1</code>) &middot;
+        MIT
+      </p>
+      <p>
+        <strong>Scope &amp; honesty notice:</strong> As documented in
+        <a href="https://github.com/TheJustinSunPrize/awards/issues/5656"><code>TheJustinSunPrize/awards#5656</code></a>,
+        Sendov's 1995 lower bound for general non-dyadic <code>N &ge; 17</code> has an unresolved gap in Lemma 4.1.
+        <code>erdos504-lean</code> is published strictly as a verified open-research milestone — not a complete all-<code>N</code> claim.
+      </p>
+      <ul>
+        <li><strong>Classical <code>504.lean</code> verbatim:</strong> All 5 theorems (<code>erdos_504</code>, <code>endpoint</code> at <code>2^n - 1</code>, <code>erdos_szekeres_1960</code>, <code>szekeres_lower</code>, <code>szekeres_upper</code>) proved unconditionally in pure kernel.</li>
+        <li><strong>Sendov bands (all <code>n &ge; 3</code>) &amp; small cases:</strong> Full Band 1 (<code>sendov_band_one</code>), entire Band 2 upper half (<code>sendov_band_two_upper_half</code>, <code>3&middot;2^{n-2} &lt; N &le; 2^n</code>), and complete Sendov for <code>N &le; 16</code> (<code>sendov_n3</code>, <code>sendov_n4</code>).</li>
+        <li><strong>New open-frontier reductions:</strong> Exact 1-line bridge <code>sendov_of_tb_bound</code>, antipodal-separated critical winding-one walk (<code>exists_separated_critical_winding_one</code>), triangle-transversal bound (<code>card_le_two_pow_add_transversal</code>), and Forced Case 1 theorem (<code>card_le_sendov_of_one_sided_forced</code>).</li>
+        <li><strong>Verification receipts:</strong> Fresh-clone <code>lake build</code> passed (<code>8,717</code> jobs, 0 warnings), all 19 exported theorems depend strictly on <code>[propext, Classical.choice, Quot.sound]</code>, and sequential <code>leanchecker</code> passed on <code>10/10</code> declaration-bearing modules.</li>
+      </ul>
     </div>
 
     <div class="card">
       <h2><code>min-modulus-lean-certs</code> <code>v1.1.0</code> &amp; Cross-Repo Lean 4 Expansion</h2>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/min-modulus-lean-certs/releases/tag/v1.1.0">min-modulus-lean-certs v1.1.0</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24685637">DOI 10.5281/zenodo.24685637</a> &middot;
         <a href="https://github.com/hamiltoneyeinc">All Public Repositories</a>
       </p>
       <p>
         <code>min-modulus-lean-certs v1.1.0</code> expanded its Lean 4 formalization to <strong>9,255 lines</strong>
         and <strong>133 audited declarations</strong> (adding kernel-verified extremizers <code>Z_14</code>, <code>Z_62</code>,
         <code>Z_254</code>, upper bounds at <code>(7, 124)</code> and <code>(8, 248)</code>, and Barriers 1 &amp; 4).
-        Companion pure-kernel <code>Init+Std</code> Lean 4 expansions for the lattice-packing, cube-and-conquer,
-        Gowers&ndash;Long, and Ramsey repositories are staged and releasing across <code>github.com/hamiltoneyeinc</code>.
+        Companion pure-kernel <code>Init+Std</code> Lean 4 expansions (<code>v1.1.0</code>/<code>v1.2.0</code>) are live across
+        the lattice-packing, cube-and-conquer, Gowers&ndash;Long, DNA, and Ramsey repositories with evergreen Zenodo concept DOIs.
       </p>
     </div>
 

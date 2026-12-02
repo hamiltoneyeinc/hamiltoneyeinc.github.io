@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
-  <meta name="description" content="Thirteen machine-checked open-science repositories built on one CPU server: 17,372+ lines of pure-kernel Lean 4 (Erdős #883, Fonollosa, Gowers-Long), 593 cake_lpr proofs, SAT-SYNTH-BENCH, and verified circuits and codes.">
+  <meta name="description" content="Fourteen machine-checked open-science repositories built on one CPU server: 23,513+ lines of pure-kernel Lean 4 (Erdős #883, Erdős #504, Fonollosa, Gowers-Long), 593 cake_lpr proofs, SAT-SYNTH-BENCH, and verified circuits and codes.">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts">
-  <meta property="og:description" content="Thirteen reproducible open-science repositories: 17,372+ lines of pure-kernel Lean 4 (Erdős #883, Fonollosa, Gowers-Long), 593 cake_lpr proofs, SAT-SYNTH-BENCH, and independently verified computational artifacts.">
+  <meta property="og:description" content="Fourteen reproducible open-science repositories with Zenodo DOIs: 23,513+ lines of pure-kernel Lean 4 (Erdős #883, Erdős #504, Fonollosa, Gowers-Long), 593 cake_lpr proofs, SAT-SYNTH-BENCH, and independently verified computational artifacts.">
   <meta property="og:url" content="https://hamiltoneyeinc.github.io/">
   <meta property="og:image" content="https://hamiltoneyeinc.github.io/assets/qarena-profile-20261127.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -44,20 +44,22 @@
 <div class="card featured-card">
   <div class="meta-line">
     <span class="badge badge-live">Published 2026-12-02</span> &middot;
-    7,048 lines pure-kernel Lean 4 (<code>v4.33.1</code>) &middot; 23/23 <code>leanchecker</code> passed
+    13,189 new lines pure-kernel Lean 4 (<code>v4.33.1</code>) &middot; <code>leanchecker</code> verified
   </div>
   <h3>
     <a href="/posts/erdos883-pure-kernel-lean4-20261202/">
-      Pure-kernel Lean 4 formalization of Erd&odblac;s Problem #883 (Parts i &amp; ii), replacing 99 external SAT/LRAT files
+      Pure-kernel Lean 4 formalizations of Erd&odblac;s #883 (complete, JSP #5661) &amp; Erd&odblac;s #504 (open-research milestone)
     </a>
   </h3>
   <p>
-    Complete, unconditional Lean 4 formalization (<code>erdos883-lean</code>, commit <code>7309ba56</code>) matching
-    Google DeepMind's <code>FormalConjectures/ErdosProblems/883.lean</code> verbatim for both Part (i) and Part (ii)
+    Complete, unconditional Lean 4 formalization of Erd&odblac;s Problem #883 (<code>erdos883-lean v1.0.0</code>,
+    pinned commit <code>7309ba56</code>, <a href="https://github.com/TheJustinSunPrize/awards/pull/5661">Justin Sun Prize PR #5661</a>)
+    matching Google DeepMind's <code>FormalConjectures/ErdosProblems/883.lean</code> verbatim for both Part (i) and Part (ii)
     using only standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>; zero
-    <code>sorry</code>, zero <code>native_decide</code>). Claims Lean formalization credit only (credits Erd&odblac;s,
-    S&aacute;rk&ouml;zy, Jentges, and Della Pietra). Also updates <code>min-modulus-lean-certs</code> to <code>v1.1.0</code>
-    (9,255 lines, 133 audited declarations).
+    <code>sorry</code>, zero <code>native_decide</code>; claims Lean formalization credit only). Paired with
+    <code>erdos504-lean v0.1.0</code> (6,141 lines pure-kernel Lean 4 for Blumenthal's minimax-angle problem: all 5 classical
+    theorems, Sendov Band 1 and Band 2 upper half for all <code>n &ge; 3</code>, complete <code>N &le; 16</code>, and planar/transversal
+    reductions on the open Band 2 lower-half frontier) and <code>v1.1.0</code>/<code>v1.2.0</code> Lean 4 expansions across the archive.
   </p>
   <p style="margin-bottom:0;">
     <strong><a href="/posts/erdos883-pure-kernel-lean4-20261202/">Read the full release notes &rarr;</a></strong>
@@ -135,8 +137,8 @@
 
     <div class="stats-grid">
       <div class="stat-box">
-        <div class="stat-num">17,372+ LOC</div>
-        <div class="stat-label">Live pure-kernel Lean 4 (<code>v4.33.1</code>, standard axioms only, zero <code>native_decide</code>) across Erd&odblac;s #883, Fonollosa, and Gowers&ndash;Long</div>
+        <div class="stat-num">23,513+ LOC</div>
+        <div class="stat-label">Live pure-kernel Lean 4 (<code>v4.33.1</code>, standard axioms only, zero <code>native_decide</code>) across Erd&odblac;s #883, Erd&odblac;s #504, Fonollosa, and Gowers&ndash;Long</div>
       </div>
       <div class="stat-box">
         <div class="stat-num">593 proofs</div>
@@ -152,18 +154,20 @@
       </div>
     </div>
 
-    <h2>Live Published Repositories (13 Public Repos; 12 with Zenodo DOIs)</h2>
+    <h2>Live Published Repositories (14 Public Repos; 14 with Zenodo DOIs)</h2>
 
     <div class="card">
-      <h3>1. Erd&odblac;s Problem #883 (Parts i &amp; ii) — Pure-Kernel Lean 4 Formalization (<code>7309ba56</code>)</h3>
+      <h3>1. Erd&odblac;s Problem #883 (Parts i &amp; ii) — Pure-Kernel Lean 4 Formalization (<code>v1.0.0</code>, <code>7309ba56</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/erdos883-lean">erdos883-lean</a> &middot;
-        <a href="/posts/erdos883-pure-kernel-lean4-20261202/">Release Notes</a> &middot;
-        Apache-2.0
+        <a href="https://doi.org/10.5281/zenodo.24760128">DOI 10.5281/zenodo.24760128</a> &middot;
+        <a href="https://github.com/TheJustinSunPrize/awards/pull/5661">JSP-000734 PR #5661</a> &middot;
+        <a href="https://www.erdosproblems.com/883">Erd&odblac;s #883</a> &middot;
+        <a href="/posts/erdos883-pure-kernel-lean4-20261202/">Release Notes</a>
       </p>
       <p>
         7,048-line pure-kernel Lean 4 (<code>v4.33.1</code>, Mathlib; 23/23 <code>leanchecker</code> passed, standard axioms only,
-        zero <code>sorry</code>, zero <code>native_decide</code>) formalizing both Part (i) and Part (ii) verbatim against
+        zero <code>sorry</code>, zero <code>native_decide</code>, Apache-2.0) formalizing both Part (i) and Part (ii) verbatim against
         Google DeepMind's <code>FormalConjectures/ErdosProblems/883.lean</code>. Replaces all 99 external SAT/LRAT files in
         Cecil Jentges's Part (i) proof via 12-block Exact-Rank Ordered Hall + Quadratic-Bonferroni <code>decide</code> and
         exact rational Rankin bounds. Claims Lean formalization credit only (credits Erd&odblac;s, S&aacute;rk&ouml;zy, Jentges,
@@ -172,10 +176,29 @@
     </div>
 
     <div class="card">
-      <h3>2. Fonollosa Unique Multiset-Sum Conjecture — Lean 4 &amp; Exhaustive <code>n &le; 8</code> (<code>v1.1.0</code>)</h3>
+      <h3>2. Erd&odblac;s Problem #504 (Blumenthal's Minimax Angle) — Pure-Kernel Lean 4 Open-Research Milestone (<code>v0.1.0</code>)</h3>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/erdos504-lean">erdos504-lean</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24760130">DOI 10.5281/zenodo.24760130</a> &middot;
+        <a href="https://www.erdosproblems.com/504">Erd&odblac;s #504</a> &middot;
+        <a href="https://github.com/TheJustinSunPrize/awards/issues/5656">JSP #5656 Gap Note</a>
+      </p>
+      <p>
+        6,141-line pure-kernel Lean 4 (<code>v4.33.1</code>, Mathlib; 19 exported theorems, 10/10 <code>leanchecker</code> passed,
+        standard axioms only, zero <code>sorry</code>, zero <code>native_decide</code>, MIT) formalizing all 5 classical theorems of
+        <code>FormalConjectures/ErdosProblems/504.lean</code> (including the <code>2^n - 1</code> endpoint), all of Sendov's Band 1
+        and the entire Band 2 upper half (<code>3&middot;2^{n-2} &lt; N &le; 2^n</code>) for every <code>n &ge; 3</code>, complete
+        Sendov for <code>N &le; 16</code>, and new planar/transversal reductions isolating the sole remaining open band
+        (<code>5&middot;2^{n-3} &lt; N &le; 3&middot;2^{n-2}</code>, <code>n &ge; 5</code>) via <code>sendov_of_tb_bound</code>.
+        Published strictly as an open-research milestone (does not claim the full all-<code>N</code> Sendov theorem).
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>3. Fonollosa Unique Multiset-Sum Conjecture — Lean 4 &amp; Exhaustive <code>n &le; 8</code> (<code>v1.1.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/min-modulus-lean-certs">min-modulus-lean-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24685638">DOI 10.5281/zenodo.24685638</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24685637">DOI 10.5281/zenodo.24685637</a> &middot;
         <a href="https://raw.githubusercontent.com/hamiltoneyeinc/min-modulus-lean-certs/main/paper/main.pdf">Manuscript PDF</a>
       </p>
       <p>
@@ -188,14 +211,14 @@
     </div>
 
     <div class="card">
-      <h3>3. Gowers&ndash;Long 2-Increasing Triples — Lean 4 &amp; 300 <code>cake_lpr</code> Proofs (<code>v1.0.0</code>)</h3>
+      <h3>4. Gowers&ndash;Long 2-Increasing Triples — Lean 4 &amp; 300 <code>cake_lpr</code> Proofs (<code>v1.1.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/gowers-long-2inc-certs">gowers-long-2inc-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24685665">DOI 10.5281/zenodo.24685665</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24685664">DOI 10.5281/zenodo.24685664</a> &middot;
         <a href="https://raw.githubusercontent.com/hamiltoneyeinc/gowers-long-2inc-certs/main/paper/main.pdf">Manuscript PDF</a>
       </p>
       <p>
-        1,069-line standalone Lean 4 (7 audited theorems, standard axioms only) proving the 3-fold cyclic box lift (<code>L^3 &le; F(rqt)</code>)
+        Standalone Lean 4 (1,069+ lines, standard axioms only) proving the 3-fold cyclic box lift (<code>L^3 &le; F(rqt)</code>)
         and sharp <code>r &le; 3</code> discharging bounds (<code>5L &le; 4(Y+Z)</code> and <code>L^2 &le; 3YZ</code>), paired with <strong>300/300
         <code>cake_lpr</code></strong> verified UNSAT box certificates (293 non-cubic <code>r &ge; 3, rst &le; 600</code>, cubes <code>n = 4..8</code>,
         sharpened <code>F(8) &le; 21</code>, and <code>(6,8,13;25)</code>) plus five verified proof-mechanism barriers. General <code>r &ge; 4</code> remains open.
@@ -203,10 +226,10 @@
     </div>
 
     <div class="card">
-      <h3>4. <code>SAT-SYNTH-BENCH</code> Wave 3 Controlled Multi-Model Benchmark (<code>v1.0.0</code>)</h3>
+      <h3>5. <code>SAT-SYNTH-BENCH</code> Wave 3 Controlled Multi-Model Benchmark (<code>v1.0.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/sat-synth-bench">sat-synth-bench</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24685682">DOI 10.5281/zenodo.24685682</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24685681">DOI 10.5281/zenodo.24685681</a> &middot;
         <a href="https://raw.githubusercontent.com/hamiltoneyeinc/sat-synth-bench/main/paper/main.pdf">Manuscript PDF</a>
       </p>
       <p>
@@ -217,10 +240,10 @@
     </div>
 
     <div class="card">
-      <h3>5. Hardened Low-Error secp256k1 Quantum Point-Addition Circuit (<code>v1.0.0</code>, ECDLP.ai #1)</h3>
+      <h3>6. Hardened Low-Error secp256k1 Quantum Point-Addition Circuit (<code>v1.0.0</code>, ECDLP.ai #1)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/ecdlp-secp256k1-certs">ecdlp-secp256k1-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24637256">DOI 10.5281/zenodo.24637256</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24637255">DOI 10.5281/zenodo.24637255</a> &middot;
         <a href="https://github.com/ecdlp-contest/ecdlp-point-add/commit/f2b22a43e97aaf9866217da127a5aa50b884d599">ECDLP.ai #1 Commit</a>
       </p>
       <p>
@@ -232,10 +255,10 @@
     </div>
 
     <div class="card">
-      <h3>6. Single-Strand DNA Minimizer Orders Meeting the Kille Lower Bound (<code>v1.0.0</code>)</h3>
+      <h3>7. Single-Strand DNA Minimizer Orders Meeting the Kille Lower Bound (<code>v1.1.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/dna-minimizer-certs">dna-minimizer-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24637268">DOI 10.5281/zenodo.24637268</a>
+        <a href="https://doi.org/10.5281/zenodo.24637267">DOI 10.5281/zenodo.24637267</a>
       </p>
       <p>
         Five dual-verified single-strand native DNA (&sigma; = 4) k-mer minimizer orders: three exact optima attaining Kille et al.'s
@@ -246,25 +269,25 @@
     </div>
 
     <div class="card">
-      <h3>7. Machine-Checked Ramsey R(6,8) One-Vertex Non-Extendability Proof (<code>ramsey-n134-ext-unsat-v1.0.0</code>)</h3>
+      <h3>8. Machine-Checked Ramsey R(6,8) One-Vertex Non-Extendability Proof (<code>ramsey-n134-ext-unsat-v1.1.0</code>)</h3>
       <p class="meta-line">
-        <a href="https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.0.0/experiments/ramsey-n134-ext-unsat">verified-research (pinned tag)</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24636966">DOI 10.5281/zenodo.24636966</a>
+        <a href="https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.1.0/experiments/ramsey-n134-ext-unsat">verified-research (pinned tag)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24636965">DOI 10.5281/zenodo.24636965</a>
       </p>
       <p>
         HOL4/CakeML <code>cake_lpr</code>-verified (<code>s VERIFIED UNSAT</code>) 59.30 MB canonical LRAT refutation plus independent
-        <code>kissat 4.0.4</code> cross-solve and polarity check proving Cremer's fixed 134-vertex R(6,8) graph (312,826 clauses)
-        admits no one-vertex extension preserving its existing edges (not an upper bound on R(6,8)).
+        <code>kissat 4.0.4</code> cross-solve, polarity check, and standalone Lean 4 (<code>v4.33.1</code>) soundness proof for
+        Cremer's fixed 134-vertex R(6,8) graph (312,826 clauses) admitting no one-vertex extension preserving its existing edges (not an upper bound on R(6,8)).
       </p>
     </div>
 
     <div class="card">
-      <h3>8. Triangular-Grid Packing Coloring Proofs (<code>v1.0.0</code> + <code>v1.1.1</code> Addendum — 2 Repositories)</h3>
+      <h3>9. Triangular-Grid Packing Coloring Proofs (<code>v1.1.0</code> + <code>v1.2.0</code> Addendum — 2 Repositories)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24570796">DOI 10.5281/zenodo.24570796</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24570795">DOI 10.5281/zenodo.24570795</a> &middot;
         <a href="https://github.com/hamiltoneyeinc/packing-c1-addendum">packing-c1-addendum</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24598982">DOI 10.5281/zenodo.24598982</a>
+        <a href="https://doi.org/10.5281/zenodo.24596307">DOI 10.5281/zenodo.24596307</a>
       </p>
       <p>
         Tightens the (2,3)-packing chromatic number of the infinite triangular grid from [14, 24] to <strong>[15, 21]</strong>,
@@ -275,10 +298,10 @@
     </div>
 
     <div class="card">
-      <h3>9. Hexagonal &amp; Triangular Lattice Packing Lower Bounds (<code>v1.0.1</code>)</h3>
+      <h3>10. Hexagonal &amp; Triangular Lattice Packing Lower Bounds (<code>v1.1.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24598975">DOI 10.5281/zenodo.24598975</a>
+        <a href="https://doi.org/10.5281/zenodo.24596373">DOI 10.5281/zenodo.24596373</a>
       </p>
       <p>
         Eight compact binary LRAT proofs (verified by <code>cake_lpr</code> in 0.06 s total) paired with a finite single common-ball
@@ -288,10 +311,10 @@
     </div>
 
     <div class="card">
-      <h3>10. Fault-Tolerant Reversible Arithmetic &amp; Coherent AES Oracles (<code>v1.0.1</code>)</h3>
+      <h3>11. Fault-Tolerant Reversible Arithmetic &amp; Coherent AES Oracles (<code>v1.0.1</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24598971">DOI 10.5281/zenodo.24598971</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24595562">DOI 10.5281/zenodo.24595562</a> &middot;
         <a href="https://qarena.ai/u/christopherhamilton_r">Live QArena Profile</a>
       </p>
       <p>
@@ -303,10 +326,10 @@
     </div>
 
     <div class="card">
-      <h3>11. Lab-Constrained FREE-Divergence DNA Barcode Libraries (<code>v1.0.1</code>)</h3>
+      <h3>12. Lab-Constrained FREE-Divergence DNA Barcode Libraries (<code>v1.1.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24598974">DOI 10.5281/zenodo.24598974</a>
+        <a href="https://doi.org/10.5281/zenodo.24596441">DOI 10.5281/zenodo.24596441</a>
       </p>
       <p>
         Strict capacity improvements across <strong>10 of 10</strong> parameter pairs (n = 6..10, e &isin; {1, 2}) vs. Hawkins et al.
@@ -316,10 +339,10 @@
     </div>
 
     <div class="card">
-      <h3>12. Deterministic BN254 R1CS Output-Uniqueness Auditor (<code>v1.0.1</code>, Synthetic Z0 Suite)</h3>
+      <h3>13. Deterministic BN254 R1CS Output-Uniqueness Auditor (<code>v1.0.1</code>, Synthetic Z0 Suite)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/zk-r1cs-auditor">zk-r1cs-auditor</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24598985">DOI 10.5281/zenodo.24598985</a>
+        <a href="https://doi.org/10.5281/zenodo.24596222">DOI 10.5281/zenodo.24596222</a>
       </p>
       <p>
         Deterministic Z3 <code>QF_NIA</code> output-uniqueness auditor paired with a zero-shared-code blind R1CS witness-pair verifier
@@ -330,6 +353,7 @@
 
     <h2>Pending &amp; Preprint Status</h2>
     <ul>
+      <li><span class="badge badge-pending">Pending</span> <strong>Justin Sun Prize (<code>JSP-000734</code>):</strong> Open Lean formalization submission <a href="https://github.com/TheJustinSunPrize/awards/pull/5661"><code>TheJustinSunPrize/awards#5661</code></a> awaiting organizer mathematical &amp; Lean verification review (pinned to <code>erdos883-lean@7309ba56</code>).</li>
       <li><span class="badge badge-pending">Pending</span> <strong>arXiv <code>math.CO</code>:</strong> Triangular-grid packing manuscript awaiting endorsement (<code>4DKXSS</code>); companion Lean 4 / SAT manuscripts staged.</li>
       <li><span class="badge badge-pending">Archived</span> <strong>IACR ePrint:</strong> Submission <code>xxxx/113581</code> was declined Nov 29; full circuits, verifiers, and manuscript remain public in <code>qarena-circuit-certs</code>.</li>
       <li><span class="badge badge-pending">Archived</span> <strong>bioRxiv:</strong> Submission <code>BIORXIV/2026/769812</code> was declined Nov 28 under bioRxiv's institutional-affiliation requirement; code, data, and manuscript remain public on GitHub and Zenodo.</li>
@@ -339,8 +363,8 @@
       <p>
         <strong>Disclosure &amp; Licenses:</strong> None of this work has undergone formal academic peer review; model audits are internal
         adversarial checks, not peer review. AI models assisted code generation, verification scripts, and drafting this site; I choose
-        problems, invariants, stop/kill gates, and take responsibility for every claim. Original code is MIT; original proofs, data, and
-        manuscripts are CC-BY-4.0; archived QArena incumbents keep their original licenses per each repository's <code>NOTICE</code>.
+        problems, invariants, stop/kill gates, and take responsibility for every claim. Original code is MIT (Apache-2.0 for <code>erdos883-lean</code>);
+        original proofs, data, and manuscripts are CC-BY-4.0; archived QArena incumbents keep their original licenses per each repository's <code>NOTICE</code>.
       </p>
     </div>
   </main>
