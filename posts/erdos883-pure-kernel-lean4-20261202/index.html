@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pure-Kernel Lean 4 Formalization of Erdős Problem #883 (Parts i &amp; ii) — Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Complete pure-kernel Lean 4 (v4.33.1) formalization of both parts of Erdős Problem #883 verbatim against FormalConjectures: 7,048 lines, standard axioms only, 23/23 leanchecker passed, replacing 99 external SAT/LRAT files.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/erdos883-pure-kernel-lean4-20261202/">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/erdos883-pure-kernel-lean4-20261202/" aria-current="page">Dec 2 Release</a>
+        <a href="/posts/formal-proofs-sat-certs-and-bench-20261130/">Nov 30 Release</a>
+        <a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/">Nov 28 Release</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Pure-Kernel Lean 4 Formalization of Erd&odblac;s Problem #883 (Parts i &amp; ii)</h1>
+    <p class="lead">
+      A complete, unconditional Lean 4 (<code>v4.33.1</code>) formalization of both questions of Erd&odblac;s Problem #883,
+      matching Google DeepMind's <code>FormalConjectures/ErdosProblems/883.lean</code> verbatim, verified by
+      <code>leanchecker</code> (23/23 modules) using standard Lean foundations only — zero <code>sorry</code>,
+      zero custom axioms, and zero <code>native_decide</code> / <code>Lean.ofReduceBool</code>.
+    </p>
+
+    <div class="card">
+      <h2><code>erdos883-lean</code> — Complete Formalization &amp; Certificate Compression</h2>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/erdos883-lean">GitHub Repository</a> &middot;
+        Commit <code>7309ba56</code> &middot;
+        7,048 lines Lean 4 (<code>v4.33.1</code>) &middot;
+        Apache-2.0
+      </p>
+      <p>
+        <strong>Target statements:</strong> Formalizes both <code>Erdos883.erdos_883.parts.i</code> (every subset
+        <code>A &sube; {1, ..., n}</code> exceeding <code>&lfloor;n/2&rfloor; + &lfloor;n/3&rfloor; - &lfloor;n/6&rfloor;</code>
+        contains every odd cycle length <code>3 &le; l &le; &lfloor;n/3&rfloor; + 1</code> in its coprime graph) and
+        <code>Erdos883.erdos_883.parts.ii</code> (uniform eventual containment of <code>K_{1,l,l}</code> for every <code>l &ge; 1</code>).
+      </p>
+      <p>
+        <strong>Replacing external SAT certificates with pure-kernel checking:</strong> The underlying computer-assisted
+        proof of Part (i) by Cecil Jentges relied on 99 external SAT/LRAT instances and 167 floating-point computational blocks.
+        To eliminate external solver trust and compiler reflection (<code>native_decide</code>), this formalization restructures
+        all four regimes purely inside the Lean 4 kernel:
+      </p>
+      <ul>
+        <li><code>1 &le; n &le; 255</code> (<code>SmallRange.lean</code>): 12-block Exact-Rank Ordered Hall checked directly by kernel <code>decide</code>, eliminating all 99 external SAT/LRAT files.</li>
+        <li><code>256 &le; n &le; 5,000</code> (<code>PeriodBound.lean</code>, <code>MidRange*.lean</code>): exact discrepancy <code>D_Q = 3551/1001</code> over <code>Q5 = {3, 5, 7, 11, 13}</code> and Quadratic-Bonferroni weights checked in kernel.</li>
+        <li><code>5,000 &le; n &le; 10^9</code> &amp; <code>n &ge; 10^9</code> (<code>AnalyticMid*.lean</code>, <code>AnalyticTail*.lean</code>): exact rational minimal-divisor and zero-<code>C(s)</code> Rankin bounds.</li>
+        <li>Part (ii) (<code>Part2.lean</code>): elementary Prime-Number-Theorem-free formalization via minimum-degree K&odblac;v&aacute;ri&ndash;S&oacute;s&ndash;Tur&aacute;n and <code>k</code>-th moment Rankin bounds.</li>
+      </ul>
+      <p>
+        <strong>Verification receipts:</strong> Fresh-clone <code>lake build</code> passed in <code>78.37 s</code> (0 warnings),
+        <code>#print axioms</code> reports only <code>[propext, Classical.choice, Quot.sound]</code> on both theorems,
+        and <code>lake env leanchecker Erdos883.Main</code> passed on all <code>23/23</code> modules in <code>143.96 s</code>.
+      </p>
+      <p>
+        <strong>Attribution:</strong> This repository claims <em>Lean formalization credit only</em>. Mathematical authorship
+        of the problem and proofs belongs to P. Erd&odblac;s and G. N. S&aacute;rk&ouml;zy (1997), G. N. S&aacute;rk&ouml;zy
+        (1999), Cecil Jentges (2026), and Donald Della Pietra.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2><code>min-modulus-lean-certs</code> <code>v1.1.0</code> &amp; Cross-Repo Lean 4 Expansion</h2>
+      <p class="meta-line">
+        <a href="https://github.com/hamiltoneyeinc/min-modulus-lean-certs/releases/tag/v1.1.0">min-modulus-lean-certs v1.1.0</a> &middot;
+        <a href="https://github.com/hamiltoneyeinc">All Public Repositories</a>
+      </p>
+      <p>
+        <code>min-modulus-lean-certs v1.1.0</code> expanded its Lean 4 formalization to <strong>9,255 lines</strong>
+        and <strong>133 audited declarations</strong> (adding kernel-verified extremizers <code>Z_14</code>, <code>Z_62</code>,
+        <code>Z_254</code>, upper bounds at <code>(7, 124)</code> and <code>(8, 248)</code>, and Barriers 1 &amp; 4).
+        Companion pure-kernel <code>Init+Std</code> Lean 4 expansions for the lattice-packing, cube-and-conquer,
+        Gowers&ndash;Long, and Ramsey repositories are staged and releasing across <code>github.com/hamiltoneyeinc</code>.
+      </p>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+</body>
+</html>
