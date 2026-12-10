@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>11 Machine-Checked Ophthalmic Optics Preprints, Erd&#337;s #504 v0.2.0 &amp; QArena Archive &mdash; Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Eleven Lean 4 + independent float64 solver preprints across clinical ophthalmic optics (not yet peer reviewed), Erdős #504 v0.2.0 (40/40 leanchecker modules), and the Dec 9 QArena Zenodo dataset.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="11 Ophthalmic Optics Preprints, Erdős #504 v0.2.0 &amp; QArena Zenodo Archive (2026-12-09)">
+  <meta property="og:description" content="Eleven machine-checked ophthalmic optics preprints (not yet peer reviewed), Erdős #504 v0.2.0 pure-kernel Lean 4 expansion (40/40 modules), and the Dec 9 QArena Zenodo archive.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/formalgen-optics-and-erdos504-20261209/" aria-current="page">Dec 9 Optics &amp; Math</a>
+        <a href="/posts/qarena-world-records-sprint-20261209/">Dec 9 QArena</a>
+        <a href="/posts/erdos883-pure-kernel-lean4-20261202/">Dec 2 Release</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="meta-line">
+      <span class="badge badge-live">Release 2026-12-09</span> &middot;
+      11 Ophthalmic Optics Preprints (Not Yet Peer Reviewed) &middot; Erd&#337;s #504 v0.2.0 (40/40 Modules) &middot; QArena Zenodo Dataset
+    </div>
+    <h1>Eleven Machine-Checked Ophthalmic Optics Preprints, Erd&#337;s #504 v0.2.0, and the December 9 QArena Archive</h1>
+    <p class="lead">
+      This release packages thirteen open verification archives built on one local CPU server with zero paid cloud compute:
+      <strong>11 ophthalmic optics and optometry preprints</strong> pairing Lean 4.12.0 mathematical proofs (built with unmodified
+      upstream <code>lamm-mit/FormalGen</code>, commit <code>84c9d2a5</code>, standard axioms only) with independent float64 numerical
+      referee solvers (3D vector Snell ray-tracing, 2D Fourier wave optics, 2D bio-heat/FEM, Z3 SMT, and 3-grid Celik convergence);
+      <strong><code>erdos504-lean v0.2.0</code></strong> expanding pure-kernel Lean 4.33.1 coverage to 40/40 <code>leanchecker</code>-verified modules;
+      and the permanent Zenodo ledger for the <strong>December 9 QArena sprint</strong> (179 combined live Rank #1 records across 55 boards).
+    </p>
+
+    <div class="card">
+      <p style="margin:0;">
+        <strong>Peer-Review &amp; Scope Disclosure:</strong> Every ophthalmic optics manuscript below is a <strong>preprint &mdash; not yet peer reviewed</strong>.
+        Lean 4 theorems prove mathematical properties of the declared optical and physical models under standard axioms
+        (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>) only. Numerical solvers, modeled clinical witnesses,
+        and engineering reference tools are <strong>not</strong> FDA-cleared medical devices, regulatory safety clearances, or clinical prescribing directives.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>1. Eleven FormalGen Ophthalmic Optics Preprints (P01&ndash;P11)</h2>
+      <p>
+        Each repository includes the full preprint PDF, Typst source, Lean 4.12.0 proof modules (verified against pinned upstream <code>lamm-mit/FormalGen</code> commit <code>84c9d2a5</code>), independent float64 numerical verification scripts, and SHA-256 checksums.
+      </p>
+      <div style="overflow-x:auto;">
+        <table style="width:100%; border-collapse:collapse; font-size:0.92rem;">
+          <thead>
+            <tr>
+              <th style="text-align:left; width:56px;">ID</th>
+              <th style="text-align:left;">Preprint Title &amp; Technical Scope</th>
+              <th style="text-align:left; width:175px;">Artifacts</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>P01</strong></td>
+              <td><strong>Formal Verification of Coupled Contact-Lens First-Trial Optics: Proved Failure Regimes of Clinical Rules of Thumb, Independent Real-Ray Analysis, and Discrete Catalog Selection</strong><br><span style="color:#475569;font-size:0.86rem;">Proves sub-4D / meridional cylinder vertexing regimes, two-meridian GP tear-lens laws, and discrete 16 CFR &sect;315.2 catalog selection alongside independent real-ray validation.</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p01-verified-cl-optics">GitHub</a> &middot; <span data-doi-slot="p01-verified-cl-optics"><a href='https://doi.org/10.5281/zenodo.25052789'>Zenodo (10.5281/zenodo.25052789)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P02</strong></td>
+              <td><strong>Formal Identifiability Bounds and Nonlinear Finite-Element Ambiguity Analysis for Goldmann Applanation Tonometry</strong><br><span style="color:#475569;font-size:0.86rem;">Proves formal non-identifiability bounds for Goldmann applanation tonometry across cornea thickness, modulus, and curvature alongside nonlinear FEM biomechanical ambiguity counterexamples.</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p02-tonometry-identifiability">GitHub</a> &middot; <span data-doi-slot="p02-tonometry-identifiability"><a href='https://doi.org/10.5281/zenodo.25052793'>Zenodo (10.5281/zenodo.25052793)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P03</strong></td>
+              <td><strong>Formal Safe-Vault Window Laws for Scleral Contact Lenses: Coupled Settling Dynamics, Multi-Layer Oxygen Transport, and Nonlinear Monod Breakdown</strong><br><span style="color:#475569;font-size:0.86rem;">Proves coupled scleral lens settling ODE bounds and multi-layer oxygen transport windows, exposing where linear models diverge from nonlinear Monod corneal consumption.</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p03-scleral-settling-oxygen">GitHub</a> &middot; <span data-doi-slot="p03-scleral-settling-oxygen"><a href='https://doi.org/10.5281/zenodo.25052797'>Zenodo (10.5281/zenodo.25052797)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P04</strong></td>
+              <td><strong>Whole-Domain Formal Verification of Ophthalmic Light-Safety and Pediatric Red-Light Retinal Exposure Bounds</strong><br><span style="color:#475569;font-size:0.86rem;">Whole-domain Lean 4 worst-case corner analysis of ophthalmic retinal exposure coupled to 3D vector Snell ray-tracing and 2D 4-layer RPE bio-heat modeling (pediatric short-eye RLRL).</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p04-ophthalmic-light-safety">GitHub</a> &middot; <span data-doi-slot="p04-ophthalmic-light-safety"><a href='https://doi.org/10.5281/zenodo.25052801'>Zenodo (10.5281/zenodo.25052801)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P05</strong></td>
+              <td><strong>Formal Separation of Ordered Prescription, Lensometer Target, and As-Worn Spectacle Power</strong><br><span style="color:#475569;font-size:0.86rem;">Formal Keating-matrix separation of ordered manifest Rx, compensated bench lensometer target, and as-worn oblique power; exposes &gt;0.25 D 8-base wrap residual and oblique Prentice prism.</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p05-spectacle-remake-auditor">GitHub</a> &middot; <span data-doi-slot="p05-spectacle-remake-auditor"><a href='https://doi.org/10.5281/zenodo.25052804'>Zenodo (10.5281/zenodo.25052804)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P06</strong></td>
+              <td><strong>Formal Optical-Tolerance and Treatment-Zone Defocus Bounds for Myopia-Control Lenses</strong><br><span style="color:#475569;font-size:0.86rem;">Machine-checked optical-tolerance and treatment-zone defocus bounds for myopia-control lenses coupled to 2D Fourier wave-optics MTF sweeps under pupil variation and decentration.</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p06-myopia-tolerance-benchmark">GitHub</a> &middot; <span data-doi-slot="p06-myopia-tolerance-benchmark"><a href='https://doi.org/10.5281/zenodo.25052810'>Zenodo (10.5281/zenodo.25052810)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P07</strong></td>
+              <td><strong>Modeled Eyelid Heating and Surface Thermal Dose in Meibomian Gland Dysfunction</strong><br><span style="color:#475569;font-size:0.86rem;">Modeled eyelid heating and CEM43 surface thermal dose comparisons for MGD therapies across independent finite-difference solvers with 3-grid Celik convergence checks.</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p07-thermal-mgd-dose-law">GitHub</a> &middot; <span data-doi-slot="p07-thermal-mgd-dose-law"><a href='https://doi.org/10.5281/zenodo.25052814'>Zenodo (10.5281/zenodo.25052814)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P08</strong></td>
+              <td><strong>Formal Non-Comparability and Abstention Laws for Cross-Device Corneal Tomography Progression Referrals</strong><br><span style="color:#475569;font-size:0.86rem;">Formal non-comparability and abstention equivalence theorems for cross-device corneal tomography progression referrals (SimK vs. two-surface Gaussian power + 6-DOF alignment residuals).</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p08-tomography-comparability">GitHub</a> &middot; <span data-doi-slot="p08-tomography-comparability"><a href='https://doi.org/10.5281/zenodo.25052820'>Zenodo (10.5281/zenodo.25052820)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P09</strong></td>
+              <td><strong>Intraocular Lens Formula Contradiction Atlas: Domain Failures, Post-LASIK Index-Error Laws, Whole-Box SMT Bounds, and 3D Thick-Lens Ray-Tracing Verification</strong><br><span style="color:#475569;font-size:0.86rem;">IOL formula contradiction atlas combining Lean 4 SRK/T cusp and post-LASIK keratometric index-error proofs, Z3 SMT whole-box contradiction witnesses (&ge;1.00 D), and 3D thick-lens Snell refereeing.</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p09-iol-formula-atlas">GitHub</a> &middot; <span data-doi-slot="p09-iol-formula-atlas"><a href='https://doi.org/10.5281/zenodo.25052822'>Zenodo (10.5281/zenodo.25052822)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P10</strong></td>
+              <td><strong>The Miotic&ndash;Multifocal Paradox and Mesopic Illuminance Window in Presbyopia Pharmaco-Optical Co-Management</strong><br><span style="color:#475569;font-size:0.86rem;">Formal PK/PD + wave-optics analysis of presbyopia miotics (pilocarpine, aceclidine) co-managed with multifocal contact lenses, proving opposite center-near vs. center-distance crossover regimes and dusk illuminance windows.</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p10-presbyopia-pharmaco-stack">GitHub</a> &middot; <span data-doi-slot="p10-presbyopia-pharmaco-stack"><a href='https://doi.org/10.5281/zenodo.25052828'>Zenodo (10.5281/zenodo.25052828)</a></span></td>
+            </tr>
+            <tr>
+              <td><strong>P11</strong></td>
+              <td><strong>Capillary Shielding and Optical Degradation Before a Model Tear-Film Breakup Threshold</strong><br><span style="color:#475569;font-size:0.86rem;">Thin-film capillary leveling PDE and 2D wavefront optics demonstrating capillary shielding and optical Strehl/cylinder degradation prior to a model tear-film breakup threshold.</span></td>
+              <td style="white-space:nowrap;"><a href="https://github.com/hamiltoneyeinc/p11-tear-bv-stability-odes">GitHub</a> &middot; <span data-doi-slot="p11-tear-bv-stability-odes"><a href='https://doi.org/10.5281/zenodo.25059343'>Zenodo (10.5281/zenodo.25059343)</a></span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>2. Erd&#337;s Problem #504 (<code>erdos504-lean v0.2.0</code>) &mdash; Pure-Kernel Lean 4.33.1</h2>
+      <p>
+        Expands our earlier <code>v0.1.0</code> formalization of Blumenthal&rsquo;s minimax-angle problem
+        (<code>FormalConjectures/ErdosProblems/504.lean</code>) to <strong>40/40 <code>leanchecker</code>-verified Lean 4.33.1 modules</strong>
+        (14 new modules beyond <code>v0.1.0</code>), with zero <code>sorry</code>, zero <code>native_decide</code>, and strictly
+        <code>[propext, Classical.choice, Quot.sound]</code>.
+      </p>
+      <ul>
+        <li><strong>Complete pure-kernel Sendov through <code>N &le; 64</code>:</strong> proves <code>sendov_n3</code>, <code>sendov_n4</code>, <code>sendov_n5</code> (closing <code>N = 21</code>), and <code>sendov_n6</code> (closing <code>N = 41</code>).</li>
+        <li><strong>All-<code>n</code> structural bounds &amp; reductions:</strong> proves Sendov Band 1 and Band 2 upper half for every <code>n &ge; 3</code>, the all-<code>n</code> uniform stride bound <code>3N &lt; 2^(n+1)</code>, cyclic rotation &amp; polarity-relabeling compressions, and exact conditional bridges (<code>sendov_of_tb_bound</code>, <code>sendov_all_n_of_rotatedHalving</code>).</li>
+        <li><strong>Honest completeness notice:</strong> <strong>No <code>JSP-000404</code> award claim is made.</strong> The open band <code>5&middot;2^(n-3) &lt; N &le; 3&middot;2^(n-2)</code> for <code>n &ge; 7</code> remains open.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <a href="https://github.com/hamiltoneyeinc/erdos504-lean">GitHub (<code>v0.2.0</code>)</a> &middot;
+        Zenodo Concept DOI: <a href="https://doi.org/10.5281/zenodo.24760130"><code>10.5281/zenodo.24760130</code></a> &middot;
+        <code>v0.2.0</code> Deposit: <span data-doi-slot="erdos504-lean-v0.2.0"><a href='https://doi.org/10.5281/zenodo.25051455'>Zenodo (10.5281/zenodo.25051455)</a></span>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>3. QArena World-Record Sprints Zenodo Dataset (December 2026)</h2>
+      <p>
+        Archives the checksum-verified leaderboard summaries, scores, SHA-256 digests, attribution notices, and canonical QArena
+        <code>CC-BY-4.0</code> artifact links for the <a href="/posts/qarena-world-records-sprint-20261209/">December 9 2-hour sprint</a>
+        (90 new live Rank #1 records across 38 boards, 0 rejections; 179 combined live Rank #1 across 55 boards as of 2026-12-09 05:36 EST).
+        Publishes verification ledgers only; proprietary solver code is withheld.
+      </p>
+      <p style="margin-bottom:0;">
+        <a href="/posts/qarena-world-records-sprint-20261209/">Full Dec 9 Sprint Post</a> &middot;
+        <a href="https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/qarena-world-records-2026-12-09">GitHub Ledger</a> &middot;
+        Zenodo Dataset: <span data-doi-slot="qarena-world-records-2026-12-09"><a href='https://doi.org/10.5281/zenodo.25051405'>Zenodo (10.5281/zenodo.25051405)</a></span>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>4. Clinical Tooling &amp; Commercial Verification Packs (Inbound)</h2>
+      <p>
+        Alongside the open Apache-2.0 preprints and proof repositories above, two focused commercial tracks are available for
+        clinicians, optical laboratories, and optical engineering teams:
+      </p>
+      <ul>
+        <li><strong>Standalone Chairside Optical Suite for Eligible U.S. O.D.s ($36/year billed annually; $3/month equivalent):</strong> Browser-local contact lens optical calculator, 84-lens parameter reference (compiled from published fitting guides, checked 2026-12), and spectacle/PAL remake auditor &mdash; gated by automated CMS NPPES (<code>152W*</code>) eligibility + licensure attestation, enforcing zero clinical input transmission via CSP <code>connect-src 'none'</code>.</li>
+        <li><strong>Fixed-Scope Synthetic Verification Packs (Inbound Licensing):</strong>
+          (1) <strong>P05 Spectacle &amp; PAL Remake QA Pack</strong> for optical laboratories ($2,500 evaluation / $7,500/yr);
+          (2) <strong>P06 Myopia-Control Optical Tolerance Benchmark Pack</strong> for lens R&amp;D ($2,000 evaluation / $6,000/yr);
+          (3) <strong>P04 Ophthalmic Light-Safety Bench-Design Pack</strong> for instrument engineering pre-qualification ($5,000 evaluation / $15,000/yr, inbound only prior to peer-reviewed bench validation).</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        Academic collaboration, bench validation, or commercial licensing inquiries:
+        <a href="mailto:christopherhamiltonresearch@gmail.com"><code>christopherhamiltonresearch@gmail.com</code></a>
+      </p>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+</body>
+</html>
