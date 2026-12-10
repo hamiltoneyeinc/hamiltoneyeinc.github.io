@@ -1,0 +1,41 @@
+# Christopher Hamilton, O.D. — Verifier-Gated Research
+
+> Independent research archive of Christopher Hamilton, O.D. (ORCID 0009-0007-5367-8615), a practicing optometrist building machine-checked Lean 4 formalizations, SAT/cake_lpr proofs, fault-tolerant quantum circuits, and reproducible ophthalmic optics preprints on one local CPU server with deterministic verification. None of these preprints have undergone formal academic peer review.
+
+## Author Identity
+- Name: Christopher Hamilton, O.D.
+- ORCID: https://orcid.org/0009-0007-5367-8615
+- Contact: christopherhamiltonresearch@gmail.com
+- GitHub: https://github.com/hamiltoneyeinc
+- Website: https://hamiltoneyeinc.github.io/
+- Atom Feed: https://hamiltoneyeinc.github.io/feed.xml
+- QArena Profile: https://qarena.ai/u/christopherhamilton_r
+- solver.rocks Profile: https://solver.rocks/solver/hamiltoneyeinc
+
+## Headline Verified Works (Zenodo DOIs & Repositories)
+- [Erdős Problem #883 Pure-Kernel Lean 4 Formalization (v1.0.0)](https://github.com/hamiltoneyeinc/erdos883-lean): 7,048 LOC Lean 4.33.1, 23/23 leanchecker passed, standard axioms only, zero sorry/native_decide. Zenodo DOI: https://doi.org/10.5281/zenodo.24760128 — DeepMind PR: https://github.com/google-deepmind/formal-conjectures/pull/9158
+- [Erdős Problem #504 Partial Pure-Kernel Lean 4 Formalization (v0.2.0)](https://github.com/hamiltoneyeinc/erdos504-lean): 40/40 leanchecker-verified Lean 4.33.1 modules covering complete Sendov through N <= 64 and all-n reductions (general n >= 7 open; no prize claim). Zenodo DOI: https://doi.org/10.5281/zenodo.24760130
+- [ECDLP.ai secp256k1 Point-Addition Circuit (#1 Leaderboard)](https://github.com/hamiltoneyeinc/ecdlp-secp256k1-certs): 1,306-qubit hardened LFA2 circuit (score 1,083,444,540; -7.77% vs prior #1). Zenodo DOI: https://doi.org/10.5281/zenodo.24637255 — Leaderboard: https://www.ecdlp.ai/?track=point-add-secp256k1-v1
+- [QArena Fault-Tolerant Circuits & Dec 9 World-Record Sprint Dataset](https://github.com/hamiltoneyeinc/qarena-circuit-certs): Verified quantum circuits and Dec 9 sprint archive (179 live #1 across 55 boards at Dec 9 snapshot; 177 live across 54 boards as of Dec 10). Zenodo DOIs: https://doi.org/10.5281/zenodo.24595562 and https://doi.org/10.5281/zenodo.25051404
+- [SAT-SYNTH-BENCH Wave 3 Controlled Benchmark](https://github.com/hamiltoneyeinc/sat-synth-bench): 216 frozen calls, 60 held-out instances, offline cake_lpr verification, observed null conjunctive outcome disclosed. Zenodo DOI: https://doi.org/10.5281/zenodo.24685681
+- [Fonollosa Unique Multiset-Sum Conjecture (v1.1.0)](https://github.com/hamiltoneyeinc/min-modulus-lean-certs): 9,255 LOC Lean 4 + exhaustive C++17 cyclic verification through n <= 8. Zenodo DOI: https://doi.org/10.5281/zenodo.24685637
+- [Gowers–Long 2-Increasing Triples (v1.1.0)](https://github.com/hamiltoneyeinc/gowers-long-2inc-certs): 1,612 LOC Lean 4 + 300/300 cake_lpr UNSAT box certificates. Zenodo DOI: https://doi.org/10.5281/zenodo.24685664
+- [Triangular-Grid Packing Coloring Proofs (v1.1.0 + v1.2.0 Addendum)](https://github.com/hamiltoneyeinc/triangular-grid-packing-certs): Tightens (2,3)-packing chromatic number to [15, 21] and 2-quasi-packing to [13, 18]. Zenodo DOIs: https://doi.org/10.5281/zenodo.24570795 and https://doi.org/10.5281/zenodo.24596307
+- [Hexagonal & Triangular Lattice Packing Lower Bounds (v1.1.0)](https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4): 8 cake_lpr binary LRAT proofs certifying 11 lower bounds. Zenodo DOI: https://doi.org/10.5281/zenodo.24596373
+- [DNA Barcode & Minimizer Certificates](https://github.com/hamiltoneyeinc/dna-freebarcodes-certs): 10/10 strict capacity gains for FREE-divergence DNA barcodes (DOI: https://doi.org/10.5281/zenodo.24596441) and 3 exact Kille-bound DNA minimizers (https://github.com/hamiltoneyeinc/dna-minimizer-certs, DOI: https://doi.org/10.5281/zenodo.24637267).
+- [Deterministic BN254 R1CS Output-Uniqueness Auditor](https://github.com/hamiltoneyeinc/zk-r1cs-auditor): Z3 QF_NIA auditor + independent blind witness-pair verifier. Zenodo DOI: https://doi.org/10.5281/zenodo.24596222
+- [Ramsey R(6,8) One-Vertex Non-Extendability Proof](https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.1.0/experiments/ramsey-n134-ext-unsat): 59.30 MB cake_lpr LRAT proof + Lean 4 soundness proof for Cremer's 134-vertex graph. Zenodo DOI: https://doi.org/10.5281/zenodo.24636965
+- [FormalGen Ophthalmic Optics Preprints (P01–P11)](https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/): 11 Lean 4.12.0 + numerical solver ophthalmic optics preprints archived on Zenodo (not yet peer reviewed).
+
+## Release Write-Ups
+- [Dec 9 Optics Preprints, Erdős #504 v0.2.0 & QArena Dataset](https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/)
+- [Dec 9 QArena 2-Hour World-Record Sprint](https://hamiltoneyeinc.github.io/posts/qarena-world-records-sprint-20261209/)
+- [Dec 2 Erdős #883 Complete & #504 Partial Pure-Kernel Lean 4](https://hamiltoneyeinc.github.io/posts/erdos883-pure-kernel-lean4-20261202/)
+- [Nov 30 Fonollosa, Gowers–Long & SAT-SYNTH-BENCH](https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/)
+- [Nov 28 ECDLP.ai #1, DNA Minimizers & Ramsey R(6,8)](https://hamiltoneyeinc.github.io/posts/secp256k1-dna-minimizers-ramsey-20261128/)
+- [Nov 27 Initial Six Reproducible Results](https://hamiltoneyeinc.github.io/posts/72-hours-verifier-gated-research/)
+
+## Scope & Disclosure
+- Every published result is gated by an independent deterministic checker (Lean 4 kernel / `leanchecker`, `cake_lpr`, Z3, exact circuit simulators) that anyone can rerun locally.
+- None of the manuscripts or preprints have undergone formal peer review. Model audits are internal checks, not peer review.
+- Clinical practice (Hamilton Eye Inc) is separate from independent mathematics, quantum computing, and verification research.
