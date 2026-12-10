@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
+  <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
+  <link href="https://hamiltoneyeinc.github.io/"/>
+  <updated>2026-12-10T19:15:00Z</updated>
+  <id>https://hamiltoneyeinc.github.io/</id>
+  <author>
+    <name>Christopher Hamilton, O.D.</name>
+    <email>christopherhamiltonresearch@gmail.com</email>
+    <uri>https://orcid.org/0009-0007-5367-8615</uri>
+  </author>
+
+  <entry>
+    <title>11 Machine-Checked Ophthalmic Optics Preprints (P01–P11), Erdős #504 v0.2.0, and the Dec 9 QArena Archive</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/</id>
+    <updated>2026-12-10T15:11:28Z</updated>
+    <summary>Thirteen open verification archives: eleven ophthalmic optics preprints (P01–P11, Lean 4.12.0 + independent numerical solvers, not yet peer reviewed), erdos504-lean v0.2.0 (40/40 leanchecker-verified pure-kernel modules), and the Dec 9 QArena Zenodo dataset (DOI 10.5281/zenodo.25051405).</summary>
+  </entry>
+
+  <entry>
+    <title>QArena December 9 World-Record Sprint: +90 New Live Rank #1 Records</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/qarena-world-records-sprint-20261209/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/qarena-world-records-sprint-20261209/</id>
+    <updated>2026-12-09T10:36:44Z</updated>
+    <summary>Ninety verifier-accepted Rank #1 submissions across 38 QArena boards (0 rejections), reaching 179 live Rank #1 cells across 55 boards at the Dec 9 census snapshot.</summary>
+  </entry>
+
+  <entry>
+    <title>Complete Pure-Kernel Lean 4 Formalization of Erdős Problem #883 (Parts i and ii)</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/erdos883-pure-kernel-lean4-20261202/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/erdos883-pure-kernel-lean4-20261202/</id>
+    <updated>2026-12-02T21:32:54Z</updated>
+    <summary>7,048 lines of pure-kernel Lean 4.33.1 / Mathlib formalizing Erdős #883 Parts i and ii (23/23 leanchecker verified, standard axioms only), plus partial erdos504-lean v0.1.0 and 112 QArena sprint records.</summary>
+  </entry>
+
+  <entry>
+    <title>Pure-Kernel Lean 4 Proofs (Fonollosa, Gowers–Long), 300 cake_lpr UNSAT Boxes, and SAT-SYNTH-BENCH Wave 3</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/</id>
+    <summary>Machine-checked Lean 4 and cake_lpr certificates for Fonollosa Conjecture 1 and Gowers–Long, plus the 216-call controlled SAT-SYNTH-BENCH Wave 3 release with honest null reporting.</summary>
+    <updated>2026-11-30T13:34:41Z</updated>
+  </entry>
+
+  <entry>
+    <title>Hardened secp256k1 Quantum Point Addition (#1 on ECDLP.ai), Exact DNA Minimizers, and Ramsey R(6,8) UNSAT</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/secp256k1-dna-minimizers-ramsey-20261128/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/secp256k1-dna-minimizers-ramsey-20261128/</id>
+    <updated>2026-11-28T22:01:38Z</updated>
+    <summary>1,306-qubit secp256k1 point-addition circuit accepted at #1 on ECDLP.ai (1,083,444,540, -7.77%), five dual-verified single-strand DNA minimizer orders, and a cake_lpr R(6,8) non-extendability certificate.</summary>
+  </entry>
+
+  <entry>
+    <title>72 Hours of Verifier-Gated Research on One CPU Box</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/72-hours-verifier-gated-research/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/72-hours-verifier-gated-research/</id>
+    <updated>2026-11-27T22:28:00Z</updated>
+    <summary>Improved machine-checked bounds on triangular-grid packing colorings (15 &lt;= chi^{2,3}_rho(T) &lt;= 21, chi_{S_2}(T) in [13, 18]), 18 dual-verified QArena arithmetic/AES circuits, 10 lab-constrained DNA barcode libraries, and a deterministic BN254 R1CS auditor.</summary>
+  </entry>
+</feed>
