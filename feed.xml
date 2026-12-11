@@ -12,6 +12,14 @@
   </author>
 
   <entry>
+    <title>Optics Statcheck: Formal Verification of Published Eye-Care Calculations (Lean 4.33.1 + FormalGen + Z3/CP-SAT)</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/</id>
+    <updated>2026-12-10T23:59:00Z</updated>
+    <summary>Apache-2.0 preprint (not yet peer reviewed): 14 Lean 4.33.1 theorems + Z3/CP-SAT rounding-interval audit of 2,069 PMC OA eye-care articles (60/244 retained primary studies rounding-UNSAT; DOI 10.5281/zenodo.25076287).</summary>
+  </entry>
+
+  <entry>
     <title>11 Machine-Checked Ophthalmic Optics Preprints (P01–P11), Erdős #504 v0.2.0, and the Dec 9 QArena Archive</title>
     <link href="https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/"/>
     <id>https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/</id>

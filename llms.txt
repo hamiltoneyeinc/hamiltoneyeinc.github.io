@@ -13,6 +13,7 @@
 - solver.rocks Profile: https://solver.rocks/solver/hamiltoneyeinc
 
 ## Headline Verified Works (Zenodo DOIs & Repositories)
+- [Optics Statcheck (v1.0.0)](https://github.com/hamiltoneyeinc/optics-statcheck): 14 Lean 4.33.1 theorems + passing 25-theorem FormalGen artifact + Z3/CP-SAT rounding-interval audit of 2,069 PMC OA eye papers (60/244 retained primary studies rounding-UNSAT; pseudonymized public tables). Zenodo DOI: https://doi.org/10.5281/zenodo.25076287
 - [Erdős Problem #883 Pure-Kernel Lean 4 Formalization (v1.0.0)](https://github.com/hamiltoneyeinc/erdos883-lean): 7,048 LOC Lean 4.33.1, 23/23 leanchecker passed, standard axioms only, zero sorry/native_decide. Zenodo DOI: https://doi.org/10.5281/zenodo.24760128 — DeepMind PR: https://github.com/google-deepmind/formal-conjectures/pull/9158
 - [Erdős Problem #504 Partial Pure-Kernel Lean 4 Formalization (v0.2.0)](https://github.com/hamiltoneyeinc/erdos504-lean): 40/40 leanchecker-verified Lean 4.33.1 modules covering complete Sendov through N <= 64 and all-n reductions (general n >= 7 open; no prize claim). Zenodo DOI: https://doi.org/10.5281/zenodo.24760130
 - [ECDLP.ai secp256k1 Point-Addition Circuit (#1 Leaderboard)](https://github.com/hamiltoneyeinc/ecdlp-secp256k1-certs): 1,306-qubit hardened LFA2 circuit (score 1,083,444,540; -7.77% vs prior #1). Zenodo DOI: https://doi.org/10.5281/zenodo.24637255 — Leaderboard: https://www.ecdlp.ai/?track=point-add-secp256k1-v1
@@ -28,6 +29,7 @@
 - [FormalGen Ophthalmic Optics Preprints (P01–P11)](https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/): 11 Lean 4.12.0 + numerical solver ophthalmic optics preprints archived on Zenodo (not yet peer reviewed).
 
 ## Release Write-Ups
+- [Dec 10 Optics Statcheck: Formal Verification of Published Eye-Care Calculations](https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/)
 - [Dec 9 Optics Preprints, Erdős #504 v0.2.0 & QArena Dataset](https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/)
 - [Dec 9 QArena 2-Hour World-Record Sprint](https://hamiltoneyeinc.github.io/posts/qarena-world-records-sprint-20261209/)
 - [Dec 2 Erdős #883 Complete & #504 Partial Pure-Kernel Lean 4](https://hamiltoneyeinc.github.io/posts/erdos883-pure-kernel-lean4-20261202/)
