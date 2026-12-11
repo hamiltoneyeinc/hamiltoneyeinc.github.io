@@ -12,6 +12,14 @@
   </author>
 
   <entry>
+    <title>The Silent Zone of Retinal AI (Lean 4.33.1 + FormalGen + CP-SAT; Academic/Non-Commercial License)</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/silent-zone-retinal-ai/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/silent-zone-retinal-ai/</id>
+    <updated>2026-12-11T02:36:50Z</updated>
+    <summary>Preprint (not yet peer reviewed; commercial &amp; patent rights reserved): 55,808 Messidor-2 inferences across 4 DR models uncovering up to 40.0 pp quality-passing sensitivity drops and exact CP-SAT overread infeasibility (DOI 10.5281/zenodo.25076753).</summary>
+  </entry>
+
+  <entry>
     <title>Optics Statcheck: Formal Verification of Published Eye-Care Calculations (Lean 4.33.1 + FormalGen + Z3/CP-SAT)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/"/>
     <id>https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/</id>

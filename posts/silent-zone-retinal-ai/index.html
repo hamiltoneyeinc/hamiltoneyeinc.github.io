@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Silent Zone of Retinal AI &mdash; Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Preprint (not yet peer reviewed; Academic &amp; Non-Commercial Research License): Lean 4.33.1 + FormalGen + linear-RGB anterior-segment optics + OR-Tools CP-SAT audit across all 1,744 Messidor-2 images and 4 DR architectures.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/silent-zone-retinal-ai/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Silent Zone of Retinal AI: Machine-Checked Optical Models &amp; Triage Frontier">
+  <meta property="og:description" content="14 Lean 4.33.1 theorems, passing 29-theorem FormalGen artifact, and 55,808 Messidor-2 inferences uncovering quality-passing sensitivity drops up to 40 pp under elderly anterior-segment optics.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/silent-zone-retinal-ai/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/silent-zone-retinal-ai/" aria-current="page">Silent-Zone Retinal AI</a>
+        <a href="/posts/optics-statcheck-20261210/">Optics Statcheck</a>
+        <a href="/posts/formalgen-optics-and-erdos504-20261209/">Dec 9 Optics &amp; Math</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="meta-line">
+      <span class="badge badge-live">Retinal AI Preprint</span> &middot;
+      Academic &amp; Non-Commercial Research License (Commercial &amp; Patent Rights Reserved) &middot; Lean 4.33.1 + FormalGen + CP-SAT
+    </div>
+    <h1>The Silent Zone of Retinal AI: Machine-Checked Optical Models and Capacity-Constrained Triage</h1>
+    <p class="lead">
+      Pairing <strong>14 machine-checked Lean 4.33.1 theorems</strong> (<code>SilentZoneRetinalAI</code>, standard axioms only),
+      a passing <strong>29-theorem FormalGen artifact</strong> (unmodified upstream <code>lamm-mit/FormalGen</code> commit <code>84c9d2a5</code>),
+      relative linear-RGB (<code>IEC 61966-2-1</code>) anterior-segment optical forward cascades, and exact OR-Tools CP-SAT
+      integer triage optimization across all <strong>1,744 external Messidor-2 eye images</strong> and four MIT-licensed DR
+      architectures (<code>55,808</code> deterministic <code>float32</code> inferences), this preprint characterizes how
+      sub-catastrophic elderly anterior-segment degradations erode diagnostic sensitivity behind automated image quality gates.
+    </p>
+
+    <div class="card">
+      <p style="margin:0;">
+        <strong>Peer-Review, Scope &amp; IP Notice:</strong> This manuscript is a <strong>preprint &mdash; not yet peer reviewed</strong>.
+        <strong>Patent Pending</strong> (U.S. Provisional Patent Application No. <code>64/217,178</code>, filed December 10, 2026).
+        Code and proofs are released strictly under an <strong>Academic &amp; Non-Commercial Research License</strong>
+        (free for peer review and non-commercial academic verification; <strong>no commercial use and no patent license granted</strong>).
+        Forward perturbations are parameterized synthetic proxies on public Messidor-2 images rather than paired clinical photography
+        or FDA-locked commercial devices; a 100-image blinded clinician gradability packet is staged offline (not yet human-graded).
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Verified Findings Across All 1,744 Messidor-2 Eye Images (55,808 Inferences)</h2>
+      <ul>
+        <li><strong>Strong clean baseline:</strong> Four MIT-licensed DR models (<code>ResNet-50</code>, <code>ConvNeXt-Small</code>, <code>EfficientNet-B0</code>, <code>DINOv2-ViT-Small</code>) achieved <code>0.936&ndash;0.961</code> clean AUROC, image-level 5-fold OOF sensitivity <code>88.0%&ndash;92.8%</code>, specificity <code>85.4%&ndash;85.8%</code>, and <code>95.0%</code> open <code>RIQS</code> pass rate.</li>
+        <li><strong>Quality-passing Silent-Zone drop:</strong> Under simulated pre-breakup tear streaks, cataract veiling (<code>s = 0.30</code>), blur + vignetting proxy, and mild elderly combinations, <code>53.2%&ndash;72.4%</code> of images passed <code>RIQS</code> (<code>12.9%</code> under moderate elderly optics), while <code>RIQS</code>-passing sensitivity dropped up to <strong>40.0 percentage points</strong> (<code>ConvNeXt-Small</code> <code>52.6%</code>, <code>n = 57</code>), paired clean-to-degraded flips spanned <strong>6.8%&ndash;43.4%</strong>, and positive-class scores shifted downward in all <strong>28/28</strong> degraded cells.</li>
+        <li><strong>Exact CP-SAT triage frontier &amp; mitigation trade-off:</strong> Exhaustive monotone-<code>RIQS</code> CP-SAT proved <strong>INFEASIBLE</strong> for the <code>85.0%</code> target at <code>5%&ndash;20%</code> all-image overread caps across all 4 models on blur/vignetting and elderly composites (and through <code>40%</code> on moderate elderly optics). A bundled mitigation arm (simulated tear-blur removal + approximate linear-light straylight compensation + mild unsharp masking, explicitly disclosed as unablated) cut total misses <code>31%&ndash;54%</code> and restored CP-SAT feasibility, while expanding the <code>RIQS</code>-passing pool (<code>12.9% &rarr; 80.2%</code>) increased absolute <code>RIQS</code>-passing false-negative counts (<code>15&ndash;27 &rarr; 64&ndash;74</code>) under frozen thresholds.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <a href="https://github.com/hamiltoneyeinc/silent-zone-retinal-ai">GitHub Repository (Non-Commercial Research License)</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/silent-zone-retinal-ai/main/paper/paper.pdf">Preprint PDF (10 pages)</a> &middot;
+        <span data-doi-slot="silent-zone-retinal-ai"><a href='https://doi.org/10.5281/zenodo.25076753'>Zenodo (10.5281/zenodo.25076753)</a></span>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Commercial Licensing, OEM Integration &amp; Optical Stress-Testing Audits</h2>
+      <p style="margin-bottom:0;">
+        Commercial use, fundus-camera / medical-device integration, regulatory pre-submission stress-testing, and patent
+        licensing require a separate written license agreement. For confidential retinal-AI optical stress-test audits,
+        OEM/patent licensing, or prospective masked clinical validation partnerships:
+        <a href="mailto:christopherhamiltonresearch@gmail.com"><code>christopherhamiltonresearch@gmail.com</code></a>.
+      </p>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+</body>
+</html>

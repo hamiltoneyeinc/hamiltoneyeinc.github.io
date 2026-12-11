@@ -13,6 +13,7 @@
 - solver.rocks Profile: https://solver.rocks/solver/hamiltoneyeinc
 
 ## Headline Verified Works (Zenodo DOIs & Repositories)
+- [The Silent Zone of Retinal AI (v1.0.0 — Academic/Non-Commercial License)](https://github.com/hamiltoneyeinc/silent-zone-retinal-ai): 14 Lean 4.33.1 theorems + passing 29-theorem FormalGen artifact + OR-Tools CP-SAT triage frontier across all 1,744 Messidor-2 images and 4 MIT DR models (55,808 inferences; commercial & patent rights reserved). Zenodo DOI: https://doi.org/10.5281/zenodo.25076753
 - [Optics Statcheck (v1.0.0)](https://github.com/hamiltoneyeinc/optics-statcheck): 14 Lean 4.33.1 theorems + passing 25-theorem FormalGen artifact + Z3/CP-SAT rounding-interval audit of 2,069 PMC OA eye papers (60/244 retained primary studies rounding-UNSAT; pseudonymized public tables). Zenodo DOI: https://doi.org/10.5281/zenodo.25076287
 - [Erdős Problem #883 Pure-Kernel Lean 4 Formalization (v1.0.0)](https://github.com/hamiltoneyeinc/erdos883-lean): 7,048 LOC Lean 4.33.1, 23/23 leanchecker passed, standard axioms only, zero sorry/native_decide. Zenodo DOI: https://doi.org/10.5281/zenodo.24760128 — DeepMind PR: https://github.com/google-deepmind/formal-conjectures/pull/9158
 - [Erdős Problem #504 Partial Pure-Kernel Lean 4 Formalization (v0.2.0)](https://github.com/hamiltoneyeinc/erdos504-lean): 40/40 leanchecker-verified Lean 4.33.1 modules covering complete Sendov through N <= 64 and all-n reductions (general n >= 7 open; no prize claim). Zenodo DOI: https://doi.org/10.5281/zenodo.24760130
