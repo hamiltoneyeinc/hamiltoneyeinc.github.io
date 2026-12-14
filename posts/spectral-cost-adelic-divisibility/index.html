@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Spectral Cost of Adelic Divisibility &mdash; Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Preprint (not yet peer reviewed): sharp unconditional variational trade-offs linking Chebyshev/factorial-ratio complexity to zeros of the Riemann zeta function, verified in Lean 4.33.1 (213 theorems), FormalGen (245 declarations), and dual oracles (FLINT/Arb + HiGHS vs. PARI/GP + mpmath + Z3).">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function">
+  <meta property="og:description" content="Unconditional spectral lower bound, exact linear height collapse, explicit Möbius-convolution majorants, and exact scaling law lim log E(X)/log X = Θ − 1 — formalized in Lean 4.33.1 (213 theorems), FormalGen (245 declarations), and dual-oracle verified.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/assets/spectral-cost-fig1-variational-frontier.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Spectral Cost of Adelic Divisibility">
+  <meta name="twitter:description" content="Sharp unconditional variational trade-offs between factorial-ratio complexity and zeros of ζ(s). 25-page preprint + Lean 4.33.1 (213 theorems) + FormalGen + dual-oracle suite.">
+  <meta name="twitter:image" content="https://hamiltoneyeinc.github.io/assets/spectral-cost-fig1-variational-frontier.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+  <meta name="citation_title" content="The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_publication_date" content="2026/12/14">
+  <meta name="citation_doi" content="10.5281/zenodo.25177525">
+  <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/hamiltoneyeinc/verified-research/main/experiments/spectral-cost-adelic-divisibility/paper/spectral_cost_adelic_divisibility.pdf">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function",
+        "description": "Preprint (not yet peer reviewed): sharp unconditional variational trade-offs linking Chebyshev/factorial-ratio complexity to zeros of the Riemann zeta function, formalized in Lean 4.33.1 (213 public theorems/lemmas), FormalGen (245 declarations), and dual-oracle verified.",
+        "url": "https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/",
+        "mainEntityOfPage": "https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/",
+        "image": "https://hamiltoneyeinc.github.io/assets/spectral-cost-fig1-variational-frontier.png",
+        "datePublished": "2026-12-14T00:45:00-05:00",
+        "dateModified": "2026-12-14T00:45:00-05:00",
+        "inLanguage": "en",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "identifier": "https://doi.org/10.5281/zenodo.25177525",
+        "sameAs": [
+          "https://doi.org/10.5281/zenodo.25177525",
+          "https://doi.org/10.5281/zenodo.25177524"
+        ],
+        "isBasedOn": "https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.0.1/experiments/spectral-cost-adelic-divisibility",
+        "author": {
+          "@type": "Person",
+          "@id": "https://hamiltoneyeinc.github.io/#person",
+          "name": "Christopher Hamilton, O.D.",
+          "url": "https://hamiltoneyeinc.github.io/",
+          "sameAs": "https://orcid.org/0009-0007-5367-8615"
+        },
+        "publisher": {
+          "@type": "Person",
+          "@id": "https://hamiltoneyeinc.github.io/#person",
+          "name": "Christopher Hamilton, O.D."
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Overview", "item": "https://hamiltoneyeinc.github.io/"},
+          {"@type": "ListItem", "position": 2, "name": "The Spectral Cost of Adelic Divisibility", "item": "https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/"}
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/spectral-cost-adelic-divisibility/" aria-current="page">Spectral Cost</a>
+        <a href="/posts/silent-zone-retinal-ai/">Retinal AI</a>
+        <a href="/posts/optics-statcheck-20261210/">Optics Statcheck</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="meta-line">
+      <span class="badge badge-live">Preprint 2026-12-14</span> &middot;
+      Analytic Number Theory Preprint (Not Yet Peer Reviewed) &middot; Apache-2.0 &middot; Lean 4.33.1 + FormalGen + Dual Oracles
+    </div>
+    <h1>The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function</h1>
+    <p class="lead">
+      Chebyshev&rsquo;s elementary prime-counting method encodes divisibility through nonnegative balanced floor combinations
+      <code>f<sub>c</sub>(t) = &sum;<sub>i</sub> c<sub>i</sub> &lfloor;a<sub>i</sub> t&rfloor;</code>, which simultaneously
+      realize integral factorial ratios <code>N<sub>n</sub> = &prod;<sub>i</sub> &lfloor;a<sub>i</sub> n&rfloor;!<sup>D c<sub>i</sub></sup> &in; Z<sub>&gt;0</sub></code>
+      via Legendre&rsquo;s formula and yield explicit prime-power bounds via Stirling&rsquo;s approximation.
+      This paper establishes a sharp, unconditional spectral law quantifying the exact trade-off between approximation excess
+      <code>&varepsilon;(c)</code>, certificate complexity <code>K(c), B(c)</code>, and the zeros of <code>&zeta;(s)</code>.
+    </p>
+
+    <div class="card featured-card">
+      <p style="margin:0;">
+        <strong>Read &amp; Verify:</strong>
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/verified-research/main/experiments/spectral-cost-adelic-divisibility/paper/spectral_cost_adelic_divisibility.pdf"><strong>Download Preprint PDF (25 pages)</strong></a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25177525">Zenodo DOI <code>10.5281/zenodo.25177525</code></a> (concept: <a href="https://doi.org/10.5281/zenodo.25177524"><code>25177524</code></a>) &middot;
+        <a href="https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.0.1/experiments/spectral-cost-adelic-divisibility">GitHub Archive (Lean 4, FormalGen, Oracles &amp; Scripts)</a>
+      </p>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="stat-num">213</div>
+        <div class="stat-label">Lean 4.33.1 public theorems &amp; lemmas (<code>leanchecker</code> PASS, 3,127 LOC)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">245</div>
+        <div class="stat-label">FormalGen Lean 4.12.0 contract declarations + 12/12 mutation catches</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">6 / 6</div>
+        <div class="stat-label">Independent Oracle B checks PASS (<code>PARI/GP + mpmath + Z3</code>, 0 discrepancies)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">&Theta; &minus; 1</div>
+        <div class="stat-label">Exact unconditional scaling exponent of <code>log E<sub>K</sub>(X)/log X</code> &amp; <code>log E<sub>B</sub>(X)/log X</code></div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <p>
+        <strong>Preprint &amp; Logical Independence Notice:</strong> This manuscript is a <strong>preprint (not yet peer reviewed)</strong>.
+        Every theorem proved here is completely self-contained and logically independent of recent unrefereed December 2026
+        external preprints on arithmetic tensor geometry / ERH cited as context. Frontier AI models assisted proof exploration,
+        coding, and cross-family adversarial review; independent deterministic checkers (Lean 4 <code>leanchecker</code>,
+        FormalGen, FLINT/Arb, PARI/GP, mpmath, and Z3) decided verification.
+      </p>
+    </div>
+
+    <h2>Main Theorems</h2>
+    <div class="card">
+      <ol style="margin-bottom:0;">
+        <li>
+          <strong>Exact Linear Height Collapse (Proposition 2.3):</strong> Extending the Chebyshev&ndash;Landau&ndash;Bober reflection identity
+          to rational weights and to the defect <code>h<sub>c</sub> = f<sub>c</sub> &minus; g</code> for the canonical tent spline
+          <code>g(t) = 2(t&minus;1)<sub>+</sub> &minus; 3(t&minus;2)<sub>+</sub> + (t&minus;4)<sub>+</sub></code> collapses the nonlinear supremum height
+          <code>&Vert;f<sub>c</sub>&Vert;<sub>&infin;</sub> = &Vert;f<sub>c</sub> &minus; g&Vert;<sub>&infin;</sub></code> to the exact linear functional
+          <code>K(c) = &minus;&sum;<sub>i</sub> c<sub>i</sub> &le; B(c) = &sum;<sub>i</sub> |c<sub>i</sub>|</code>, turning finite-grid height minimization into an exact linear program.
+        </li>
+        <li>
+          <strong>Unconditional Zero-by-Zero Spectral Lower Bound &amp; Bounded-Height Barrier (Theorem 1 &amp; Corollary 1.1):</strong>
+          Combining critical-strip Mellin continuation with a sharp bathtub rearrangement inequality proves
+          <code>&varepsilon;(c)<sup>&beta;</sup> K(c)<sup>1&minus;&beta;</sup> &ge; &beta; |Mg(&rho;)| &gt; 0</code> and
+          <code>E<sub>B</sub>(X) &ge; E<sub>K</sub>(X) &ge; |Mg(&rho;)| (&beta;/(1&minus;&beta;))<sup>1&minus;&beta;</sup> X<sup>&beta;&minus;1</sup></code>
+          for every nontrivial zero <code>&rho; = &beta; + i&gamma;</code> of <code>&zeta;(s)</code>. At the first zero
+          <code>&rho;<sub>1</sub> &approx; 1/2 + 14.134725i</code>, this forces <code>&varepsilon;(c) K(c) &ge; 3.9665&times;10<sup>&minus;4</sup></code>
+          unconditionally&mdash;ruling out <code>&varepsilon;(c) &rarr; 0</code> at fixed height (e.g., <code>K = 2</code> hits a hard floor <code>&varepsilon; &ge; 1.9832&times;10<sup>&minus;4</sup></code>).
+        </li>
+        <li>
+          <strong>Two Explicit M&ouml;bius-Convolution Majorant Families (Theorems 2A&ndash;2B &amp; 2D):</strong>
+          Truncating <code>G = &mu; * g</code> at horizon <code>T &ge; 4</code> gives Variant A (single-period signed rounding:
+          <code>K = Q(T) &le; V(T)</code>, <code>B &le; 2V(T)</code>, <code>&varepsilon; &le; (H<sub>T&minus;1</sub> V(T) + Q(T))/T</code>)
+          and Variant B (two-scale binary carry-cover refinement on <code>L = 2T<sup>2</sup></code> eliminating the logarithmic factor:
+          <code>K &le; 5V(T)</code>, <code>B &le; 10V(T)</code>, <code>&varepsilon; &le; (2 + (9/2) log 2) V(T)/T</code>).
+        </li>
+        <li>
+          <strong>Exact Variational Scaling Law (Theorem 3):</strong>
+          Combining Theorem 1, Variant B, and Littlewood&ndash;Titchmarsh establishes unconditionally
+          <code>lim<sub>X&rarr;&infin;</sub> log E<sub>K</sub>(X) / log X = lim<sub>X&rarr;&infin;</sub> log E<sub>B</sub>(X) / log X = &Theta; &minus; 1</code>,
+          where <code>&Theta; = sup {Re &rho; : &zeta;(&rho;) = 0}</code>, characterizing the Riemann Hypothesis via inverse variational
+          scales <code>X<sub>min,K</sub>(m) = m<sup>2+o(1)</sup></code> and raw-complexity infima <code>&kappa;<sub>K</sub>(m), &kappa;<sub>B</sub>(m) = m<sup>1+o(1)</sup></code>
+          (with explicit Hermite&ndash;Lindemann non-attainment over rational certificates for large rational <code>m</code>).
+        </li>
+        <li>
+          <strong>Factorial-Ratio Realization, Planted-Zero Sharpness &amp; Real-Zero Impossibility (Corollary 4, Remark 5, Theorem 5, Proposition 6):</strong>
+          Links certificates to explicit prime-power bounds (<code>C<sub>Stirl</sub> = 3</code>), proves the Jensen upper-bound direction on unit-distance Smith saving,
+          verifies the exact exponent shift <code>&minus;1/2 &rarr; &minus;1/4</code> on compact planted-zero controls (<code>b &in; {4, 8}</code>),
+          and proves total infeasibility of balanced one-sided majorization under a real critical-strip zero (<code>N<sub>8</sub></code>, <code>&sigma;<sub>0</sub> = 3/4</code>).
+        </li>
+      </ol>
+    </div>
+
+    <figure class="screenshot">
+      <img src="/assets/spectral-cost-fig1-variational-frontier.png" alt="Variational frontier comparing Variant A, Variant B, exact L=60 and L=120 LP optima, and the unconditional Theorem 1 spectral lower wall">
+      <figcaption>
+        <strong>Figure 1 (from manuscript):</strong> Empirical variational frontier across complexity <code>X</code> comparing explicit M&ouml;bius-convolution families
+        (Variant A, Variant B), exact finite-grid LP optima on <code>L = 60, 120</code> with outward-rounded pure-Arb dual lower bounds, and the unconditional
+        Theorem 1 spectral lower wall from <code>&rho;<sub>1</sub></code>.
+      </figcaption>
+    </figure>
+
+    <h2>Verification Architecture &amp; Explicit Scope Boundaries</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Verification Layer</th>
+            <th>Independent Tooling</th>
+            <th>Verified Scope &amp; Outcome</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Core Analytic Library</strong></td>
+            <td>Lean 4 <code>v4.33.1</code>, Mathlib <code>v4.33.1</code>, <code>lake env leanchecker</code></td>
+            <td><strong>PASS</strong> &mdash; 3,127 LOC across 8 modules, <strong>213 public theorems/lemmas</strong> (+ 11 private helpers), standard axioms <code>{propext, Classical.choice, Quot.sound}</code> only, zero <code>sorry</code>/<code>admit</code>/<code>native_decide</code>.</td>
+          </tr>
+          <tr>
+            <td><strong>Compositional Crossover</strong></td>
+            <td>Upstream FormalGen (<code>84c9d2a</code>), Lean <code>v4.12.0</code>, Z3</td>
+            <td><strong>PASS</strong> &mdash; <strong>245 audited declarations</strong> across 3 <code>StaticFamily</code> certificates (<code>Parent A</code> &rarr; <code>Child B</code>), standard axioms only; <strong>12/12</strong> heterogeneous mutation catches (0 false accepts).</td>
+          </tr>
+          <tr>
+            <td><strong>Primary Oracle A</strong></td>
+            <td><code>python-flint</code> (80-dps Arb), <code>HiGHS 1.16.0</code>, exact <code>Fraction</code></td>
+            <td><strong>PASS</strong> &mdash; Exact full-period sweeps on Variant A (<code>T &le; 512</code>), Variant B (<code>T &le; 24</code>), and 92 LP primals (<code>L &in; {60, 120}</code>); outward-rounded pure-Arb dual gaps <code>&le; 8.57&times;10<sup>&minus;9</sup></code> (<code>E<sub>B</sub></code>) and <code>&le; 3.46&times;10<sup>&minus;8</sup></code> (<code>E<sub>K</sub></code>, <code>&Sigma;(60)=261, &Sigma;(120)=602</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>Independent Oracle B</strong></td>
+            <td><code>PARI/GP</code>, <code>mpmath</code> (80 dps), <code>Z3 QF_LRA</code></td>
+            <td><strong>PASS (6/6 categories, 0 discrepancies)</strong> &mdash; Audits 26 archived certs (592,161 exact breakpoints + 400 tail probes), 462 SMT intervals + 13 LP dual relaxations, 50 Riemann zeros, Cor. 4 valuations, and 16-variable <code>N<sub>8</sub></code> UNSAT.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h3>Explicit Paper-Only Scope Boundary (Outside Lean 4)</h3>
+      <p style="margin-bottom:0;">
+        While Lean 4 kernel-checks the underlying analytic and power bounds (<code>zero_lower_bound</code>, <code>critical_line_bound</code>,
+        <code>theorem3_conditional</code>, <code>smith_pressure_le_avg_val</code>, <code>planted_two_sided</code>), four deductions are proved
+        directly in the manuscript rather than inside Lean 4: (i) the logarithmic <code>limsup</code>/<code>liminf</code> passage, Littlewood&ndash;Titchmarsh invocation,
+        <code>X<sub>min</sub></code>/<code>&kappa;</code> equivalences, and Hermite&ndash;Lindemann non-attainment remark in Theorem 3;
+        (ii) the strict-concavity equality case of Jensen&rsquo;s inequality in Remark 5;
+        (iii) Proposition 6 and the <code>L = 16</code> two-point real-zero contradiction; and
+        (iv) the finite-grid M&ouml;bius jump-inversion bound <code>B(c) &le; &Sigma;(L) K(c)</code> in Section 7.2.
+      </p>
+    </div>
+
+    <h2>Offline Verification</h2>
+    <pre><code>git clone --depth 1 --branch spectral-cost-adelic-divisibility-v1.0.1 \
+  https://github.com/hamiltoneyeinc/verified-research.git
+cd verified-research/experiments/spectral-cost-adelic-divisibility
+sha256sum -c MANIFEST.sha256
+(cd lean &amp;&amp; lake build &amp;&amp; lake env lean AxiomAudit.lean &amp;&amp; lake env leanchecker SpectralCost)
+python3 verifiers/oracle_b_verify.py</code></pre>
+
+    <div class="card">
+      <h3>Citation</h3>
+      <pre style="margin-bottom:0;"><code>@misc{hamilton2026spectralcost,
+  author    = {Hamilton, Christopher},
+  title     = {The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  version   = {1.0.1},
+  doi       = {10.5281/zenodo.25177525},
+  url       = {https://doi.org/10.5281/zenodo.25177525}
+}</code></pre>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+
+  <footer class="site-footer">
+    Christopher Hamilton, O.D. &middot; <a href="https://orcid.org/0009-0007-5367-8615">ORCID 0009-0007-5367-8615</a> &middot;
+    <a href="mailto:christopherhamiltonresearch@gmail.com">christopherhamiltonresearch@gmail.com</a>
+  </footer>
+</body>
+</html>

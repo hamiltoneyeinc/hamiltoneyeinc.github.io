@@ -3,13 +3,21 @@
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-10T19:15:00Z</updated>
+  <updated>2026-12-14T05:45:00Z</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
     <email>christopherhamiltonresearch@gmail.com</email>
     <uri>https://orcid.org/0009-0007-5367-8615</uri>
   </author>
+
+  <entry>
+    <title>The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/</id>
+    <updated>2026-12-14T05:45:00Z</updated>
+    <summary>Apache-2.0 analytic number theory preprint (not yet peer reviewed): unconditional spectral lower bound, exact linear height collapse, explicit Möbius-convolution majorants, and exact scaling law lim log E(X)/log X = Θ − 1. Verified in Lean 4.33.1 (213 public theorems/lemmas, leanchecker PASS), FormalGen (245 declarations, 12/12 mutations), and dual oracles (6/6 PASS, 0 discrepancies; DOI 10.5281/zenodo.25177525).</summary>
+  </entry>
 
   <entry>
     <title>The Silent Zone of Retinal AI (Lean 4.33.1 + FormalGen + CP-SAT; Academic/Non-Commercial License)</title>

@@ -69,6 +69,7 @@
       <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/" aria-current="page">Overview</a>
+        <a href="/posts/spectral-cost-adelic-divisibility/">Spectral Cost</a>
         <a href="/posts/silent-zone-retinal-ai/">Silent-Zone Retinal AI</a>
         <a href="/posts/optics-statcheck-20261210/">Optics Statcheck</a>
         <a href="/posts/formalgen-optics-and-erdos504-20261209/">Dec 9 Optics &amp; Math</a>
@@ -91,6 +92,36 @@
       $0 billable cloud compute) under one rule: no model grades its own work. Every accepted result must pass
       an independent deterministic checker anyone can rerun locally.
     </p>
+
+    <!-- START_POST_spectral-cost-adelic-divisibility -->
+<div class="card featured-card">
+  <div class="meta-line">
+    <span class="badge badge-live">Preprint 2026-12-14</span> &middot;
+    Analytic Number Theory Preprint (Not Yet Peer Reviewed) &middot; Apache-2.0 &middot; Lean 4.33.1 + FormalGen + Dual Oracles
+  </div>
+  <h3>
+    <a href="/posts/spectral-cost-adelic-divisibility/">
+      The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function
+    </a>
+  </h3>
+  <p>
+    Sharp unconditional spectral law linking one-sided Chebyshev/factorial-ratio majorization of the canonical tent spline
+    <code>g(t) = 2(t&minus;1)<sub>+</sub> &minus; 3(t&minus;2)<sub>+</sub> + (t&minus;4)<sub>+</sub></code> to the zeros of <code>&zeta;(s)</code>:
+    exact linear height collapse (<code>K(c) = &minus;&sum; c<sub>i</sub></code>), unconditional zero-by-zero lower bound
+    <code>&varepsilon;(c)<sup>&beta;</sup> K(c)<sup>1&minus;&beta;</sup> &ge; &beta; |Mg(&rho;)|</code>, two explicit M&ouml;bius-convolution
+    majorant families, and the exact scaling law <code>lim log E<sub>K</sub>(X)/log X = lim log E<sub>B</sub>(X)/log X = &Theta; &minus; 1</code>.
+    Verified across <strong>213 Lean 4.33.1 public theorems/lemmas</strong> (<code>leanchecker</code> PASS, 3,127 LOC),
+    <strong>245 FormalGen contract declarations</strong> (12/12 mutation detections), and independent dual oracles
+    (<code>FLINT/Arb + HiGHS</code> vs. <code>PARI/GP + mpmath + Z3</code>, 6/6 PASS, 0 discrepancies).
+  </p>
+  <p style="margin-bottom:0;">
+    <strong><a href="/posts/spectral-cost-adelic-divisibility/">Read the paper summary &amp; verification architecture &rarr;</a></strong> &middot;
+    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/verified-research/main/experiments/spectral-cost-adelic-divisibility/paper/spectral_cost_adelic_divisibility.pdf">Preprint PDF (25 pp.)</a> &middot;
+    <a href="https://doi.org/10.5281/zenodo.25177525">Zenodo DOI</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.0.1/experiments/spectral-cost-adelic-divisibility">GitHub Archive</a>
+  </p>
+</div>
+<!-- END_POST_spectral-cost-adelic-divisibility -->
 
     <!-- START_POST_silent-zone-retinal-ai -->
 <div class="card featured-card">
