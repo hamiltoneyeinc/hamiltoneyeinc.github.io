@@ -30,6 +30,7 @@
 - [FormalGen Ophthalmic Optics Preprints (P01–P11)](https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/): 11 Lean 4.12.0 + numerical solver ophthalmic optics preprints archived on Zenodo (not yet peer reviewed).
 
 ## Release Write-Ups
+- [Dec 10 The Silent Zone of Retinal AI: Machine-Checked Optical Models & Triage Frontier](https://hamiltoneyeinc.github.io/posts/silent-zone-retinal-ai/)
 - [Dec 10 Optics Statcheck: Formal Verification of Published Eye-Care Calculations](https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/)
 - [Dec 9 Optics Preprints, Erdős #504 v0.2.0 & QArena Dataset](https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/)
 - [Dec 9 QArena 2-Hour World-Record Sprint](https://hamiltoneyeinc.github.io/posts/qarena-world-records-sprint-20261209/)
