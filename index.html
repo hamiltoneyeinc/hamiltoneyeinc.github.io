@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
-  <meta name="description" content="Twenty-five+ machine-checked research repositories built on one CPU server: 24,056+ lines of pure-kernel Lean 4 (Erdős #883 complete, Erdős #504 v0.2.0 partial, Fonollosa, Gowers-Long), 11 ophthalmic optics preprints, 593 cake_lpr proofs, SAT-SYNTH-BENCH, and verified quantum circuits and codes.">
+  <meta name="description" content="Independent research archive of Christopher Hamilton, O.D.: machine-checked Lean 4 proofs, biostatistics and formal benchmark audits, ophthalmic optics preprints, SAT/cake_lpr proofs, and verified quantum circuits and codes.">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/">
   <link rel="me" href="https://orcid.org/0009-0007-5367-8615">
   <link rel="alternate" type="application/atom+xml" title="Christopher Hamilton, O.D. — Verifier-Gated Research" href="https://hamiltoneyeinc.github.io/feed.xml">
@@ -88,12 +88,11 @@
   <main>
     <h1>Verifier-Gated Research &amp; Machine-Checked Artifacts</h1>
     <p class="lead">
-      I am Christopher Hamilton, O.D. (<a href="https://orcid.org/0009-0007-5367-8615">ORCID 0009-0007-5367-8615</a>), a practicing optometrist and independent researcher publishing through
-      <a href="https://github.com/hamiltoneyeinc">github.com/hamiltoneyeinc</a>. I use a multi-model workflow
-      (Claude, OpenAI Codex/GPT-6.2, and Gemini 4 Neon) on one local CPU server (8 E-core isolated slice, 0 GPUs,
-      $0 billable cloud compute) under one rule: no model grades its own work. Formal and computational results
-      pass independent deterministic checkers anyone can rerun locally, with explicit boundaries documented between
-      machine-checked cores and manuscript-only deductions.
+      I am Christopher Hamilton, O.D. (<a href="https://orcid.org/0009-0007-5367-8615">ORCID 0009-0007-5367-8615</a>), a practicing optometrist and independent researcher publishing open code, formal proofs, and reproducible audits through
+      <a href="https://github.com/hamiltoneyeinc">github.com/hamiltoneyeinc</a>. My work spans formal verification in
+      Lean 4, biostatistics, ophthalmic optics, combinatorics, and quantum circuits. Every result ships with an
+      independent deterministic checker anyone can rerun locally, with clear boundaries between machine-checked
+      proofs and manuscript arguments.
     </p>
 
     <!-- START_POST_kernel-hack-audit-20261216 -->
@@ -246,7 +245,7 @@
     </a>
   </h3>
   <p>
-    Thirteen open verification archives built on one local CPU server: eleven ophthalmic optics preprints pairing Lean 4.12.0 proofs
+    Thirteen open verification archives: eleven ophthalmic optics preprints pairing Lean 4.12.0 proofs
     (unmodified <code>lamm-mit/FormalGen</code> + companion Lean modules, standard axioms only) with independent float64 ray-tracing,
     wave-optics, FEM, bio-heat, and Z3 SMT solvers (preprints &mdash; not yet peer reviewed); <code>erdos504-lean v0.2.0</code>
     (40/40 <code>leanchecker</code>-verified pure-kernel Lean 4.33.1 modules covering complete Sendov through <code>N &le; 64</code>
@@ -345,7 +344,7 @@
 <div class="card featured-card">
   <div class="meta-line">
     <span class="badge badge-live">Published 2026-11-28</span> &middot;
-    Verified on local CPU server (0 GPUs, no paid cloud compute)
+    Reproducible quantum, DNA, and SAT verification
   </div>
   <h3>
     <a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/">
@@ -370,7 +369,7 @@
       </div>
       <h3>
         <a href="/posts/72-hours-verifier-gated-research/">
-          Six reproducible results from a verifier-gated multi-model workflow on one CPU server
+          Six reproducible formal-verification and circuit archives
         </a>
       </h3>
       <p>
@@ -615,9 +614,9 @@
 
     <div class="callout">
       <p>
-        <strong>Disclosure &amp; Licenses:</strong> None of this work has undergone formal academic peer review; model audits are internal
-        adversarial checks, not peer review. AI models assisted code generation, verification scripts, and drafting this site; I choose
-        problems, invariants, stop/kill gates, and take responsibility for every claim. Default licenses are MIT for code and
+        <strong>Disclosure &amp; Licenses:</strong> None of these preprints have undergone formal peer review. Computational and AI tools
+        assisted with coding, proof search, and editing; I choose the problems, verify every result with deterministic checkers, and
+        take full responsibility for all claims. Default licenses are MIT for code and
         CC-BY-4.0 for proofs, data, and manuscripts, with explicit per-project licenses where specified (e.g., Apache-2.0 for
         <code>spectral-cost-adelic-divisibility</code>, <code>optics-statcheck</code>, and <code>erdos883-lean</code>, and the academic/non-commercial
         license on <code>silent-zone-retinal-ai</code>); archived QArena incumbents keep their original licenses per each repository's <code>NOTICE</code>.

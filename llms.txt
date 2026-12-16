@@ -1,6 +1,6 @@
 # Christopher Hamilton, O.D. — Verifier-Gated Research
 
-> Independent research archive of Christopher Hamilton, O.D. (ORCID 0009-0007-5367-8615), a practicing optometrist building machine-checked Lean 4 formalizations, SAT/cake_lpr proofs, fault-tolerant quantum circuits, and reproducible ophthalmic optics preprints on one local CPU server with deterministic verification. None of these preprints have undergone formal academic peer review.
+> Independent research archive of Christopher Hamilton, O.D. (ORCID 0009-0007-5367-8615), a practicing optometrist building machine-checked Lean 4 formalizations, biostatistics and benchmark audits, SAT/cake_lpr proofs, fault-tolerant quantum circuits, and reproducible ophthalmic optics preprints with independent deterministic verification anyone can rerun locally. None of these preprints have undergone formal academic peer review.
 
 ## Author Identity
 - Name: Christopher Hamilton, O.D.
@@ -47,5 +47,5 @@
 
 ## Scope & Disclosure
 - Formal and computational results are checked by independent deterministic verifiers (Lean 4 kernel / `leanchecker`, FormalGen, `cake_lpr`, Z3, FLINT/Arb, PARI/GP, exact circuit simulators) that anyone can rerun locally, with explicit boundaries documented between machine-checked theorems and manuscript-only deductions.
-- None of the manuscripts or preprints have undergone formal peer review. Frontier AI models assisted proof exploration, coding, drafting, and internal multi-model review; the author takes sole responsibility for all claims and any remaining errors.
+- None of the manuscripts or preprints have undergone formal peer review. Computational and AI tools assisted with coding, proof search, and editing; the author selects the problems, verifies results with deterministic checkers, and takes sole responsibility for all claims.
 - Clinical practice (Hamilton Eye Inc) is separate from independent mathematics, quantum computing, and verification research.
