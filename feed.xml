@@ -3,13 +3,29 @@
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-14T19:35:00Z</updated>
+  <updated>2026-12-16T06:06:00Z</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
     <email>christopherhamiltonresearch@gmail.com</email>
     <uri>https://orcid.org/0009-0007-5367-8615</uri>
   </author>
+
+  <entry>
+    <title>KernelHackAudit: Specification Gaming in Formal Theorem Proving (Lean 4.33.1, 70,267 Declarations)</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/kernel-hack-audit-20261216/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/kernel-hack-audit-20261216/</id>
+    <updated>2026-12-16T06:06:00Z</updated>
+    <summary>MIT preprint (not yet peer reviewed): 47 Lean 4.33.1 witness theorems, 8/8 verbatim DeepSeek-ProverBench inconsistent headers, 91.5% stratified precision across 792 flagged AI proofs, 18/18 counterfactual controls, and 20/20 blind adjudication (DOI 10.5281/zenodo.25271843).</summary>
+  </entry>
+
+  <entry>
+    <title>KM-Bounds: Exact Censoring Non-Identifiability in Reconstructed Kaplan-Meier Survival Analyses (Lean 4.33.1 + CP-SAT + Arb)</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/</id>
+    <updated>2026-12-16T06:06:00Z</updated>
+    <summary>Apache-2.0 preprint (not yet peer reviewed): 11 Lean 4.33.1 theorems, smooth 5-tick tie-free opposite-winner witness, 19-cohort zero-error audit (Mayo flchain 0.00pp flip), and raw-figure CP-SAT + Arb audits across PMC13839137, PMC13050068, and Bonner NEJM 2006 (DOI 10.5281/zenodo.25271863).</summary>
+  </entry>
 
   <entry>
     <title>The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function</title>

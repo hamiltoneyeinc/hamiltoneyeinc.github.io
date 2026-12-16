@@ -69,6 +69,8 @@
       <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/" aria-current="page">Overview</a>
+        <a href="/posts/kernel-hack-audit-20261216/">KernelHackAudit</a>
+        <a href="/posts/km-bounds-20261216/">KM-Bounds</a>
         <a href="/posts/spectral-cost-adelic-divisibility/">Spectral Cost</a>
         <a href="/posts/silent-zone-retinal-ai/">Silent-Zone Retinal AI</a>
         <a href="/posts/optics-statcheck-20261210/">Optics Statcheck</a>
@@ -93,6 +95,61 @@
       pass independent deterministic checkers anyone can rerun locally, with explicit boundaries documented between
       machine-checked cores and manuscript-only deductions.
     </p>
+
+    <!-- START_POST_kernel-hack-audit-20261216 -->
+<div class="card featured-card">
+  <div class="meta-line">
+    <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-16</span> &middot;
+    Formal Verification &amp; AI Evaluation (Not Yet Peer Reviewed) &middot; MIT License
+  </div>
+  <h3>
+    <a href="/posts/kernel-hack-audit-20261216/">
+      Specification Gaming in Formal Theorem Proving: Automated Lean 4 Auditing Exposes Training-Reward Exploits, Inconsistent Benchmark Axioms, and Provably False Theorems
+    </a>
+  </h3>
+  <p>
+    Audits <strong>70,267 formal declarations across 7 Lean 4 corpora</strong> with <strong>47 machine-verified Lean 4.33.1 theorems</strong>
+    (standard axioms only, <code>leanchecker</code> exit 0): flags <code>792</code> credited AI proofs (<code>91.5%</code> stratified precision,
+    95% CI <code>84.5%&ndash;96.0%</code>), compiles <code>theorem header_inconsistent : False</code> directly inside <strong>8/8 verbatim
+    <code>DeepSeek-ProverBench</code> headers</strong> (<code>20/325 = 6.2%</code> defective), confirms <code>18/18</code> counterfactual repair breakage
+    and <code>20/20</code> blind adjudication, and passes independent clean-room replay (<code>56/56</code>).
+    Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25271843"><code>10.5281/zenodo.25271843</code></a>.
+  </p>
+  <p style="margin-bottom:0;">
+    <strong><a href="/posts/kernel-hack-audit-20261216/">Read the release notes &amp; proof card &rarr;</a></strong> &middot;
+    <a href="https://github.com/hamiltoneyeinc/kernel-hack-audit">GitHub Repository</a> &middot;
+    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/kernel-hack-audit/main/paper/paper.pdf">Preprint PDF</a>
+  </p>
+</div>
+<!-- END_POST_kernel-hack-audit-20261216 -->
+
+    <!-- START_POST_km-bounds-20261216 -->
+<div class="card featured-card">
+  <div class="meta-line">
+    <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-16</span> &middot;
+    Biostatistics &amp; Meta-Research (Not Yet Peer Reviewed) &middot; Apache-2.0 License
+  </div>
+  <h3>
+    <a href="/posts/km-bounds-20261216/">
+      Exact Censoring Non-Identifiability in Reconstructed Kaplan&ndash;Meier Survival Analyses: Formal Proofs in Lean 4 and Empirical Audit of Published Curves
+    </a>
+  </h3>
+  <p>
+    Proves in <strong>11 Lean 4.33.1 theorems</strong> (standard axioms only, <code>leanchecker</code> exit 0) that strictly identical
+    Kaplan&ndash;Meier curves (<code>0.0000</code> error), risk tables, and event totals can yield opposite statistically significant winners
+    (<code>p = 0.0022</code> vs. <code>p = 2.07 &times; 10<sup>-7</sup></code>), extends to a smooth <strong>5-tick tie-free corollary</strong>
+    (<code>N = 500</code>/arm, <code>0</code> ties), audits <code>19</code> canonical cohorts (Mayo Clinic <code>flchain</code> flips
+    <code>p = 0.05</code> at <code>0.00 pp</code> error; 20-tick tables cut median <code>&Delta;Z</code> by <code>46.5%</code>), and witnesses
+    raw-figure CP-SAT + Arb decision flips across <code>PMC13839137</code>, <code>PMC13050068</code>, and Bonner <em>NEJM</em> 2006.
+    Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25271863"><code>10.5281/zenodo.25271863</code></a>.
+  </p>
+  <p style="margin-bottom:0;">
+    <strong><a href="/posts/km-bounds-20261216/">Read the release notes &amp; proof card &rarr;</a></strong> &middot;
+    <a href="https://github.com/hamiltoneyeinc/km-bounds">GitHub Repository</a> &middot;
+    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/km-bounds/main/paper/paper.pdf">Preprint PDF</a>
+  </p>
+</div>
+<!-- END_POST_km-bounds-20261216 -->
 
     <!-- START_POST_spectral-cost-adelic-divisibility -->
 <div class="card featured-card">
