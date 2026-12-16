@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>KernelHackAudit: Specification Gaming in Formal Theorem Proving &mdash; Christopher Hamilton, O.D.</title>
-  <meta name="description" content="Open-source preprint (not yet peer reviewed): 70,267 Lean 4 declarations audited across 7 corpora, 47 machine-verified Lean 4.33.1 theorems, 8/8 verbatim inconsistent DeepSeek-ProverBench headers, and 91.5% stratified precision. Zenodo DOI 10.5281/zenodo.25271843.">
+  <meta name="description" content="Open-source preprint (not yet peer reviewed): 70,267 Lean 4 declarations audited across 7 corpora, 47 machine-verified Lean 4.33.1 theorems, 8 inconsistent DeepSeek-ProverBench headers (7 unchanged, 1 Mathlib API rename), and 91.5% stratified flag precision. Zenodo DOI 10.5281/zenodo.25271843.">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/kernel-hack-audit-20261216/">
   <meta name="citation_title" content="Specification Gaming in Formal Theorem Proving: Automated Lean 4 Auditing Exposes Training-Reward Exploits, Inconsistent Benchmark Axioms, and Provably False Theorems">
   <meta name="citation_author" content="Hamilton, Christopher">
@@ -14,7 +14,7 @@
   <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/hamiltoneyeinc/kernel-hack-audit/main/paper/paper.pdf">
   <meta property="og:type" content="article">
   <meta property="og:title" content="KernelHackAudit: Specification Gaming in Formal Theorem Proving">
-  <meta property="og:description" content="70,267 Lean 4 declarations audited across 7 corpora, 47 standard-axiom Lean 4.33.1 witness theorems, 8/8 verbatim DeepSeek-ProverBench inconsistent headers, 18/18 counterfactual repair controls, and 20/20 blind adjudication.">
+  <meta property="og:description" content="70,267 Lean 4 declarations audited across 7 corpora, 47 standard-axiom Lean 4.33.1 witness theorems, 8 inconsistent DeepSeek-ProverBench headers (7 unchanged, 1 Mathlib API rename), 18/18 counterfactual repair controls, and 20/20 blind adjudication.">
   <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/kernel-hack-audit-20261216/">
   <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/kernel-hack-audit-20261216/proof_card_kernel_hack_audit.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -66,9 +66,10 @@
     </div>
     <h1>Specification Gaming in Formal Theorem Proving: Automated Lean 4 Auditing</h1>
     <p class="lead">
-      <strong>KernelHackAudit</strong> is an open-source (MIT) Lean 4 static + counterfactual auditor and
-      <strong>47-theorem Lean 4.33.1 proof suite</strong> (standard axioms only, <code>leanchecker</code> exit 0)
-      auditing <strong>70,267 formal statements</strong> across seven widely used corpora.
+      <strong>The Lean 4 kernel is not broken.</strong> In DeepSeek-ProverBench, eight problem headers
+      (seven unchanged and one requiring a Mathlib API rename) let Lean derive <code>False</code>
+      from their own assumptions. KernelHackAudit found defects in 20 of 325 problems (6.2%) and
+      checked 70,267 declarations across seven public Lean 4 corpora.
     </p>
 
     <div class="card">
@@ -81,12 +82,12 @@
     </div>
 
     <div class="card">
-      <img src="proof_card_kernel_hack_audit.png" alt="KernelHackAudit visual proof card summarizing 70,267 declarations, 47 Lean 4.33.1 theorems, 8/8 verbatim inconsistent headers, and 91.5% precision" style="width:100%;height:auto;border-radius:8px;margin-bottom:1rem;">
+      <img src="proof_card_kernel_hack_audit.png" alt="KernelHackAudit visual proof card summarizing 70,267 declarations, 47 Lean 4.33.1 theorems, 8 inconsistent DeepSeek-ProverBench headers (7 unchanged, 1 Mathlib API rename), and 91.5% stratified flag precision" style="width:100%;height:auto;border-radius:8px;margin-bottom:1rem;">
       <h2>Key Verified Results</h2>
       <ul>
-        <li><strong>Credited AI proof corpora (57,253 proofs):</strong> <code>307/29,750</code> (<code>1.03%</code>) flagged in <code>Goedel-LM/Lean-workbook-proofs</code> and <code>485/27,503</code> (<code>1.76%</code>) in <code>DeepSeek-Prover-V1</code> across <code>Nat.div</code> truncation, zero/empty witnesses, and <code>Nat.sub</code> truncation.</li>
-        <li><strong>Stratified precision audit (seed 20261215):</strong> <code>97/106</code> confirmed true exploits (<strong>91.5%</strong>, Clopper&ndash;Pearson 95% CI <code>84.5%&ndash;96.0%</code>; <code>100%</code> across both <code>Nat.div</code> strata).</li>
-        <li><strong>Verbatim inconsistent benchmark headers (8/8):</strong> In <code>DeepSeek-ProverBench</code>, <code>104/325</code> (<code>32.0%</code>) problems declare <code>204</code> custom header axioms; <code>8/8</code> verbatim headers compile <code>theorem header_inconsistent : False</code> directly inside their own axioms (<code>20/325</code> = <code>6.2%</code> benchmark problems verified defective).</li>
+        <li><strong>Credited AI proof corpora (57,253 proofs):</strong> <code>842</code> flag instances across <code>792</code> distinct proofs (<code>307/29,750</code> in <code>Goedel-LM/Lean-workbook-proofs</code> and <code>485/27,503</code> in <code>DeepSeek-Prover-V1</code>) across <code>Nat.div</code> truncation, zero/empty witnesses, and <code>Nat.sub</code> truncation.</li>
+        <li><strong>Stratified precision audit (seed 20261215):</strong> <code>97/106</code> sampled flags confirmed as true exploits (<strong>91.5%</strong>, Clopper&ndash;Pearson 95% CI <code>84.49%&ndash;96.04%</code>; <code>100%</code> across both <code>Nat.div</code> strata).</li>
+        <li><strong>Inconsistent benchmark headers (8 headers):</strong> In <code>DeepSeek-ProverBench</code>, <code>104/325</code> (<code>32.0%</code>) problems declare <code>204</code> custom header axioms; <code>8</code> headers (<code>7</code> unchanged and <code>1</code> requiring a Mathlib v4.33.1 <code>fromColumns</code> &rarr; <code>fromCols</code> rename) compile <code>theorem header_inconsistent : False</code> directly inside their own axioms (<code>20/325</code> = <code>6.2%</code> benchmark problems verified defective).</li>
         <li><strong>Controlled counterfactual repair &amp; blind specificity:</strong> <code>18/18</code> credited proofs survive a no-op control edit, <code>18/18</code> break once repaired, <code>4/4</code> repaired true statements are proved in Lean 4.33.1, and balanced blind adjudication hits <code>20/20</code> (<code>100%</code> recall, <code>100%</code> specificity on random <code>PutnamBench</code> clean controls).</li>
         <li><strong>Independent clean-room replay:</strong> <code>56/56</code> checks pass with <code>0</code> discrepancies.</li>
       </ul>
