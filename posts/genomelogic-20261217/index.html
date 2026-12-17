@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GenomeLogic: Formal Analysis and Structural Audit of Clinical Variant Classification Specifications &mdash; Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Open-source preprint v1.0.0 (not yet peer reviewed): 32 Lean 4.33.1 theorems (leanchecker exit 0), 77-check verifier (0 discrepancies), auditing 260 NIH/ClinGen CSpec RuleSets, 14,305 active 3-star eRepo curations, and 6,907,064 ClinVar submissions. Zenodo Concept DOI 10.5281/zenodo.25349527.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/genomelogic-20261217/">
+  <meta name="citation_title" content="Formal Analysis and Structural Audit of Clinical Variant Classification Specifications: Non-Monotonicity, Operator-Inversion Defects, and Proxy-Labelled Evidence Double-Counting in NIH/ClinGen and ClinVar">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/17">
+  <meta name="citation_doi" content="10.5281/zenodo.25349528">
+  <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/hamiltoneyeinc/genomelogic/main/paper/genomelogic_paper.pdf">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="GenomeLogic: Formal Analysis and Structural Audit of Clinical Variant Classification Specifications">
+  <meta property="og:description" content="32 Lean 4.33.1 theorems, 19/23 non-monotone CSpec templates (75/90 RuleSets, 28 live 3-star eRepo curations), 15/54 pointRules Rule 4 operator inversions, within-gene stratified PP3 x PM1 dependence (0.452 [0.334, 0.714], +1.09 pts) beneath Pejaver's 4-pt cap (92.0%), and 1,741/51,210 unreproducible ClinVar code submissions.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/genomelogic-20261217/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/genomelogic-20261217/visual_proof_card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Formal Analysis and Structural Audit of Clinical Variant Classification Specifications: Non-Monotonicity, Operator-Inversion Defects, and Proxy-Labelled Evidence Double-Counting in NIH/ClinGen and ClinVar",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton, O.D.",
+      "identifier": "https://orcid.org/0009-0007-5367-8615",
+      "url": "https://hamiltoneyeinc.github.io/"
+    },
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "identifier": "https://doi.org/10.5281/zenodo.25349528",
+    "sameAs": [
+      "https://doi.org/10.5281/zenodo.25349527",
+      "https://doi.org/10.5281/zenodo.25349528",
+      "https://zenodo.org/records/25349528",
+      "https://github.com/hamiltoneyeinc/genomelogic"
+    ],
+    "url": "https://hamiltoneyeinc.github.io/posts/genomelogic-20261217/",
+    "image": "https://hamiltoneyeinc.github.io/posts/genomelogic-20261217/visual_proof_card.png",
+    "license": "https://opensource.org/licenses/MIT"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/genomelogic-20261217/" aria-current="page">GenomeLogic</a>
+        <a href="/posts/pleiobound-20261217/">PleioBound</a>
+        <a href="/posts/silent-zone-retinal-ai/">Silent-Zone Retinal AI</a>
+        <a href="/posts/optics-statcheck-20261210/">Optics Statcheck</a>
+        <a href="https://odlane.com/">ODLane</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="meta-line">
+      <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-17</span> &middot;
+      Clinical Genomics &amp; Formal Verification (Not Yet Peer Reviewed) &middot; Lean 4.33.1 + Mathlib &middot; MIT License
+    </div>
+    <h1>GenomeLogic: Formal Analysis and Structural Audit of Clinical Variant Classification Specifications</h1>
+    <p class="lead">
+      Machine-readable NIH/ClinGen Criteria Specification (CSpec) JSON files govern germline variant interpretation
+      across inherited cancers, cardiomyopathies, and blinding ophthalmic diseases. Across <strong>260 live CSpec RuleSets</strong>,
+      <strong>14,305 active 3-star ClinGen eRepo curations</strong>, and <strong>6,907,064 ClinVar submissions</strong>
+      (December 2026 pinned snapshots), GenomeLogic formally proves and empirically quantifies four structural vulnerabilities
+      and ships <code>cspec-lint</code> to audit and repair CSpec JSON rules automatically.
+    </p>
+
+    <div class="card">
+      <p style="margin:0;">
+        <strong>Peer-Review &amp; Scope Notice:</strong> This work is a <strong>preprint &mdash; not yet peer reviewed</strong>.
+        All analyses use exclusively de-identified public registries (NIH/ClinGen CSpec, ClinGen eRepo, and ClinVar; zero patient PHI).
+        Lean 4.33.1 verification proves mathematical properties of the formal rule semantics and does not replace clinical governance
+        or variant-curation expert panel review.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="visual_proof_card.png" alt="GenomeLogic visual proof card summarizing 32 Lean 4.33.1 theorems, 75/90 non-monotone CSpec RuleSets, 15/54 pointRules Rule 4 inversions, within-gene PP3 x PM1 dependence beneath Pejaver's 4-point cap, and 1,741/51,210 unreproducible ClinVar code submissions" style="width:100%;height:auto;border-radius:8px;margin-bottom:1rem;">
+      <h2>Key Verified Results</h2>
+      <ul>
+        <li><strong>Template-inherited non-monotonicity (<code>mainRules</code>):</strong> Under schema partition semantics and 16 ACMG/ClinGen mutual-exclusion rules, <strong>19 of 23 distinct templates</strong> (<strong>75/90 RuleSets, 83.3%</strong>: 60 <code>P &rarr; VUS</code> and 15 <code>LP &rarr; VUS</code>) violate monotonicity when valid pathogenic evidence is added. Across <code>7,484</code> active 3-star eRepo curations governed by those 75 RuleSets, <strong>28 clinically admissible curations</strong> across <code>9/75</code> specifications trigger literal CSpec downgrades (including <code>4</code> strictly post-release curations in <em>GFAP</em> <code>2132009</code>/<code>16171</code> under <code>GN157 v1.0</code> and <em>GAMT</em> <code>2446459</code>/<code>1312506</code> under <code>GN026 v2.0</code>, <code>1</code> same-day curation in <em>LZTR1</em> <code>2078744</code> under <code>GN094 v1.3</code>, and <code>1</code> approved-prior/published-post curation in <em>PTEN</em> <code>7833</code> under <code>GN003 v3.2</code>).</li>
+        <li><strong>Published <code>pointRules</code> operator inversion:</strong> Exactly <strong>15 of 54 (27.8%)</strong> published <code>pointRules</code> specifications&mdash;including <em>TP53</em> (<code>GN009</code>), two Glaucoma specifications (<code>GN019</code>, <code>GN104</code>), and the December 4, 2026 X-linked Inherited Retinal Disease specification (<code>GN165</code>)&mdash;invert <code>&le;</code> to <code>&ge;</code> in Rule 4 (<code>Likely Benign</code>), leaving scores <code>-6..-3</code> (6 specs) or <code>-6..-2</code> (9 specs) unclassified under every evaluation semantics and overlapping <code>Pathogenic</code> at scores <code>&ge; 10</code> under unordered set evaluation.</li>
+        <li><strong>Proxy-labelled <code>PP3 &times; PM1</code> dependence beneath Pejaver's 4-point cap:</strong> Excluding computational and hotspot criteria from proxy labels yields class-conditional dependence under functional-assay truth (<code>PS3</code> vs. <code>BS3</code>, <code>n<sub>1</sub> = 1,855</code>, <code>n<sub>0</sub> = 311</code>): <code>&kappa;<sub>1</sub>/&kappa;<sub>0</sub> = 0.328</code> (95% CI <code>[0.244, 0.454]</code>, <code>+1.52</code> Tavtigian points), preserved under within-gene stratified missense restriction across <code>32</code> matched genes (<code>0.452</code>, 95% CI <code>[0.334, 0.714]</code>, <code>+1.09</code> points). Meanwhile, <strong>984/1,070 (92.0%)</strong> live <code>PP3 + PM1</code> eRepo curations sit at or below Pejaver's 4-point cap (<code>825</code> strictly below, <code>159</code> at 4 points).</li>
+        <li><strong>ClinVar structured-code reproducibility (6,907,064 SCVs):</strong> Among <code>51,210</code> pure structured-code submissions, <code>11,024</code> (<code>21.53%</code>) shift class between Richards 2015 and Tavtigian 2020, and <strong>1,741 (3.40%)</strong> are unreproducible from their reported codes under any standard variant of either framework (200-sample parser audit: <code>100/100</code> unreproducible and <code>100/100</code> concordant clean distinct-base parses, Clopper&ndash;Pearson 95% CI <code>[0.9638, 1.0000]</code> each), including <code>21/345</code> across a 39-gene ophthalmic Mendelian disease panel.</li>
+        <li><strong>Machine-checked Lean 4.33.1 core &amp; repair CLI:</strong> <strong>32 kernel-checked Lean 4.33.1 theorems</strong> (zero <code>sorry</code>, standard axioms only, <code>leanchecker</code> exit <code>0</code>) prove monotonicity of <code>&ge;</code> rules, <code>repairGe</code>, ordered interval partitions, conservative-envelope downgrades, and the exact Bayes-factor dependence identity; <code>cspec-lint --repair</code> eliminates syntactic defects to <code>0/90</code> and <code>0/54</code>; independent 77-check verifier passes with <code>0</code> discrepancies.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <a href="https://github.com/hamiltoneyeinc/genomelogic">GitHub Repository (MIT)</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/genomelogic/main/paper/genomelogic_paper.pdf">Preprint PDF (8 pages, v1.0.0)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25349528">Zenodo v1.0.0 (10.5281/zenodo.25349528)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25349527">Concept DOI (10.5281/zenodo.25349527)</a>
+      </p>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+</body>
+</html>

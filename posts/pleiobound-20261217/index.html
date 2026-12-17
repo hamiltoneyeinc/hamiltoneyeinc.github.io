@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PleioBound: Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization &mdash; Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Open-source preprint v1.0.0 (not yet peer reviewed): 29 Lean 4.33.1 theorems (leanchecker exit 0), 299-check independent verifier across 30 real published GWAS pairs (0 discrepancies), exact finite-sample LCB, random-effects t-pivot, 2D intercept frontier, and OBBT-McCormick secant box duals. Zenodo Concept DOI 10.5281/zenodo.25349529.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/pleiobound-20261217/">
+  <meta name="citation_title" content="Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/17">
+  <meta name="citation_doi" content="10.5281/zenodo.25349530">
+  <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/hamiltoneyeinc/pleiobound/main/paper/pleiobound_paper.pdf">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="PleioBound: Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization">
+  <meta property="og:description" content="29 Lean 4.33.1 theorems, noise-independent Gaussian tail law, finite-sample LCB (>= 97.48% exact coverage across 24 defined cells, 2.7M MC draws), random-effects t-pivot, asymmetric 2D intercept frontier, OBBT-McCormick secant box dual (12.67x tighter than sphere), and 30-pair GWAS benchmark audit including AMD.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/pleiobound-20261217/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/pleiobound-20261217/visual_proof_card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton, O.D.",
+      "identifier": "https://orcid.org/0009-0007-5367-8615",
+      "url": "https://hamiltoneyeinc.github.io/"
+    },
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "identifier": "https://doi.org/10.5281/zenodo.25349530",
+    "sameAs": [
+      "https://doi.org/10.5281/zenodo.25349529",
+      "https://doi.org/10.5281/zenodo.25349530",
+      "https://zenodo.org/records/25349530",
+      "https://github.com/hamiltoneyeinc/pleiobound"
+    ],
+    "url": "https://hamiltoneyeinc.github.io/posts/pleiobound-20261217/",
+    "image": "https://hamiltoneyeinc.github.io/posts/pleiobound-20261217/visual_proof_card.png",
+    "license": "https://opensource.org/licenses/MIT"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/">Overview</a>
+        <a href="/posts/genomelogic-20261217/">GenomeLogic</a>
+        <a href="/posts/pleiobound-20261217/" aria-current="page">PleioBound</a>
+        <a href="/posts/silent-zone-retinal-ai/">Silent-Zone Retinal AI</a>
+        <a href="/posts/optics-statcheck-20261210/">Optics Statcheck</a>
+        <a href="https://odlane.com/">ODLane</a>
+        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="meta-line">
+      <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-17</span> &middot;
+      Genetic Epidemiology &amp; Statistical Theory (Not Yet Peer Reviewed) &middot; Lean 4.33.1 + Mathlib &middot; MIT License
+    </div>
+    <h1>PleioBound: Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization</h1>
+    <p class="lead">
+      Horizontal pleiotropy is the central threat to causal claims in two-sample Mendelian randomization (MR), yet
+      retrospective heterogeneity bounds can mirror realized sampling noise to force apparent minimum InSIDE violation
+      toward zero as instrument count <code>K</code> grows. PleioBound develops a noise-independent Gaussian tail law,
+      exact finite-sample fixed-design and random-effects lower confidence bounds, an asymmetric 2D intercept-acceptance
+      frontier, and exact box-bounded nonconvex duality&mdash;backed by <strong>29 Lean 4.33.1 theorems</strong> and an
+      independent <strong>299-check audit across 30 published GWAS pairs</strong>.
+    </p>
+
+    <div class="card">
+      <p style="margin:0;">
+        <strong>Peer-Review &amp; Scope Notice:</strong> This work is a <strong>preprint &mdash; not yet peer reviewed</strong>.
+        All empirical analyses use exclusively public GWAS summary statistics (zero individual-level PHI).
+        Lean 4.33.1 checks the 29 deterministic geometric, Farkas, dual-collapse, vertex-sandwich, OBBT-secant,
+        non-reducibility, and multi-estimator theorems; probabilistic Gaussian and noncentral-&chi;&sup2; derivations
+        are proven in the manuscript and calibrated across 2.7 million Monte Carlo replicates.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="visual_proof_card.png" alt="PleioBound visual proof card summarizing 29 Lean 4.33.1 theorems, noise-independent Gaussian law, finite-sample LCB and RE stress tests, asymmetric 2D frontier, OBBT-McCormick secant dual (0.375 vs 4.75 sphere), and 30-pair GWAS benchmark audit" style="width:100%;height:auto;border-radius:8px;margin-bottom:1rem;">
+      <h2>Key Verified Results</h2>
+      <ul>
+        <li><strong>Noise-independent pleiotropy law:</strong> Retrospective heterogeneity-preserving bounds allow an adversary to mirror realized outcome noise (<code>v* = 2r</code>, <code>||v|| &approx; 2&radic;(K-2)</code>). Under independent Gaussian sampling error, <code>P(&Delta;Q &le; 0) = &Phi;(&langle;v, &eta;&rangle;/||v|| &minus; ||v||/2)</code>, proving that zero true heterogeneity forces <code>v = 0</code> (and <code>|&rho;<sub>bio</sub>| = 1</code> whenever <code>d &ne; 0</code>) at <code>P(&Delta;Q &le; 0) &ge; 1/2</code>.</li>
+        <li><strong>Finite-sample LCB &amp; random-effects robustness:</strong> Pointwise <code>(1 &minus; &alpha;)</code> lower confidence bounds built from independent normal and noncentral-&chi;&sup2; pivots achieve reconciled exact LCB coverage <strong>&ge; 97.48%</strong> across all <code>24</code> defined cells (joint pivot <strong>&ge; 95.00%</strong> across all <code>27</code> cells of <code>100,000</code> draws each), paired with multiplicative random-effects <code>t</code>-pivot diagnostics (<code>LCB<sub>RE</sub></code>, achieving <code>97.5%&ndash;98.4%</code> coverage under balanced overdispersion).</li>
+        <li><strong>Asymmetric 2D intercept-acceptance frontier (<code>r<sub>2D</sub></code>):</strong> Captures when an undetectable Egger intercept can nullify IVW at zero instrument&ndash;pleiotropy covariance, tightening sensitivity bounds beyond 1D heterogeneity tests.</li>
+        <li><strong>Box-bounded nonconvex duality (<code>|&alpha;<sub>j</sub>| &le; M &middot; SE<sub>Y,j</sub></code>):</strong> Machine-checked Lean 4.33.1 proofs establish exact rational Farkas infeasibility floors (<code>M*<sub>0</sub></code>), collapse of naive separable quadratic duals to the elementary sphere bound <code>K M&sup2; &minus; ||s||&sup2;</code>, the <code>2 M&sup2;</code> extreme-point sandwich bound, 3-SNP primal non-reducibility to Egger <code>t</code> (<code>3/2</code> vs. <code>3/8</code>), and an LP-dual-verified OBBT-McCormick secant bound achieving <code>0.375</code> (<code>0.0%</code> gap, <strong>12.67&times; tighter</strong> than sphere <code>4.75</code>).</li>
+        <li><strong>30-pair real published GWAS benchmark audit (Cardiovascular + Ophthalmology AMD):</strong> All <code>4</code> primary unrestricted <code>LDL &rarr; CAD/CHD</code> cohorts stay positive across fixed-design LCB (<code>0.477&ndash;0.596</code>), random-effects LCB (<code>0.319&ndash;0.490</code>), 2D frontier (<code>0.457&ndash;0.570</code>), and Farkas floors (<code>M*<sub>0</sub> = 2.19&ndash;3.94</code> SE), whereas all <code>5</code> <code>HDL &rarr; CAD/CHD</code> cohorts, <code>Calcium &rarr; Fasting Glucose</code>, and univariable <code>HDL-C &rarr; AMD</code> yield <code>0.000</code> on <code>LCB<sub>FE</sub></code>, <code>LCB<sub>RE</sub></code>, <code>r<sub>box,LCB</sub></code>, and <code>r<sub>2D</sub></code>. Independent 299-check verifier passes with <code>0</code> discrepancies.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <a href="https://github.com/hamiltoneyeinc/pleiobound">GitHub Repository (MIT)</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/pleiobound/main/paper/pleiobound_paper.pdf">Preprint PDF (7 pages, v1.0.0)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25349530">Zenodo v1.0.0 (10.5281/zenodo.25349530)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25349529">Concept DOI (10.5281/zenodo.25349529)</a>
+      </p>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+</body>
+</html>

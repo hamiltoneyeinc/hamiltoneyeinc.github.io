@@ -3,13 +3,29 @@
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-17T18:45:00Z</updated>
+  <updated>2026-12-17T22:05:00Z</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
     <email>christopherhamiltonresearch@gmail.com</email>
     <uri>https://orcid.org/0009-0007-5367-8615</uri>
   </author>
+
+  <entry>
+    <title>GenomeLogic: Formal Analysis and Structural Audit of Clinical Variant Classification Specifications (Lean 4.33.1, 260 CSpec RuleSets, 6.9M ClinVar SCVs)</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/genomelogic-20261217/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/genomelogic-20261217/</id>
+    <updated>2026-12-17T22:05:00Z</updated>
+    <summary>MIT preprint v1.0.0 (not yet peer reviewed): 32 Lean 4.33.1 theorems (leanchecker exit 0), 77-check verifier (0 discrepancies), exposing 19/23 non-monotone CSpec mainRules templates (75/90 RuleSets, 28 live 3-star eRepo curations), 15/54 pointRules Rule 4 operator inversions (including TP53, Glaucoma, and X-linked IRD), within-gene stratified PP3 x PM1 dependence (0.452 [0.334, 0.714], +1.09 pts) beneath Pejaver's 4-pt cap (92.0%), and 1,741/51,210 unreproducible ClinVar code submissions, plus cspec-lint --repair (Zenodo v1.0.0 10.5281/zenodo.25349528; Concept DOI 10.5281/zenodo.25349527).</summary>
+  </entry>
+
+  <entry>
+    <title>PleioBound: Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization (Lean 4.33.1, 30 GWAS Pairs)</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/pleiobound-20261217/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/pleiobound-20261217/</id>
+    <updated>2026-12-17T22:05:00Z</updated>
+    <summary>MIT preprint v1.0.0 (not yet peer reviewed): 29 Lean 4.33.1 theorems (leanchecker exit 0), noise-independent Gaussian tail law, finite-sample LCB (&gt;= 97.48% exact coverage across 24 defined cells; 2.7M MC draws), random-effects t-pivot, asymmetric 2D intercept frontier, OBBT-McCormick secant box dual (0.375 vs 4.75 sphere, 12.67x tighter), and 299-check independent verifier across 30 real published GWAS pairs including AMD (Zenodo v1.0.0 10.5281/zenodo.25349530; Concept DOI 10.5281/zenodo.25349529).</summary>
+  </entry>
 
   <entry>
     <title>KernelHackAudit: Specification Gaming in Formal Theorem Proving (Lean 4.33.1, 70,267 Declarations)</title>

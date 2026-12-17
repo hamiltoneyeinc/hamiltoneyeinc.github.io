@@ -79,6 +79,8 @@
       <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/" aria-current="page">Overview</a>
+        <a href="/posts/genomelogic-20261217/">GenomeLogic</a>
+        <a href="/posts/pleiobound-20261217/">PleioBound</a>
         <a href="/posts/silent-zone-retinal-ai/">Silent-Zone Retinal AI</a>
         <a href="/posts/optics-statcheck-20261210/">Optics Statcheck</a>
         <a href="https://odlane.com/">ODLane</a>
@@ -103,6 +105,68 @@
       <a href="https://github.com/hamiltoneyeinc">github.com/hamiltoneyeinc</a>. Every formal and computational result ships with an
       independent deterministic checker anyone can rerun locally; Lean 4 verification proves mathematical consequences of the stated assumptions and does not constitute clinical validation. None of the preprints below have undergone formal academic peer review.
     </p>
+
+    <!-- START_POST_genomelogic-20261217 -->
+<div class="card featured-card">
+  <div class="meta-line">
+    <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-17</span> &middot;
+    Clinical Genomics &amp; Formal Verification (Not Yet Peer Reviewed) &middot; Lean 4.33.1 + <code>cspec-lint</code> &middot; MIT License
+  </div>
+  <h3>
+    <a href="/posts/genomelogic-20261217/">
+      GenomeLogic: Formal Analysis and Structural Audit of Clinical Variant Classification Specifications in NIH/ClinGen and ClinVar
+    </a>
+  </h3>
+  <p>
+    Audits <strong>260 live NIH/ClinGen CSpec RuleSets</strong>, <strong>14,305 active 3-star ClinGen eRepo curations</strong>,
+    and <strong>6,907,064 ClinVar submissions</strong> with <strong>32 machine-checked Lean 4.33.1 theorems</strong>
+    (standard axioms only, <code>leanchecker</code> exit 0) and an independent 77-check verifier (0 discrepancies):
+    exposes <strong>19/23 non-monotone <code>mainRules</code> templates (75/90 RuleSets, 28 live 3-star curations)</strong>,
+    <strong>15/54 (27.8%) <code>pointRules</code> Rule 4 operator inversions</strong> (including <em>TP53</em>, Glaucoma, and X-linked IRD),
+    within-gene stratified missense <code>PP3 &times; PM1</code> dependence (<code>0.452 [0.334, 0.714]</code>, <code>+1.09</code> pts)
+    beneath Pejaver's 4-point cap (<code>984/1,070 = 92.0%</code>), and <code>1,741/51,210 (3.40%)</code> unreproducible ClinVar code submissions
+    (<code>21/345</code> ophthalmic panel), plus <code>cspec-lint --repair</code> eliminating syntactic defects to <code>0/90</code> and <code>0/54</code>.
+    Zenodo v1.0.0: <a href="https://doi.org/10.5281/zenodo.25349528"><code>10.5281/zenodo.25349528</code></a>
+    (Concept DOI: <a href="https://doi.org/10.5281/zenodo.25349527"><code>10.5281/zenodo.25349527</code></a>).
+  </p>
+  <p style="margin-bottom:0;">
+    <strong><a href="/posts/genomelogic-20261217/">Read the release notes &amp; proof card &rarr;</a></strong> &middot;
+    <a href="https://github.com/hamiltoneyeinc/genomelogic">GitHub Repository</a> &middot;
+    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/genomelogic/main/paper/genomelogic_paper.pdf">Preprint PDF (8 pages)</a>
+  </p>
+</div>
+<!-- END_POST_genomelogic-20261217 -->
+
+    <!-- START_POST_pleiobound-20261217 -->
+<div class="card featured-card">
+  <div class="meta-line">
+    <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-17</span> &middot;
+    Genetic Epidemiology &amp; Statistical Theory (Not Yet Peer Reviewed) &middot; Lean 4.33.1 + <code>pleiobound</code> CLI &middot; MIT License
+  </div>
+  <h3>
+    <a href="/posts/pleiobound-20261217/">
+      PleioBound: Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization
+    </a>
+  </h3>
+  <p>
+    Derives the exact noise-independent Gaussian tail law for pleiotropy sensitivity, pointwise finite-sample fixed-design
+    and random-effects lower confidence bounds (reconciled exact LCB <strong>&ge; 97.48%</strong> across 24 defined cells;
+    2.7M Monte Carlo draws), an asymmetric 2D intercept-acceptance frontier (<code>r<sub>2D</sub></code>), and box-bounded
+    nonconvex duality (<strong>29 machine-checked Lean 4.33.1 theorems</strong>, <code>leanchecker</code> exit 0, including
+    separable-dual collapse to sphere, <code>2 M&sup2;</code> vertex sandwich, 3-SNP non-reducibility to Egger <code>t</code>,
+    and OBBT-McCormick secant dual achieving <code>0.375</code> vs. sphere <code>4.75</code>, <strong>12.67&times; tighter</strong>).
+    Independently verified across <strong>30 published GWAS pairs</strong> (299 checks, 0 discrepancies), spanning
+    cardiometabolic cohorts and ophthalmology age-related macular degeneration (AMD).
+    Zenodo v1.0.0: <a href="https://doi.org/10.5281/zenodo.25349530"><code>10.5281/zenodo.25349530</code></a>
+    (Concept DOI: <a href="https://doi.org/10.5281/zenodo.25349529"><code>10.5281/zenodo.25349529</code></a>).
+  </p>
+  <p style="margin-bottom:0;">
+    <strong><a href="/posts/pleiobound-20261217/">Read the release notes &amp; proof card &rarr;</a></strong> &middot;
+    <a href="https://github.com/hamiltoneyeinc/pleiobound">GitHub Repository</a> &middot;
+    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/pleiobound/main/paper/pleiobound_paper.pdf">Preprint PDF (7 pages)</a>
+  </p>
+</div>
+<!-- END_POST_pleiobound-20261217 -->
 
     <!-- START_POST_silent-zone-retinal-ai -->
 <div class="card featured-card">
