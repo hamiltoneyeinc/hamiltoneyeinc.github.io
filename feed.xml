@@ -3,7 +3,7 @@
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-17T13:05:00Z</updated>
+  <updated>2026-12-17T13:41:00Z</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
@@ -36,11 +36,11 @@
   </entry>
 
   <entry>
-    <title>Quality-Passing Sensitivity Loss in Diabetic Retinopathy AI Under Simulated Anterior-Segment Optical Degradation and Capacity-Constrained Clinical Triage (v1.1.0; Academic/Non-Commercial License)</title>
+    <title>Quality-Passing Sensitivity Loss in Diabetic Retinopathy AI Under Simulated Anterior-Segment Optical Degradation and Capacity-Constrained Clinical Triage (v1.2.0; Academic/Non-Commercial License)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/silent-zone-retinal-ai/"/>
     <id>https://hamiltoneyeinc.github.io/posts/silent-zone-retinal-ai/</id>
-    <updated>2026-12-14T19:25:46Z</updated>
-    <summary>Preprint v1.1.0 (not yet peer reviewed; Patent Pending 64/217,178; commercial &amp; patent rights reserved): 118,592 Messidor-2 inferences across 1,744 images and 870 bilateral patients, 2^3 factorial mitigation ablation, and exact monotone-RIQS CP-SAT triage (DOI 10.5281/zenodo.25206918).</summary>
+    <updated>2026-12-17T13:41:00Z</updated>
+    <summary>Preprint v1.2.0 (not yet peer reviewed; Patent Pending 64/217,178; commercial &amp; patent rights reserved): 118,592 Messidor-2 inferences across 1,744 images and 870 bilateral patients, 2^3 factorial mitigation ablation, and exact monotone-RIQS CP-SAT triage (DOI 10.5281/zenodo.25328571).</summary>
   </entry>
 
   <entry>
