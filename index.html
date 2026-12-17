@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
-  <meta name="description" content="Independent research archive of Christopher Hamilton, O.D.: machine-checked Lean 4 proofs, biostatistics and formal benchmark audits, ophthalmic optics preprints, SAT/cake_lpr proofs, and verified quantum circuits and codes.">
+  <meta name="description" content="Independent research archive of Christopher Hamilton, O.D.: safety checks for eye-care AI and clinical optics, ODLane chairside calculators, machine-checked Lean 4 proofs, SAT/cake_lpr certificates, and verified quantum circuits.">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/">
   <link rel="me" href="https://orcid.org/0009-0007-5367-8615">
   <link rel="alternate" type="application/atom+xml" title="Christopher Hamilton, O.D. — Verifier-Gated Research" href="https://hamiltoneyeinc.github.io/feed.xml">
@@ -28,7 +28,7 @@
         "name": "Christopher Hamilton, O.D.",
         "alternateName": "Christopher Hamilton",
         "jobTitle": "Optometrist and Independent Researcher",
-        "description": "Practicing optometrist and independent researcher publishing verifier-gated Lean 4 formalizations, SAT/cake_lpr proofs, fault-tolerant quantum circuits, and reproducible ophthalmic optics preprints.",
+        "description": "Practicing optometrist building and formally verifying safety checks for eye-care AI and clinical optics, alongside machine-checked Lean 4 proofs, SAT/cake_lpr certificates, and verified quantum circuits.",
         "url": "https://hamiltoneyeinc.github.io/",
         "email": "mailto:christopherhamiltonresearch@gmail.com",
         "identifier": {
@@ -42,9 +42,19 @@
           "https://github.com/hamiltoneyeinc",
           "https://qarena.ai/u/christopherhamilton_r",
           "https://solver.rocks/solver/hamiltoneyeinc",
-          "https://www.kaggle.com/christopherhamilton1",
-          "https://x.com/christo54708904"
+          "https://www.kaggle.com/christopherhamilton1"
         ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://odlane.com/#software",
+        "name": "ODLane",
+        "url": "https://odlane.com/",
+        "applicationCategory": "ReferenceApplication",
+        "description": "Chairside optometry calculators for two-meridian toric contact lens vertexing, scleral vault and oxygen modeling, and wrapped spectacle remake optics, grounded in open-access mathematical preprints (not yet peer reviewed; not an FDA-cleared medical device).",
+        "author": {
+          "@id": "https://hamiltoneyeinc.github.io/#person"
+        }
       },
       {
         "@type": "WebSite",
@@ -69,12 +79,12 @@
       <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="/" aria-current="page">Overview</a>
-        <a href="/posts/kernel-hack-audit-20261216/">KernelHackAudit</a>
-        <a href="/posts/km-bounds-20261216/">KM-Bounds</a>
-        <a href="/posts/spectral-cost-adelic-divisibility/">Spectral Cost</a>
         <a href="/posts/silent-zone-retinal-ai/">Silent-Zone Retinal AI</a>
         <a href="/posts/optics-statcheck-20261210/">Optics Statcheck</a>
-        <a href="/posts/formalgen-optics-and-erdos504-20261209/">Dec 9 Optics &amp; Math</a>
+        <a href="https://odlane.com/">ODLane</a>
+        <a href="/posts/kernel-hack-audit-20261216/">KernelHackAudit</a>
+        <a href="/posts/formalgen-optics-and-erdos504-20261209/">Optics P01&ndash;P11</a>
+        <a href="/posts/spectral-cost-adelic-divisibility/">Spectral Cost</a>
         <a href="/posts/qarena-world-records-sprint-20261209/">Dec 9 QArena</a>
         <a href="/posts/erdos883-pure-kernel-lean4-20261202/">Dec 2 Release</a>
         <a href="/posts/formal-proofs-sat-certs-and-bench-20261130/">Nov 30 Release</a>
@@ -88,12 +98,95 @@
   <main>
     <h1>Verifier-Gated Research &amp; Machine-Checked Artifacts</h1>
     <p class="lead">
-      I am Christopher Hamilton, O.D. (<a href="https://orcid.org/0009-0007-5367-8615">ORCID 0009-0007-5367-8615</a>), a practicing optometrist and independent researcher publishing open code, formal proofs, and reproducible audits through
-      <a href="https://github.com/hamiltoneyeinc">github.com/hamiltoneyeinc</a>. My work spans formal verification in
-      Lean 4, biostatistics, ophthalmic optics, combinatorics, and quantum circuits. Every result ships with an
-      independent deterministic checker anyone can rerun locally, with clear boundaries between machine-checked
-      proofs and manuscript arguments.
+      I am Christopher Hamilton, O.D. (<a href="https://orcid.org/0009-0007-5367-8615">ORCID 0009-0007-5367-8615</a>), a practicing optometrist who builds and tests safety checks for eye-care AI and clinical optics, alongside chairside calculators at
+      <a href="https://odlane.com/">ODLane.com</a> and open formal-verification archives on
+      <a href="https://github.com/hamiltoneyeinc">github.com/hamiltoneyeinc</a>. Every formal and computational result ships with an
+      independent deterministic checker anyone can rerun locally; Lean 4 verification proves mathematical consequences of the stated assumptions and does not constitute clinical validation. None of the preprints below have undergone formal academic peer review.
     </p>
+
+    <!-- START_POST_silent-zone-retinal-ai -->
+<div class="card featured-card">
+  <div class="meta-line">
+    <span class="badge badge-live">Retinal AI Preprint v1.2.0 &middot; Patent Pending</span> &middot;
+    U.S. Provisional App. <code>64/217,178</code> &middot; Academic &amp; Non-Commercial Research License
+  </div>
+  <h3>
+    <a href="/posts/silent-zone-retinal-ai/">
+      Quality-Passing Sensitivity Loss in Diabetic Retinopathy AI Under Simulated Anterior-Segment Optical Degradation and Capacity-Constrained Clinical Triage
+    </a>
+  </h3>
+  <p>
+    External optical-stress evaluation across all <strong>1,744 Messidor-2 images &amp; 870 unique bilateral patients
+    (118,592 total inferences across 4 MIT-licensed DR architectures)</strong>: uncovering quality-passing sensitivity drops up to
+    <code>40.4 pp</code> paired (<code>40.0 pp</code> condition-specific), bilateral patient-level drops below <code>85.0%</code>
+    in all four models on mild elderly optics, complete <strong>2&sup3; factorial mitigation ablation</strong> (inversion, unsharp
+    masking, conditional blue gain), alternative open quality gates, and exact monotone-<code>RIQS</code> CP-SAT triage
+    cross-verified by exhaustive prefix enumeration. Zenodo v1.2.0: <a href="https://doi.org/10.5281/zenodo.25328571"><code>10.5281/zenodo.25328571</code></a>
+    (Concept DOI: <a href="https://doi.org/10.5281/zenodo.25076752"><code>10.5281/zenodo.25076752</code></a>).
+  </p>
+  <p style="margin-bottom:0;">
+    <strong><a href="/posts/silent-zone-retinal-ai/">Read the v1.2.0 release notes &amp; licensing terms &rarr;</a></strong> &middot;
+    <a href="https://github.com/hamiltoneyeinc/silent-zone-retinal-ai">GitHub Repository</a> &middot;
+    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/silent-zone-retinal-ai/main/paper/paper.pdf">Preprint PDF</a>
+  </p>
+</div>
+<!-- END_POST_silent-zone-retinal-ai -->
+
+    <!-- START_POST_optics-statcheck-20261210 -->
+<div class="card featured-card">
+  <div class="meta-line">
+    <span class="badge badge-live">Release v1.1.0 (2026-12-17)</span> &middot;
+    Meta-Research Preprint (Not Yet Peer Reviewed) &middot; Lean 4.33.1 + FormalGen + Z3 / OR-Tools CP-SAT
+  </div>
+  <h3>
+    <a href="/posts/optics-statcheck-20261210/">
+      Optics Statcheck: Formal Verification of Published Eye-Care Calculations (2,069 PMC OA Articles)
+    </a>
+  </h3>
+  <p>
+    Open-source (Apache-2.0) formal literature auditor pairing <strong>14 Lean 4.33.1 soundness theorems</strong>
+    and a passing <strong>25-theorem FormalGen artifact</strong> with Z3 exact half-ULP rounding bounds (and OR-Tools CP-SAT integer-<em>N</em> calibration):
+    calibrated to <code>24/24</code> unit and <code>20/20</code> JATS XML recall (<code>0/44</code> pooled control FPs),
+    uncovering <strong>60/244 (24.6%)</strong> retained primary PMC Open Access eye studies with at least one
+    rounding-impossible table (<code>18</code> unique material primary studies) and <code>19/1,865</code> circular-axis mean/SD formatting flags.
+    Public outputs remain pseudonymized pending private author courtesy verification.
+    Zenodo v1.1.0: <a href="https://doi.org/10.5281/zenodo.25329481"><code>10.5281/zenodo.25329481</code></a>
+    (Concept DOI: <a href="https://doi.org/10.5281/zenodo.25076286"><code>10.5281/zenodo.25076286</code></a>).
+  </p>
+  <p style="margin-bottom:0;">
+    <strong><a href="/posts/optics-statcheck-20261210/">Read the release notes &amp; verified summary &rarr;</a></strong> &middot;
+    <a href="https://github.com/hamiltoneyeinc/optics-statcheck">GitHub Repository</a>
+  </p>
+</div>
+<!-- END_POST_optics-statcheck-20261210 -->
+
+    <!-- START_PROJECT_odlane -->
+<div class="card featured-card">
+  <div class="meta-line">
+    <span class="badge badge-live">Live Clinical Reference Tool</span> &middot;
+    Built by Christopher Hamilton, O.D. &middot; Local-in-Browser Optometry Calculators (Not an FDA-Cleared Medical Device)
+  </div>
+  <h3>
+    <a href="https://odlane.com/">
+      ODLane: Chairside Optometry Calculators Grounded in Open-Access Optical Preprints
+    </a>
+  </h3>
+  <p>
+    Free for U.S. and Canadian optometry students and faculty (open beta for verified U.S. O.D.s). Implements exact
+    two-meridian toric contact lens vertexing, chained LARS over-refraction, scleral vault settling and Dk/t screening,
+    and three-state wrapped-frame spectacle/PAL remake math locally in the browser. Grounded in three open-access
+    mathematical preprints (<em>not yet peer reviewed; Lean 4 proves model consequences, not clinical validation</em>):
+    <a href="https://doi.org/10.5281/zenodo.25052788">Contact Lens First-Trial Optics</a>,
+    <a href="https://doi.org/10.5281/zenodo.25052796">Scleral Safe-Vault &amp; Oxygen</a>, and
+    <a href="https://doi.org/10.5281/zenodo.25052803">Spectacle &amp; PAL Remake Optics</a>.
+  </p>
+  <p style="margin-bottom:0;">
+    <strong><a href="https://odlane.com/">Visit ODLane.com &rarr;</a></strong> &middot;
+    <a href="https://odlane.com/about">Author &amp; Provenance</a> &middot;
+    <a href="https://odlane.com/reference-hub">Public Reference Hub</a>
+  </p>
+</div>
+<!-- END_PROJECT_odlane -->
 
     <!-- START_POST_kernel-hack-audit-20261216 -->
 <div class="card featured-card">
@@ -114,8 +207,8 @@
     (7 unchanged, 1 Mathlib API rename; <code>20/325 = 6.2%</code> defective), confirms <code>18/18</code> counterfactual repair failures
     (<code>15/18</code> identical proof body; <code>4/4</code> positive controls) and <code>20/20</code> blind adjudication, and bundles local
     Lean/receipt replay (<code>src/verify_local_replay.py</code>, 0 discrepancies).
-    Zenodo v1.1.0: <a href="https://zenodo.org/records/25327826"><code>10.5281/zenodo.25327826</code></a>
-    (Concept DOI: <a href="https://doi.org/10.5281/zenodo.25271842"><code>10.5281/zenodo.25271842</code></a>).
+    Concept DOI: <a href="https://doi.org/10.5281/zenodo.25271842"><code>10.5281/zenodo.25271842</code></a>
+    (Zenodo v1.1.0 record: <a href="https://zenodo.org/records/25327826"><code>25327826</code></a>).
   </p>
   <p style="margin-bottom:0;">
     <strong><a href="/posts/kernel-hack-audit-20261216/">Read the release notes &amp; proof card &rarr;</a></strong> &middot;
@@ -124,34 +217,6 @@
   </p>
 </div>
 <!-- END_POST_kernel-hack-audit-20261216 -->
-
-    <!-- START_POST_km-bounds-20261216 -->
-<div class="card featured-card">
-  <div class="meta-line">
-    <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-16</span> &middot;
-    Biostatistics &amp; Meta-Research (Not Yet Peer Reviewed) &middot; Apache-2.0 License
-  </div>
-  <h3>
-    <a href="/posts/km-bounds-20261216/">
-      Exact Censoring Non-Identifiability in Reconstructed Kaplan&ndash;Meier Survival Analyses: Formal Proofs in Lean 4 and Empirical Audit of Published Curves
-    </a>
-  </h3>
-  <p>
-    Proves in <strong>11 Lean 4.33.1 theorems</strong> (standard axioms only, <code>leanchecker</code> exit 0) that strictly identical
-    Kaplan&ndash;Meier curves (<code>0.0000</code> error), risk tables, and event totals can yield opposite statistically significant winners
-    (<code>p = 0.0022</code> vs. <code>p = 2.07 &times; 10<sup>-7</sup></code>), extends to a smooth <strong>5-tick tie-free corollary</strong>
-    (<code>N = 500</code>/arm, <code>0</code> ties), audits <code>19</code> canonical cohorts (Mayo Clinic <code>flchain</code> flips
-    <code>p = 0.05</code> at <code>0.00 pp</code> error; 20-tick tables cut median <code>&Delta;Z</code> by <code>46.5%</code>), and witnesses
-    raw-figure CP-SAT + Arb decision flips across <code>PMC13839137</code>, <code>PMC13050068</code>, and Bonner <em>NEJM</em> 2006.
-    Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25271863"><code>10.5281/zenodo.25271863</code></a>.
-  </p>
-  <p style="margin-bottom:0;">
-    <strong><a href="/posts/km-bounds-20261216/">Read the release notes &amp; proof card &rarr;</a></strong> &middot;
-    <a href="https://github.com/hamiltoneyeinc/km-bounds">GitHub Repository</a> &middot;
-    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/km-bounds/main/paper/paper.pdf">Preprint PDF</a>
-  </p>
-</div>
-<!-- END_POST_km-bounds-20261216 -->
 
     <!-- START_POST_spectral-cost-adelic-divisibility -->
 <div class="card featured-card">
@@ -182,59 +247,6 @@
   </p>
 </div>
 <!-- END_POST_spectral-cost-adelic-divisibility -->
-
-    <!-- START_POST_silent-zone-retinal-ai -->
-<div class="card featured-card">
-  <div class="meta-line">
-    <span class="badge badge-live">Retinal AI Preprint v1.2.0 &middot; Patent Pending</span> &middot;
-    U.S. Provisional App. <code>64/217,178</code> &middot; Academic &amp; Non-Commercial Research License
-  </div>
-  <h3>
-    <a href="/posts/silent-zone-retinal-ai/">
-      Quality-Passing Sensitivity Loss in Diabetic Retinopathy AI Under Simulated Anterior-Segment Optical Degradation and Capacity-Constrained Clinical Triage
-    </a>
-  </h3>
-  <p>
-    External optical-stress evaluation across all <strong>1,744 Messidor-2 images &amp; 870 unique bilateral patients
-    (118,592 total inferences across 4 MIT-licensed DR architectures)</strong>: uncovering quality-passing sensitivity drops up to
-    <code>40.4 pp</code> paired (<code>40.0 pp</code> condition-specific), bilateral patient-level drops below <code>85.0%</code>
-    in all four models on mild elderly optics, complete <strong>2&sup3; factorial mitigation ablation</strong> (inversion, unsharp
-    masking, conditional blue gain), alternative open quality gates, and exact monotone-<code>RIQS</code> CP-SAT triage
-    cross-verified by exhaustive prefix enumeration. Zenodo v1.2.0: <a href="https://doi.org/10.5281/zenodo.25328571"><code>10.5281/zenodo.25328571</code></a>.
-  </p>
-  <p style="margin-bottom:0;">
-    <strong><a href="/posts/silent-zone-retinal-ai/">Read the v1.2.0 release notes &amp; licensing terms &rarr;</a></strong> &middot;
-    <a href="https://github.com/hamiltoneyeinc/silent-zone-retinal-ai">GitHub Repository</a> &middot;
-    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/silent-zone-retinal-ai/main/paper/paper.pdf">Preprint PDF</a>
-  </p>
-</div>
-<!-- END_POST_silent-zone-retinal-ai -->
-
-    <!-- START_POST_optics-statcheck-20261210 -->
-<div class="card featured-card">
-  <div class="meta-line">
-    <span class="badge badge-live">Release v1.1.0 (2026-12-17)</span> &middot;
-    Meta-Research Preprint (Not Yet Peer Reviewed) &middot; Lean 4.33.1 + FormalGen + Z3 / OR-Tools CP-SAT
-  </div>
-  <h3>
-    <a href="/posts/optics-statcheck-20261210/">
-      Optics Statcheck: Formal Verification of Published Eye-Care Calculations (2,069 PMC OA Articles)
-    </a>
-  </h3>
-  <p>
-    Open-source (Apache-2.0) formal literature auditor pairing <strong>14 Lean 4.33.1 soundness theorems</strong>
-    and a passing <strong>25-theorem FormalGen artifact</strong> with Z3 exact half-ULP rounding bounds (and OR-Tools CP-SAT integer-<em>N</em> calibration):
-    calibrated to <code>24/24</code> unit and <code>20/20</code> JATS XML recall (<code>0/44</code> pooled control FPs),
-    uncovering <strong>60/244 (24.6%)</strong> retained primary PMC Open Access eye studies with at least one
-    rounding-impossible table (<code>18</code> unique material primary studies) and <code>19/1,865</code> circular-axis mean/SD formatting flags.
-    Public outputs remain pseudonymized pending private author courtesy verification.
-  </p>
-  <p style="margin-bottom:0;">
-    <strong><a href="/posts/optics-statcheck-20261210/">Read the release notes &amp; verified summary &rarr;</a></strong> &middot;
-    <a href="https://github.com/hamiltoneyeinc/optics-statcheck">GitHub Repository</a>
-  </p>
-</div>
-<!-- END_POST_optics-statcheck-20261210 -->
 
     <!-- START_POST_formalgen-optics-and-erdos504-20261209 -->
 <div class="card featured-card">

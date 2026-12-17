@@ -3,7 +3,7 @@
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-17T18:00:00Z</updated>
+  <updated>2026-12-17T18:45:00Z</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
@@ -15,16 +15,8 @@
     <title>KernelHackAudit: Specification Gaming in Formal Theorem Proving (Lean 4.33.1, 70,267 Declarations)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/kernel-hack-audit-20261216/"/>
     <id>https://hamiltoneyeinc.github.io/posts/kernel-hack-audit-20261216/</id>
-    <updated>2026-12-17T13:05:00Z</updated>
-    <summary>MIT preprint v1.1.0 (not yet peer reviewed): 47 Lean 4.33.1 witness theorems, 8 inconsistent DeepSeek-ProverBench headers (7 unchanged, 1 Mathlib API rename; 20/325 defective), 91.5% unweighted / 96.0% stratum-weighted static-regex precision across 792 flagged AI proofs (842 instances), 18/18 counterfactual repair failures (15/18 identical proof body; 4/4 positive controls), 20/20 blind adjudication, and bundled local replay (v1.1.0 DOI 10.5281/zenodo.25327826; Concept DOI 10.5281/zenodo.25271842).</summary>
-  </entry>
-
-  <entry>
-    <title>KM-Bounds: Exact Censoring Non-Identifiability in Reconstructed Kaplan-Meier Survival Analyses (Lean 4.33.1 + CP-SAT + Arb)</title>
-    <link href="https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/"/>
-    <id>https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/</id>
-    <updated>2026-12-16T06:06:00Z</updated>
-    <summary>Apache-2.0 preprint (not yet peer reviewed): 11 Lean 4.33.1 theorems, smooth 5-tick tie-free opposite-winner witness, 19-cohort zero-error audit (Mayo flchain 0.00pp flip), and raw-figure CP-SAT + Arb audits across PMC13839137, PMC13050068, and Bonner NEJM 2006 (DOI 10.5281/zenodo.25271863).</summary>
+    <updated>2026-12-17T18:45:00Z</updated>
+    <summary>MIT preprint v1.1.0 (not yet peer reviewed): 47 Lean 4.33.1 witness theorems, 8 inconsistent DeepSeek-ProverBench headers (7 unchanged, 1 Mathlib API rename; 20/325 defective), 91.5% unweighted / 96.0% stratum-weighted static-regex precision across 792 flagged AI proofs (842 instances), 18/18 counterfactual repair failures (15/18 identical proof body; 4/4 positive controls), 20/20 blind adjudication, and bundled local replay (Concept DOI 10.5281/zenodo.25271842; v1.1.0 record https://zenodo.org/records/25327826).</summary>
   </entry>
 
   <entry>
