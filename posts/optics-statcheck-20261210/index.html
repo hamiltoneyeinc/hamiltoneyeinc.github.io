@@ -7,7 +7,7 @@
   <meta name="description" content="Open-source preprint (not yet peer reviewed): Lean 4.33.1 + FormalGen + Z3/CP-SAT rounding-interval audit of 2,069 PubMed Central Open Access eye-care articles (60/244 retained primary studies rounding-UNSAT).">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Optics Statcheck: Formal Verification of Published Eye-Care Calculations (2026-12-10)">
+  <meta property="og:title" content="Optics Statcheck: Formal Verification of Published Eye-Care Calculations (v1.1.0, 2026-12-17)">
   <meta property="og:description" content="14 Lean 4.33.1 theorems + passing 25-theorem FormalGen artifact + Z3/CP-SAT audit across 2,069 PMC Open Access eye-care articles (60/244 retained primary studies rounding-impossible).">
   <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/">
   <meta name="twitter:card" content="summary">
@@ -15,8 +15,8 @@
   <link rel="stylesheet" href="/assets/style.css">
   <meta name="citation_title" content="Optics Statcheck: Formal Verification of Published Eye-Care Calculations">
   <meta name="citation_author" content="Hamilton, Christopher">
-  <meta name="citation_publication_date" content="2026/12/10">
-  <meta name="citation_doi" content="10.5281/zenodo.25076287">
+  <meta name="citation_publication_date" content="2026/12/17">
+  <meta name="citation_doi" content="10.5281/zenodo.25329481">
   <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/hamiltoneyeinc/optics-statcheck/main/paper/paper.pdf">
   <script type="application/ld+json">
   {
@@ -29,10 +29,10 @@
         "url": "https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/",
         "mainEntityOfPage": "https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/",
         "datePublished": "2026-12-10T21:00:35-05:00",
-        "dateModified": "2026-12-10T21:00:35-05:00",
+        "dateModified": "2026-12-17T09:46:00-05:00",
         "inLanguage": "en",
-        "identifier": "https://doi.org/10.5281/zenodo.25076287",
-        "sameAs": "https://doi.org/10.5281/zenodo.25076287",
+        "identifier": "https://doi.org/10.5281/zenodo.25329481",
+        "sameAs": "https://doi.org/10.5281/zenodo.25329481",
         "isBasedOn": "https://github.com/hamiltoneyeinc/optics-statcheck",
         "author": {"@type": "Person", "@id": "https://hamiltoneyeinc.github.io/#person", "name": "Christopher Hamilton, O.D.", "url": "https://hamiltoneyeinc.github.io/"},
         "publisher": {"@type": "Person", "@id": "https://hamiltoneyeinc.github.io/#person", "name": "Christopher Hamilton, O.D."}
@@ -64,7 +64,7 @@
 
   <main class="container">
     <div class="meta-line">
-      <span class="badge badge-live">Release 2026-12-10</span> &middot;
+      <span class="badge badge-live">Release v1.1.0 (2026-12-17)</span> &middot;
       Meta-Research Preprint (Not Yet Peer Reviewed) &middot; Lean 4.33.1 + FormalGen + Z3 / OR-Tools CP-SAT
     </div>
     <h1>Optics Statcheck: Formal Verification of Published Eye-Care Calculations</h1>
@@ -72,8 +72,8 @@
       <strong>Optics Statcheck</strong> is an open-source (Apache-2.0) formal auditing tool built on one local CPU server
       that pairs <strong>14 machine-checked Lean 4.33.1 soundness theorems</strong> (standard axioms only) and a passing
       <strong>25-theorem FormalGen artifact</strong> (unmodified upstream <code>lamm-mit/FormalGen</code> commit <code>84c9d2a5</code>)
-      with exact rational/integer satisfiability solvers (Z3 <code>5.4.1</code> and OR-Tools CP-SAT <code>9.15.6755</code>)
-      to test whether printed clinical tables in eye-care papers can exist under exact half-ULP rounding bounds.
+      with exact rational interval checks and Z3 <code>5.4.1</code> across the primary corpus (plus OR-Tools CP-SAT <code>9.15.6755</code>
+      for integer-<em>N</em> diagnostic calibration) to test whether printed clinical tables in eye-care papers can exist under exact half-ULP rounding bounds.
     </p>
 
     <div class="card">
@@ -89,15 +89,16 @@
     <div class="card">
       <h2>Verified Findings Across 2,069 PMC Open Access Eye-Care Articles (2015&ndash;2026)</h2>
       <ul>
-        <li><strong>88-case planted-fault &amp; adversarial control calibration:</strong> <code>24/24</code> unit recall (95% Clopper&ndash;Pearson lower bound <code>85.8%</code>), <code>20/20</code> end-to-end JATS XML recall (<code>&ge; 83.2%</code>), <code>0/20</code> full-pipeline XML control false positives (<code>&le; 16.8%</code>), and <code>0/44</code> pooled control false positives (<code>&le; 8.0%</code>).</li>
-        <li><strong>Rounding-impossible primary tables:</strong> From <code>2,069</code> retrieved PMC OA XML articles &rarr; <code>1,939</code> eligible primary eye-care studies (<code>1,865</code> table-bearing, <code>6,391</code> tables) &rarr; <code>244</code> symmetrically retained primary studies (<code>1,667</code> checks), <strong>60/244 (24.6%, nominal 95% Wilson CI 19.6%&ndash;30.4%)</strong> contained at least one rounding-impossible algebraic contradiction: <code>31/102</code> (<code>30.4%</code>) spherical equivalent, <code>19/88</code> (<code>21.6%</code>) <code>2&times;2</code> diagnostic accuracy, and <code>10/56</code> (<code>17.9%</code>) Bland&ndash;Altman limits of agreement (<code>0</code> dual-flagged overlaps).</li>
+        <li><strong>88-case planted-fault &amp; adversarial control calibration:</strong> <code>24/24</code> unit recall (nominal 95% Clopper&ndash;Pearson lower bound <code>85.8%</code>), <code>20/20</code> end-to-end JATS XML recall (<code>&ge; 83.2%</code>), <code>0/20</code> full-pipeline XML control false positives (<code>&le; 16.8%</code>), and <code>0/44</code> pooled control false positives (<code>&le; 8.0%</code>; intervals are nominal on a reused calibration set).</li>
+        <li><strong>Rounding-impossible primary tables:</strong> From <code>2,069</code> retrieved PMC OA XML articles &rarr; <code>1,939</code> eligible primary eye-care studies (<code>1,865</code> table-bearing, <code>6,391</code> tables) &rarr; <code>244</code> retained primary studies (<code>1,667</code> checks; spherical-equivalent and diagnostic screening applied symmetrically across full texts, with cited-row review filtering flagged Bland&ndash;Altman rows), <strong>60/244 (24.6%, nominal 95% Wilson CI 19.6%&ndash;30.4%)</strong> contained at least one rounding-impossible algebraic contradiction: <code>31/102</code> (<code>30.4%</code>) spherical equivalent, <code>19/88</code> (<code>21.6%</code>) <code>2&times;2</code> diagnostic accuracy, and <code>10/56</code> (<code>17.9%</code>) Bland&ndash;Altman limits of agreement (<code>0</code> dual-flagged overlaps).</li>
         <li><strong>18 unique material primary studies:</strong> Strict materiality thresholds identified <code>18</code> unique studies across <code>18</code> distinct first authors (including spherical-equivalent errors <code>&ge; 0.50 D</code> beyond rounding, single-NPV gaps <code>&ge; 5&ndash;10 pp</code> with flipped diagnostic odds ratios, and Bland&ndash;Altman limits nearly sevenfold narrower than <code>&plusmn;1.96 SD</code>).</li>
-        <li><strong>Circular astigmatism axis misuse:</strong> Separately, <strong>19/1,865 (1.0%)</strong> table-bearing primary studies reported parametric linear <code>mean &plusmn; SD</code> for circular <code>0&deg;&ndash;180&deg;</code> astigmatism axes.</li>
+        <li><strong>Circular astigmatism axis formatting screen:</strong> Separately, an automated formatting screen flagged <strong>19/1,865 (1.0%)</strong> table-bearing primary studies reporting linear <code>mean &plusmn; SD</code> for circular <code>0&deg;&ndash;180&deg;</code> astigmatism axes.</li>
       </ul>
       <p style="margin-bottom:0;">
         <a href="https://github.com/hamiltoneyeinc/optics-statcheck">GitHub Repository (Apache-2.0)</a> &middot;
-        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/optics-statcheck/main/paper/paper.pdf">Preprint PDF (9 pages)</a> &middot;
-        <span data-doi-slot="optics-statcheck"><a href='https://doi.org/10.5281/zenodo.25076287'>Zenodo (10.5281/zenodo.25076287)</a></span>
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/optics-statcheck/main/paper/paper.pdf">Preprint PDF (10 pages, v1.1.0)</a> &middot;
+        <span data-doi-slot="optics-statcheck"><a href='https://doi.org/10.5281/zenodo.25329481'>Zenodo v1.1.0 (10.5281/zenodo.25329481)</a></span> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25076286">Concept DOI (10.5281/zenodo.25076286)</a>
       </p>
     </div>
 
