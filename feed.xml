@@ -3,7 +3,7 @@
   <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-17T14:52:00Z</updated>
+  <updated>2026-12-17T18:00:00Z</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
@@ -31,8 +31,8 @@
     <title>The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function</title>
     <link href="https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/"/>
     <id>https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/</id>
-    <updated>2026-12-14T06:15:00Z</updated>
-    <summary>Apache-2.0 analytic number theory preprint (v1.0.2, not yet peer reviewed): unconditional spectral lower bound, exact linear height collapse, explicit Möbius-convolution majorants, and exact scaling law lim log E(X)/log X = Θ − 1. Analytic and constructive core machine-checked in Lean 4.33.1 (213 public theorems/lemmas, leanchecker PASS), complemented by FormalGen (245 declarations, 12/12 mutations) and dual oracles (6/6 PASS, 0 discrepancies); the paper derives the Θ − 1 limit and RH equivalences from these Lean power bounds and Littlewood–Titchmarsh (DOI 10.5281/zenodo.25178503; concept 10.5281/zenodo.25177524).</summary>
+    <updated>2026-12-17T18:00:00Z</updated>
+    <summary>Apache-2.0 analytic number theory preprint (v1.1.0, not yet peer reviewed): unconditional spectral lower bound, exact linear height collapse, explicit Möbius-convolution majorants, and exact scaling law lim log E(X)/log X = Θ − 1. Analytic and constructive core machine-checked in Lean 4.33.1 (213 public theorems/lemmas, leanchecker PASS), complemented by FormalGen (245 declarations, 12/12 mutations) and dual oracles (6/6 PASS, 0 discrepancies); the paper derives the Θ − 1 limit and RH equivalences from these Lean power bounds and Littlewood–Titchmarsh (Concept DOI 10.5281/zenodo.25177524; v1.0.2 deposit 10.5281/zenodo.25178503).</summary>
   </entry>
 
   <entry>
@@ -55,8 +55,8 @@
     <title>11 Machine-Checked Ophthalmic Optics Preprints (P01–P11), Erdős #504 v0.2.0, and the Dec 9 QArena Archive</title>
     <link href="https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/"/>
     <id>https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/</id>
-    <updated>2026-12-17T14:46:00Z</updated>
-    <summary>Thirteen open verification archives: eleven ophthalmic optics preprints (P01 v1.1.0 DOI 10.5281/zenodo.25330542; P02–P11 Lean 4.12.0 + independent numerical solvers, not yet peer reviewed), erdos504-lean v0.2.0 (40/40 leanchecker-verified pure-kernel modules), and the Dec 9 QArena Zenodo dataset (DOI 10.5281/zenodo.25051405).</summary>
+    <updated>2026-12-17T18:00:00Z</updated>
+    <summary>Thirteen open verification archives: eleven ophthalmic optics preprints upgraded to v1.1.0 on GitHub (P01, P03–P07, P11 live on Zenodo v1.1.0; P02, P08–P10 via evergreen Concept DOIs; Lean 4.12.0 + independent numerical solvers, not yet peer reviewed), erdos504-lean v0.2.0 (40/40 leanchecker-verified pure-kernel modules), and the Dec 9 QArena Zenodo dataset (DOI 10.5281/zenodo.25051405).</summary>
   </entry>
 
   <entry>

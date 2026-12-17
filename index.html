@@ -156,7 +156,7 @@
     <!-- START_POST_spectral-cost-adelic-divisibility -->
 <div class="card featured-card">
   <div class="meta-line">
-    <span class="badge badge-live">Preprint v1.0.2 &middot; 2026-12-14</span> &middot;
+    <span class="badge badge-live">Preprint v1.1.0 &middot; 2026-12-17</span> &middot;
     Analytic Number Theory Preprint (Not Yet Peer Reviewed) &middot; Apache-2.0 &middot; Lean 4.33.1 + FormalGen + Dual Oracles
   </div>
   <h3>
@@ -176,9 +176,9 @@
   </p>
   <p style="margin-bottom:0;">
     <strong><a href="/posts/spectral-cost-adelic-divisibility/">Read the paper summary &amp; verification architecture &rarr;</a></strong> &middot;
-    <a href="/posts/spectral-cost-adelic-divisibility/spectral_cost_adelic_divisibility.pdf">Preprint PDF (26 pp.)</a> &middot;
-    <a href="https://doi.org/10.5281/zenodo.25178503">Zenodo DOI</a> &middot;
-    <a href="https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.0.2/experiments/spectral-cost-adelic-divisibility">GitHub Archive</a>
+    <a href="/posts/spectral-cost-adelic-divisibility/spectral_cost_adelic_divisibility.pdf">Preprint PDF (27 pp.)</a> &middot;
+    <a href="https://doi.org/10.5281/zenodo.25177524">Zenodo Concept DOI</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/verified-research/tree/spectral-cost-adelic-divisibility-v1.1.0/experiments/spectral-cost-adelic-divisibility">GitHub Archive</a>
   </p>
 </div>
 <!-- END_POST_spectral-cost-adelic-divisibility -->
@@ -322,7 +322,7 @@
 <div class="card featured-card">
   <div class="meta-line">
     <span class="badge badge-live">Published 2026-11-30</span> &middot;
-    9,899 lines Lean 4 + 300 <code>cake_lpr</code> proofs + 216-call controlled benchmark
+    10,867 lines Lean 4 + 300 <code>cake_lpr</code> proofs + 216-call controlled benchmark
   </div>
   <h3>
     <a href="/posts/formal-proofs-sat-certs-and-bench-20261130/">
@@ -330,11 +330,11 @@
     </a>
   </h3>
   <p>
-    Three new verified archives: (1) <code>min-modulus-lean-certs</code> (8,830-line Lean 4 unconditional <code>n &le; 6</code>,
-    all-<code>n</code> bounds, full reduction, exhaustive <code>n &le; 8</code>, and tight extremizers <code>Z_14/62/254</code>);
-    (2) <code>gowers-long-2inc-certs</code> (1,069-line Lean 4 cyclic box lift + sharp <code>r &le; 3</code> discharging,
-    300/300 <code>cake_lpr</code> verified UNSAT boxes covering 293 non-cubic <code>r &ge; 3, rst &le; 600</code> and sharpened <code>F(8) &le; 21</code>,
-    and 5 verified barriers); and (3) <code>sat-synth-bench</code> (controlled 3-family vs. single-family SAT encoding benchmark
+    Three new verified archives: (1) <code>min-modulus-lean-certs</code> (9,255-line Lean 4 unconditional <code>n &le; 6</code>,
+    all-<code>n</code> doubling-injective bounds, full reduction, exhaustive <code>n &le; 8</code>, and tight extremizers <code>Z_14/62/254</code>);
+    (2) <code>gowers-long-2inc-certs</code> (1,612-line Lean 4 cyclic box lift + sharp <code>r &le; 3</code> discharging + 5 barriers in Lean,
+    300/300 <code>cake_lpr</code> verified UNSAT boxes covering 293 non-cubic <code>r &ge; 3, rst &le; 600</code> and sharpened <code>F(8) &le; 21</code>);
+    and (3) <code>sat-synth-bench</code> (controlled 3-family vs. single-family SAT encoding benchmark
     with observed null conjunctive outcome).
   </p>
   <p style="margin-bottom:0;">
@@ -446,23 +446,23 @@
     </div>
 
     <div class="card">
-      <h3>3. Fonollosa Unique Multiset-Sum Conjecture — Lean 4 &amp; Exhaustive <code>n &le; 8</code> (<code>v1.1.0</code>)</h3>
+      <h3>3. Fonollosa Unique Multiset-Sum Conjecture — Lean 4 &amp; Exhaustive <code>n &le; 8</code> (<code>v1.2.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/min-modulus-lean-certs">min-modulus-lean-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24685637">DOI 10.5281/zenodo.24685637</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25334626">Zenodo v1.2.0 (10.5281/zenodo.25334626)</a> (Concept: <a href="https://doi.org/10.5281/zenodo.24685637"><code>24685637</code></a>) &middot;
         <a href="https://raw.githubusercontent.com/hamiltoneyeinc/min-modulus-lean-certs/main/paper/main.pdf">Manuscript PDF</a>
       </p>
       <p>
         9,255-line standalone Lean 4 (<code>v4.33.1</code>, Mathlib; 133 audited declarations, zero <code>sorry</code>, standard axioms only)
-        proving Conjecture 1 unconditionally for <code>n &le; 6</code>, top-layer growth <code>|K_{n-1}| &ge; |S_{n-2}|</code> for all <code>n &ge; 3</code>,
-        <code>N &ge; 2^{n-1} + 2n - 2</code> for all <code>n &ge; 4</code>, complete reduction to middle layers, and kernel-certified extremizers
-        <code>Z_14/62/254</code> and Barriers 1 &amp; 4; paired with exhaustive C++17 cyclic verification through <code>n &le; 8</code>
+        proving Conjecture 1 unconditionally for <code>n &le; 6</code>, top-layer growth <code>|K_{n-1}| &ge; |S_{n-2}|</code> for doubling-injective valid sets with <code>n &ge; 3</code>,
+        <code>N &ge; 2^{n-1} + 2n - 2</code> for doubling-injective valid sets with <code>n &ge; 4</code>, complete reduction to middle layers, and kernel-verified extremizers
+        <code>Z_14/62/254</code> and Barriers 1 &amp; 4; paired with exhaustive C++17 cyclic search through <code>n &le; 8</code>
         (<code>N_min(7) = 124</code>, <code>N_min(8) = 248</code>, affine rigidity). General <code>n &ge; 9</code> remains open.
       </p>
     </div>
 
     <div class="card">
-      <h3>4. Gowers&ndash;Long 2-Increasing Triples — Lean 4 &amp; 300 <code>cake_lpr</code> Proofs (<code>v1.1.0</code>)</h3>
+      <h3>4. Gowers&ndash;Long 2-Increasing Triples — Lean 4 &amp; 300 <code>cake_lpr</code> Proofs (<code>v1.2.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/gowers-long-2inc-certs">gowers-long-2inc-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24685664">DOI 10.5281/zenodo.24685664</a> &middot;
@@ -477,7 +477,7 @@
     </div>
 
     <div class="card">
-      <h3>5. <code>SAT-SYNTH-BENCH</code> Wave 3 Controlled Multi-Model Benchmark (<code>v1.0.0</code>)</h3>
+      <h3>5. <code>SAT-SYNTH-BENCH</code> Wave 3 Controlled Multi-Model Benchmark (<code>v1.1.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/sat-synth-bench">sat-synth-bench</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24685681">DOI 10.5281/zenodo.24685681</a> &middot;
@@ -491,10 +491,10 @@
     </div>
 
     <div class="card">
-      <h3>6. Hardened Low-Error secp256k1 Quantum Point-Addition Circuit (<code>v1.0.0</code>, ECDLP.ai #1)</h3>
+      <h3>6. Hardened Low-Error secp256k1 Quantum Point-Addition Circuit (<code>v1.1.0</code>, ECDLP.ai #1)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/ecdlp-secp256k1-certs">ecdlp-secp256k1-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24637255">DOI 10.5281/zenodo.24637255</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25334733">Zenodo v1.1.0 (10.5281/zenodo.25334733)</a> (Concept: <a href="https://doi.org/10.5281/zenodo.24637255"><code>24637255</code></a>) &middot;
         <a href="https://github.com/ecdlp-contest/ecdlp-point-add/commit/f2b22a43e97aaf9866217da127a5aa50b884d599">ECDLP.ai #1 Commit</a>
       </p>
       <p>
@@ -506,10 +506,10 @@
     </div>
 
     <div class="card">
-      <h3>7. Single-Strand DNA Minimizer Orders Meeting the Kille Lower Bound (<code>v1.1.0</code>)</h3>
+      <h3>7. Single-Strand DNA Minimizer Orders Meeting the Kille Lower Bound (<code>v1.2.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/dna-minimizer-certs">dna-minimizer-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24637267">DOI 10.5281/zenodo.24637267</a>
+        <a href="https://doi.org/10.5281/zenodo.25334737">Zenodo v1.2.0 (10.5281/zenodo.25334737)</a> (Concept: <a href="https://doi.org/10.5281/zenodo.24637267"><code>24637267</code></a>)
       </p>
       <p>
         Five dual-verified single-strand native DNA (&sigma; = 4) k-mer minimizer orders: three exact optima attaining Kille et al.'s
@@ -520,9 +520,9 @@
     </div>
 
     <div class="card">
-      <h3>8. Machine-Checked Ramsey R(6,8) One-Vertex Non-Extendability Proof (<code>ramsey-n134-ext-unsat-v1.1.0</code>)</h3>
+      <h3>8. Machine-Checked Ramsey R(6,8) One-Vertex Non-Extendability Proof (<code>ramsey-n134-ext-unsat-v1.2.0</code>)</h3>
       <p class="meta-line">
-        <a href="https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.1.0/experiments/ramsey-n134-ext-unsat">verified-research (pinned tag)</a> &middot;
+        <a href="https://github.com/hamiltoneyeinc/verified-research/tree/ramsey-n134-ext-unsat-v1.2.0/experiments/ramsey-n134-ext-unsat">verified-research (pinned tag)</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24636965">DOI 10.5281/zenodo.24636965</a>
       </p>
       <p>
@@ -533,36 +533,36 @@
     </div>
 
     <div class="card">
-      <h3>9. Triangular-Grid Packing Coloring Proofs (<code>v1.1.0</code> + <code>v1.2.0</code> Addendum — 2 Repositories)</h3>
+      <h3>9. Triangular-Grid Packing Coloring Proofs (<code>v1.2.0</code> + <code>v1.3.0</code> Addendum — 2 Repositories)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24570795">DOI 10.5281/zenodo.24570795</a> &middot;
         <a href="https://github.com/hamiltoneyeinc/packing-c1-addendum">packing-c1-addendum</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24596307">DOI 10.5281/zenodo.24596307</a>
+        <a href="https://doi.org/10.5281/zenodo.25334758">Zenodo v1.3.0 (10.5281/zenodo.25334758)</a> (Concept: <a href="https://doi.org/10.5281/zenodo.24596307"><code>24596307</code></a>)
       </p>
       <p>
         Tightens the (2,3)-packing chromatic number of the infinite triangular grid from [14, 24] to <strong>[15, 21]</strong>,
         establishes <strong>[13, 18]</strong> for 2-quasi-packing colorings (lowering the upper bound from 33 published / 25 uncertified to 18
-        with a 164-leaf <code>cake_lpr</code> lower bound of 13), certifies the exact finite-ball sequence 1, 3, 6, 8, 9, 10, 11, 12
+        with a 164-leaf <code>cake_lpr</code> lower bound of 13), establishes the exact finite-ball sequence 1, 3, 6, 8, 9, 10, 11, 12
         for r = 0..7, and adds a symmetry-free 72-leaf <code>cake_lpr</code> proof of B<sub>5</sub>(k=9) plus wrong-origin-pin negative controls.
       </p>
     </div>
 
     <div class="card">
-      <h3>10. Hexagonal &amp; Triangular Lattice Packing Lower Bounds (<code>v1.1.0</code>)</h3>
+      <h3>10. Hexagonal &amp; Triangular Lattice Packing Lower Bounds (<code>v1.2.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24596373">DOI 10.5281/zenodo.24596373</a>
       </p>
       <p>
         Eight compact binary LRAT proofs (verified by <code>cake_lpr</code> in 0.06 s total) paired with a finite single common-ball
-        exact rational argument certifying <strong>11</strong> (d, n)-packing lower bounds exceeding both Gastineau&ndash;Kheddouci&ndash;Togni (2015)
+        exact rational argument establishing <strong>11</strong> (d, n)-packing lower bounds exceeding both Gastineau&ndash;Kheddouci&ndash;Togni (2015)
         and Kor&zcaron;e&ndash;Vesel (2018), including H(4,2) &ge; 70 and T(2,2) &ge; 133.
       </p>
     </div>
 
     <div class="card">
-      <h3>11. Fault-Tolerant Reversible Arithmetic, Coherent AES Oracles &amp; QArena Sprint Records (<code>v1.0.1</code> + Dec 2 Archive)</h3>
+      <h3>11. Fault-Tolerant Reversible Arithmetic, Coherent AES Oracles &amp; QArena Sprint Records (<code>v1.1.0</code> + Dec 2 Archive)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24595562">DOI 10.5281/zenodo.24595562</a> &middot;
@@ -571,7 +571,7 @@
         <a href="https://qarena.ai/u/christopherhamilton_r">Live QArena Profile</a>
       </p>
       <p>
-        Original Nov 27 archive (<code>qarena-circuit-certs v1.0.1</code>): 18 exact QArena circuits dual-verified offline
+        Archive (<code>qarena-circuit-certs v1.1.0</code>): 18 exact QArena circuits dual-verified offline
         (<code>V1 == blind V2</code>, 50 tamper tests, 38.35M FIPS-197 gate updates; 13 accepted on QArena as of 2026-11-27 21:45 ET,
         11 holding #1 at that snapshot; <code>qarena_auto_research</code> built on <code>aes#14</code> in <code>aes#17</code>&ndash;<code>#20</code>).
         Follow-up Dec 1&ndash;2 QArena sprint (<a href="https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/qarena-world-records-2026-12"><code>verified-research/experiments/qarena-world-records-2026-12</code></a>):
@@ -581,10 +581,10 @@
     </div>
 
     <div class="card">
-      <h3>12. Lab-Constrained FREE-Divergence DNA Barcode Libraries (<code>v1.1.0</code>)</h3>
+      <h3>12. Lab-Constrained FREE-Divergence DNA Barcode Libraries (<code>v1.2.0</code>)</h3>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24596441">DOI 10.5281/zenodo.24596441</a>
+        <a href="https://doi.org/10.5281/zenodo.25334771">Zenodo v1.2.0 (10.5281/zenodo.25334771)</a> (Concept: <a href="https://doi.org/10.5281/zenodo.24596441"><code>24596441</code></a>)
       </p>
       <p>
         Strict capacity improvements across <strong>10 of 10</strong> parameter pairs (n = 6..10, e &isin; {1, 2}) vs. Hawkins et al.

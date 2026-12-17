@@ -25,7 +25,7 @@
         "url": "https://hamiltoneyeinc.github.io/posts/72-hours-verifier-gated-research/",
         "mainEntityOfPage": "https://hamiltoneyeinc.github.io/posts/72-hours-verifier-gated-research/",
         "datePublished": "2026-11-27T22:29:03-05:00",
-        "dateModified": "2026-11-27T22:30:32-05:00",
+        "dateModified": "2026-12-17T13:00:00-05:00",
         "inLanguage": "en",
         "author": {"@type": "Person", "@id": "https://hamiltoneyeinc.github.io/#person", "name": "Christopher Hamilton, O.D.", "url": "https://hamiltoneyeinc.github.io/"},
         "publisher": {"@type": "Person", "@id": "https://hamiltoneyeinc.github.io/#person", "name": "Christopher Hamilton, O.D."}
@@ -101,8 +101,8 @@
         partition the entire infinite lattice.
       </p>
       <p class="meta-line">
-        Main archive: <a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs v1.0.0</a>
-        &middot; DOI <a href="https://doi.org/10.5281/zenodo.24570796">10.5281/zenodo.24570796</a> (8.41 GB, 212 <code>cake_lpr</code> LRAT proofs, 22.6 CPU-hours)
+        Main archive: <a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs v1.2.0</a>
+        &middot; Zenodo Concept DOI <a href="https://doi.org/10.5281/zenodo.24570795">10.5281/zenodo.24570795</a> (8.41 GB, 212 <code>cake_lpr</code> LRAT proofs, 22.6 CPU-hours)
       </p>
 
       <div class="table-wrap">
@@ -156,8 +156,8 @@
 
       <p>
         <strong>Hexagonal and triangular companion bounds</strong>
-        (<a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4 v1.0.1</a> &middot;
-        DOI <a href="https://doi.org/10.5281/zenodo.24598975">10.5281/zenodo.24598975</a>):
+        (<a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4 v1.2.0</a> &middot;
+        Zenodo Concept DOI <a href="https://doi.org/10.5281/zenodo.24596373">10.5281/zenodo.24596373</a>):
         Eight compact binary LRAT proofs (all 8/8 <code>cake_lpr</code> <code>s VERIFIED UNSAT</code> in 0.06 s total)
         combined with a finite single common-ball exact rational double-counting proof certify <strong>11</strong>
         (d, n)-packing lower bounds strictly exceeding both Gastineau&ndash;Kheddouci&ndash;Togni (2015, Tables 1 &amp; 3)
@@ -169,8 +169,8 @@
 
       <h3>B. Fault-tolerant quantum circuits on QArena</h3>
       <p class="meta-line">
-        Repo: <a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs v1.0.1</a> &middot;
-        DOI <a href="https://doi.org/10.5281/zenodo.24598971">10.5281/zenodo.24598971</a> &middot;
+        Repo: <a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs v1.1.0</a> &middot;
+        Zenodo Concept DOI <a href="https://doi.org/10.5281/zenodo.24595562">10.5281/zenodo.24595562</a> &middot;
         Live profile: <a href="https://qarena.ai/u/christopherhamilton_r">qarena.ai/u/christopherhamilton_r</a>
       </p>
 
@@ -291,7 +291,7 @@
           </thead>
           <tbody>
             <tr>
-              <td><a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs</a> <code>v1.0.0</code><br><a href="https://doi.org/10.5281/zenodo.24570796">10.5281/zenodo.24570796</a></td>
+              <td><a href="https://github.com/hamiltoneyeinc/triangular-grid-packing-certs">triangular-grid-packing-certs</a> <code>v1.2.0</code><br><a href="https://doi.org/10.5281/zenodo.24570795">10.5281/zenodo.24570795</a></td>
               <td><code>python3 verify_all.py</code></td>
               <td>Seconds (Python 3.10+ stdlib). Checks CNF regeneration, finite arithmetic, lift witnesses, and covers. Add <code>--full --replay-leaves</code> with <code>cake_lpr</code> to replay all 212 LRAT proofs.</td>
             </tr>
@@ -301,12 +301,12 @@
               <td>&lt;1 s (zero external deps, hash &amp; cube check). Add <code>--cover-only --cake-lpr</code> (~1 s) or <code>--full</code> with CaDiCaL + <code>cake_lpr</code> (~42 s on 8 cores) for all 72 leaves.</td>
             </tr>
             <tr>
-              <td><a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4</a> <code>v1.0.1</code><br><a href="https://doi.org/10.5281/zenodo.24598975">10.5281/zenodo.24598975</a></td>
+              <td><a href="https://github.com/hamiltoneyeinc/lattice-packing-bounds-r4">lattice-packing-bounds-r4</a> <code>v1.2.0</code><br><a href="https://doi.org/10.5281/zenodo.24596373">10.5281/zenodo.24596373</a></td>
               <td><code>python3 verify_r4_all.py --require-cake-lpr</code></td>
               <td>~1 s (Python 3.10+ + <code>cake_lpr</code>). Without <code>cake_lpr</code>, checks CNF regeneration, rational inequalities, and 6 negative tests conditionally; <code>--require-cake-lpr</code> replays all 8/8 LRAT proofs in 0.06 s.</td>
             </tr>
             <tr>
-              <td><a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs</a> <code>v1.0.1</code><br><a href="https://doi.org/10.5281/zenodo.24598971">10.5281/zenodo.24598971</a></td>
+              <td><a href="https://github.com/hamiltoneyeinc/qarena-circuit-certs">qarena-circuit-certs</a> <code>v1.1.0</code><br><a href="https://doi.org/10.5281/zenodo.24595562">10.5281/zenodo.24595562</a></td>
               <td><code>python3 aes/verify_aes_all.py</code><br><code>python3 arithmetic/verify_all.py --mx-tampers</code></td>
               <td>~8 s (AES) / ~7&ndash;8 min (arithmetic), Python 3.10+ stdlib. Runs dual offline verifiers, baselines, FIPS-197 vectors, and tamper suites. Live ranks come from QArena receipts.</td>
             </tr>

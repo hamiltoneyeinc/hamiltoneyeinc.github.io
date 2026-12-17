@@ -18,7 +18,7 @@
         "url": "https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/",
         "mainEntityOfPage": "https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/",
         "datePublished": "2026-11-30T08:34:54-05:00",
-        "dateModified": "2026-11-30T10:29:24-05:00",
+        "dateModified": "2026-12-17T13:00:00-05:00",
         "inLanguage": "en",
         "author": {"@type": "Person", "@id": "https://hamiltoneyeinc.github.io/#person", "name": "Christopher Hamilton, O.D.", "url": "https://hamiltoneyeinc.github.io/"},
         "publisher": {"@type": "Person", "@id": "https://hamiltoneyeinc.github.io/#person", "name": "Christopher Hamilton, O.D."}
@@ -56,53 +56,53 @@
     </p>
 
     <div class="card">
-      <h2>1. Fonollosa Unique Multiset-Sum Conjecture (<code>min-modulus-lean-certs</code>)</h2>
+      <h2>1. Fonollosa Unique Multiset-Sum Conjecture (<code>min-modulus-lean-certs</code>, <code>v1.2.0</code>)</h2>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/min-modulus-lean-certs">GitHub Repository</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24685638">DOI 10.5281/zenodo.24685638</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25334626">Zenodo v1.2.0 (10.5281/zenodo.25334626)</a> (Concept: <a href="https://doi.org/10.5281/zenodo.24685637"><code>24685637</code></a>) &middot;
         <a href="https://raw.githubusercontent.com/hamiltoneyeinc/min-modulus-lean-certs/main/paper/main.pdf">Manuscript PDF</a> &middot;
         Target: <code>arXiv:2607.08366</code> / <code>FormalConjectures</code>
       </p>
       <p>
-        8,830 lines of standalone Lean 4 (<code>v4.33.1</code>, Mathlib; 15 audited theorems, zero <code>sorry</code>,
+        9,255 lines of standalone Lean 4 (<code>v4.33.1</code>, Mathlib; 133 audited declarations, zero <code>sorry</code>,
         standard axioms only): unconditional proof of Conjecture 1 for all <code>n &le; 6</code> without finite enumeration at <code>n = 6</code>,
-        unconditional top-layer growth <code>|K_{n-1}| &ge; |S_{n-2}|</code> for all <code>n &ge; 3</code> via self-contained Sidon&ndash;Vosper,
-        unconditional all-<code>n</code> doubling-injective lower bound <code>N &ge; 2^{n-1} + 2n - 2</code> (sharp at <code>n = 4</code>),
+        top-layer growth <code>|K_{n-1}| &ge; |S_{n-2}|</code> for doubling-injective valid sets with <code>n &ge; 3</code> via self-contained Sidon&ndash;Vosper,
+        all-<code>n</code> doubling-injective lower bound <code>N &ge; 2^{n-1} + 2n - 2</code> for <code>n &ge; 4</code> (sharp at <code>n = 4</code>),
         and complete reduction to small-modulus middle layers (and <code>j = 4</code> alone for <code>n &le; 8</code>).
         Paired with a clean-room C++17 exhaustive cyclic census of all 192 moduli for <code>n &in; {7, 8}</code>
         (<code>N_min(7) = 124</code>, <code>N_min(8) = 248</code>, 20 + 36 = 56 normalized terminal sets, affine rigidity),
-        verified tight extremizers <code>Z_14, Z_62, Z_254</code>, and four structural barriers.
+        kernel-verified tight extremizers <code>Z_14, Z_62, Z_254</code>, and four structural barriers.
         <em>Conjecture 1 for general <code>n &ge; 9</code> remains open.</em>
       </p>
     </div>
 
     <div class="card">
-      <h2>2. Loh / Gowers&ndash;Long 2-Increasing Triples Conjecture (<code>gowers-long-2inc-certs</code>)</h2>
+      <h2>2. Loh / Gowers&ndash;Long 2-Increasing Triples Conjecture (<code>gowers-long-2inc-certs</code>, <code>v1.2.0</code>)</h2>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/gowers-long-2inc-certs">GitHub Repository</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24685665">DOI 10.5281/zenodo.24685665</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24685664">Zenodo Concept DOI 10.5281/zenodo.24685664</a> &middot;
         <a href="https://raw.githubusercontent.com/hamiltoneyeinc/gowers-long-2inc-certs/main/paper/main.pdf">Manuscript PDF</a> &middot;
         Target: <code>arXiv:1609.08688</code> / <code>FormalConjectures</code>
       </p>
       <p>
-        1,069 lines of standalone Lean 4 (7 audited theorems, standard axioms only): 3-fold cyclic mixed-radix box lift
+        1,612 lines of standalone Lean 4 (18 audited theorems across 6 files, standard axioms only): 3-fold cyclic mixed-radix box lift
         (<code>L^3 &le; F(rqt)</code>) plus sharp discharging proofs of both <code>5L &le; 4(Y+Z)</code> and independently
-        <code>L^2 &le; 3YZ</code> for all boxes with smallest side <code>r &le; 3</code> (sharp on <code>(3, 3m, m)</code>).
-        Certified <strong>300 / 300 <code>s VERIFIED UNSAT</code></strong> via <code>CaDiCaL 3.1.0</code> binary LRAT +
+        <code>L^2 &le; 3YZ</code> for all boxes with smallest side <code>r &le; 3</code> (sharp on <code>(3, 3m, m)</code>),
+        and all five proof-mechanism barriers (B1&ndash;B5) formalized directly in Lean 4.
+        Verified <strong>300 / 300 <code>s VERIFIED UNSAT</code></strong> via <code>CaDiCaL 3.1.0</code> binary LRAT +
         <code>cake_lpr</code> (4.56 GB checked; 8 representative pairs [10.5 MB] bundled for immediate live replay):
         all 293 non-cubic boxes with <code>r &ge; 3, rst &le; 600, L = isqrt(rst)+1 &le; rs</code> (62 with <code>rst &le; 220</code>
         and 231 with <code>221 &le; rst &le; 600</code>), cubes <code>n = 4..8</code>, sharpened <code>F(8) &le; 21</code>,
         and post-600 tight box <code>(6, 8, 13; 25)</code>.
-        Includes five verified proof-mechanism barriers (including the 15-point exact-rational refutation of coordinate-split
-        entropy across all 157 binary cuts). <em>General <code>r &ge; 4</code> remains open.</em>
+        <em>General <code>r &ge; 4</code> remains open.</em>
       </p>
     </div>
 
     <div class="card">
-      <h2>3. <code>SAT-SYNTH-BENCH</code> Wave 3 (<code>sat-synth-bench</code>)</h2>
+      <h2>3. <code>SAT-SYNTH-BENCH</code> Wave 3 (<code>sat-synth-bench</code>, <code>v1.1.0</code>)</h2>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/sat-synth-bench">GitHub Repository</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.24685682">DOI 10.5281/zenodo.24685682</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.24685681">Zenodo Concept DOI 10.5281/zenodo.24685681</a> &middot;
         <a href="https://raw.githubusercontent.com/hamiltoneyeinc/sat-synth-bench/main/paper/main.pdf">Manuscript PDF</a> &middot;
         216 frozen calls, 0 fallbacks, 60 post-collection held-out instances
       </p>
