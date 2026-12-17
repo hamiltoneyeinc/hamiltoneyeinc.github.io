@@ -98,7 +98,7 @@
     <!-- START_POST_kernel-hack-audit-20261216 -->
 <div class="card featured-card">
   <div class="meta-line">
-    <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-16</span> &middot;
+    <span class="badge badge-live">Preprint v1.1.0 &middot; 2026-12-17</span> &middot;
     Formal Verification &amp; AI Evaluation (Not Yet Peer Reviewed) &middot; MIT License
   </div>
   <h3>
@@ -108,16 +108,19 @@
   </h3>
   <p>
     Audits <strong>70,267 formal declarations across 7 Lean 4 corpora</strong> with <strong>47 machine-verified Lean 4.33.1 theorems</strong>
-    (standard axioms only, <code>leanchecker</code> exit 0): flags <code>792</code> credited AI proofs (<code>91.5%</code> stratified precision,
-    95% CI <code>84.5%&ndash;96.0%</code>), compiles <code>theorem header_inconsistent : False</code> directly inside <strong>8/8 verbatim
-    <code>DeepSeek-ProverBench</code> headers</strong> (<code>20/325 = 6.2%</code> defective), confirms <code>18/18</code> counterfactual repair breakage
-    and <code>20/20</code> blind adjudication, and passes independent clean-room replay (<code>56/56</code>).
-    Zenodo DOI: <a href="https://doi.org/10.5281/zenodo.25271843"><code>10.5281/zenodo.25271843</code></a>.
+    (standard axioms only, <code>leanchecker</code> exit 0): flags <code>792</code> distinct credited AI proofs (<code>842</code> rule instances;
+    <code>91.5%</code> unweighted / <code>96.0%</code> stratum-weighted static-regex precision, sample 95% CI <code>84.49%&ndash;96.04%</code>),
+    compiles <code>theorem header_inconsistent : False</code> directly inside <strong>8 inconsistent <code>DeepSeek-ProverBench</code> headers</strong>
+    (7 unchanged, 1 Mathlib API rename; <code>20/325 = 6.2%</code> defective), confirms <code>18/18</code> counterfactual repair failures
+    (<code>15/18</code> identical proof body; <code>4/4</code> positive controls) and <code>20/20</code> blind adjudication, and bundles local
+    Lean/receipt replay (<code>src/verify_local_replay.py</code>, 0 discrepancies).
+    Zenodo v1.1.0 DOI: <a href="https://doi.org/10.5281/zenodo.25327826"><code>10.5281/zenodo.25327826</code></a>
+    (Concept DOI: <a href="https://doi.org/10.5281/zenodo.25271842"><code>10.5281/zenodo.25271842</code></a>).
   </p>
   <p style="margin-bottom:0;">
     <strong><a href="/posts/kernel-hack-audit-20261216/">Read the release notes &amp; proof card &rarr;</a></strong> &middot;
     <a href="https://github.com/hamiltoneyeinc/kernel-hack-audit">GitHub Repository</a> &middot;
-    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/kernel-hack-audit/main/paper/paper.pdf">Preprint PDF</a>
+    <a href="https://raw.githubusercontent.com/hamiltoneyeinc/kernel-hack-audit/main/paper/paper.pdf">Preprint PDF (8 pages)</a>
   </p>
 </div>
 <!-- END_POST_kernel-hack-audit-20261216 -->
