@@ -143,8 +143,8 @@
 
       <p>
         <strong>Symmetry-free addendum</strong>
-        (<a href="https://github.com/hamiltoneyeinc/packing-c1-addendum">packing-c1-addendum v1.1.1</a> &middot;
-        DOI <a href="https://doi.org/10.5281/zenodo.24598982">10.5281/zenodo.24598982</a>):
+        (<a href="https://github.com/hamiltoneyeinc/packing-c1-addendum">packing-c1-addendum v1.3.0</a> &middot;
+        DOI <a href="https://doi.org/10.5281/zenodo.25334758">10.5281/zenodo.25334758</a>):
         Provides a complete symmetry-free, dominance-free, auxiliary-variable-free <code>cake_lpr</code> proof of
         B<sub>5</sub>(k=9) (72/72 leaves + cover tautology, 1.669 GB binary LRAT, 92.75 s summed checker wall time / 42.45 s
         parallel on 8 cores) under S<sub>2</sub> = (1, 1, 2, 3, 4, &hellip;) (s<sub>i</sub> = max(1, i &minus; 1)),
@@ -226,8 +226,8 @@
 
       <h3>C. Lab-constrained DNA sequencing barcode libraries</h3>
       <p class="meta-line">
-        Repo: <a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs v1.0.1</a> &middot;
-        DOI <a href="https://doi.org/10.5281/zenodo.24598974">10.5281/zenodo.24598974</a>
+        Repo: <a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs v1.2.0</a> &middot;
+        DOI <a href="https://doi.org/10.5281/zenodo.25334771">10.5281/zenodo.25334771</a>
       </p>
       <p>
         These 10 libraries are strictly larger than all 10 comparable FREE-divergence barcode libraries published by
@@ -296,7 +296,7 @@
               <td>Seconds (Python 3.10+ stdlib). Checks CNF regeneration, finite arithmetic, lift witnesses, and covers. Add <code>--full --replay-leaves</code> with <code>cake_lpr</code> to replay all 212 LRAT proofs.</td>
             </tr>
             <tr>
-              <td><a href="https://github.com/hamiltoneyeinc/packing-c1-addendum">packing-c1-addendum</a> <code>v1.1.1</code><br><a href="https://doi.org/10.5281/zenodo.24598982">10.5281/zenodo.24598982</a></td>
+              <td><a href="https://github.com/hamiltoneyeinc/packing-c1-addendum">packing-c1-addendum</a> <code>v1.3.0</code><br><a href="https://doi.org/10.5281/zenodo.25334758">10.5281/zenodo.25334758</a></td>
               <td><code>python3 c1_audit/reproduce_b5_72leaves.py --hashes-only</code></td>
               <td>&lt;1 s (zero external deps, hash &amp; cube check). Add <code>--cover-only --cake-lpr</code> (~1 s) or <code>--full</code> with CaDiCaL + <code>cake_lpr</code> (~42 s on 8 cores) for all 72 leaves.</td>
             </tr>
@@ -311,7 +311,7 @@
               <td>~8 s (AES) / ~7&ndash;8 min (arithmetic), Python 3.10+ stdlib. Runs dual offline verifiers, baselines, FIPS-197 vectors, and tamper suites. Live ranks come from QArena receipts.</td>
             </tr>
             <tr>
-              <td><a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs</a> <code>v1.0.1</code><br><a href="https://doi.org/10.5281/zenodo.24598974">10.5281/zenodo.24598974</a></td>
+              <td><a href="https://github.com/hamiltoneyeinc/dna-freebarcodes-certs">dna-freebarcodes-certs</a> <code>v1.2.0</code><br><a href="https://doi.org/10.5281/zenodo.25334771">10.5281/zenodo.25334771</a></td>
               <td><code>python3 verify_all.py</code></td>
               <td>~6 s (Python 3.10+, zero dependencies). Checks all 10 libraries for filters, exhaustive 4<sup>n</sup> sphere disjointness, and 8 tamper tests.</td>
             </tr>
