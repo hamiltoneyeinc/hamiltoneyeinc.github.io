@@ -43,9 +43,10 @@
     <div class="site-header-inner">
       <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="/">Overview</a>
-        <a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/" aria-current="page">Latest Release</a>
-        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+        <a href="/#research">Research</a>
+        <a href="/#publications">Publications</a>
+        <a href="/#software">Software</a>
+        <a href="/#corrections">Corrections</a>
       </nav>
     </div>
   </header>
@@ -59,15 +60,13 @@
 
       <p>
         Three machine-checked open-science results whose verification and search ran on a single local CPU workstation
-        (hard-capped 8 E-core isolated offline KVM slice, 0 GPUs, no paid cloud compute), with cloud-hosted AI models
-        assisting code generation, independent verifier authoring, and drafting: no model grades its own output, and every
-        claim rests on deterministic checkers anyone can rerun locally.
+        (hard-capped 8 E-core isolated offline KVM slice, 0 GPUs), with cloud-hosted AI models assisting code generation, independent verifier authoring, and drafting. Every claim rests on deterministic checkers anyone can rerun locally, not on a model's own assessment.
       </p>
 
       <div class="callout">
         <p>
           <strong>Scope &amp; review disclosure:</strong> None of this work has undergone formal academic peer review.
-          Cloud-hosted AI models (Gemini 4 Neon, OpenAI Codex/GPT-6.2, and Claude Opus 5.5) assisted with search, compiler
+          Cloud-hosted AI models from three vendors assisted with search, compiler
           passes, clean-room verifiers, and drafting; I select all problems, invariants, and stop gates and take full
           responsibility for every claim. The secp256k1 circuit optimizes a single mixed affine point-addition primitive
           (logical qubits only, approximate low-error on uniform random inputs, no implication for current ECDSA security).

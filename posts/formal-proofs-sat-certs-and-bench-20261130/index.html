@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lean 4 Formal Proofs, 300 cake_lpr Certificates, and SAT-SYNTH-BENCH — Christopher Hamilton, O.D.</title>
-  <meta name="description" content="Three newly released verified research archives: Lean 4 proofs & exhaustive n<=8 certification for Fonollosa Conjecture 1, Lean 4 r<=3 bounds & 300 cake_lpr UNSAT proofs for Gowers-Long, and SAT-SYNTH-BENCH Wave 3.">
+  <meta name="description" content="Three newly released verified research archives: Lean 4 proofs & exhaustive n<=8 certification for Fonollosa Conjecture 1, Lean 4 r<=3 bounds & 300 cake_lpr UNSAT proofs for Gowers-Long, and SAT-SYNTH-BENCH.">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Lean 4 Formal Proofs, 300 cake_lpr Certificates, and SAT-SYNTH-BENCH">
@@ -23,7 +23,7 @@
       {
         "@type": "TechArticle",
         "headline": "Lean 4 Formal Proofs, 300 cake_lpr Certificates, and SAT-SYNTH-BENCH",
-        "description": "Three newly released verified research archives: Lean 4 proofs & exhaustive n<=8 certification for Fonollosa Conjecture 1, Lean 4 r<=3 bounds & 300 cake_lpr UNSAT proofs for Gowers-Long, and SAT-SYNTH-BENCH Wave 3.",
+        "description": "Three newly released verified research archives: Lean 4 proofs & exhaustive n<=8 certification for Fonollosa Conjecture 1, Lean 4 r<=3 bounds & 300 cake_lpr UNSAT proofs for Gowers-Long, and SAT-SYNTH-BENCH.",
         "url": "https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/",
         "mainEntityOfPage": "https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/",
         "datePublished": "2026-11-30T08:34:54-05:00",
@@ -48,10 +48,10 @@
     <div class="site-header-inner">
       <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="/">Overview</a>
-        <a href="/posts/formal-proofs-sat-certs-and-bench-20261130/" aria-current="page">Nov 30 Release</a>
-        <a href="/posts/secp256k1-dna-minimizers-ramsey-20261128/">Nov 28 Release</a>
-        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+        <a href="/#research">Research</a>
+        <a href="/#publications">Publications</a>
+        <a href="/#software">Software</a>
+        <a href="/#corrections">Corrections</a>
       </nav>
     </div>
   </header>
@@ -108,7 +108,7 @@
     </div>
 
     <div class="card">
-      <h2>3. <code>SAT-SYNTH-BENCH</code> Wave 3 (<code>sat-synth-bench</code>, <code>v1.1.0</code>)</h2>
+      <h2>3. <code>SAT-SYNTH-BENCH</code> (<code>sat-synth-bench</code>, <code>v1.1.0</code>)</h2>
       <p class="meta-line">
         <a href="https://github.com/hamiltoneyeinc/sat-synth-bench">GitHub Repository</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.24685681">Zenodo Concept DOI 10.5281/zenodo.24685681</a> &middot;
@@ -116,17 +116,16 @@
         216 frozen calls, 0 fallbacks, 60 post-collection held-out instances
       </p>
       <p>
-        Zero-leakage controlled benchmark comparing cross-family blind synthesis (<code>triharness_3fam</code>) against
-        matched-budget single-family blind diversity (<code>samefam_blind</code>) and iterative self-revision
-        (<code>single_iterative</code>) across <code>claude-fable-5-2</code>, <code>gpt-6.2-sol</code>, and
-        <code>gemini-4-neon-high</code> under offline KVM evaluation with dual SAT/LRAT (<code>cake_lpr</code> +
-        <code>lrat-check</code>) verification. <code>triharness_3fam</code> achieved the highest three-provider mean
-        (<strong>76.11%</strong> vs. 65.56% and 66.11%) and <strong>18/18 (100%) soundness</strong>, with
-        <code>neon triharness_3fam</code> solving 49/60 (81.67%, every solvable instance) and <code>claude</code> jumping
+        Zero-leakage controlled benchmark comparing blind synthesis across three model families (the three-family arm) against
+        matched-budget single-family blind diversity and iterative self-revision, using one model from each of three
+        vendors (the model and arm identifiers are listed in the repository), under offline KVM evaluation with dual
+        SAT/LRAT (<code>cake_lpr</code> + <code>lrat-check</code>) verification. The three-family arm achieved the highest
+        three-provider mean (<strong>76.11%</strong> vs. 65.56% and 66.11%) and <strong>18/18 (100%) soundness</strong>.
+        One provider's three-family arm solved 49/60 (81.67%, every solvable instance), and another provider rose
         from 1/10 to 9/10 on CSS quantum code distance synthesis. However, under the pre-specified exact <code>2^6 = 64</code>
-        sign-flip permutation test and conjunctive intersection&ndash;union rule, <strong><code>triharness_3fam</code> did not
-        meet the joint-win criterion</strong> due to two zero-spread tied families and a &minus;3.89 pp gap against dev-selected
-        <code>neon samefam_blind</code> (80.00%). All six operational/analytical deviations are transparently disclosed.
+        sign-flip permutation test and conjunctive intersection&ndash;union rule, <strong>the three-family arm did not
+        meet the joint-win criterion</strong> due to two zero-spread tied families and a &minus;3.89 pp gap against one
+        provider's dev-selected single-family blind arm (80.00%). All six operational/analytical deviations are disclosed.
       </p>
     </div>
 

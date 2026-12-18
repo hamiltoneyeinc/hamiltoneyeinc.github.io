@@ -49,11 +49,10 @@
     <div class="site-header-inner">
       <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="/">Overview</a>
-        <a href="/posts/formalgen-optics-and-erdos504-20261209/" aria-current="page">Dec 9 Optics &amp; Math</a>
-        <a href="/posts/qarena-world-records-sprint-20261209/">Dec 9 QArena</a>
-        <a href="/posts/erdos883-pure-kernel-lean4-20261202/">Dec 2 Release</a>
-        <a href="https://github.com/hamiltoneyeinc">GitHub</a>
+        <a href="/#research">Research</a>
+        <a href="/#publications">Publications</a>
+        <a href="/#software">Software</a>
+        <a href="/#corrections">Corrections</a>
       </nav>
     </div>
   </header>
@@ -65,7 +64,7 @@
     </div>
     <h1>Eleven Machine-Checked Ophthalmic Optics Preprints, Erd&#337;s #504 v0.2.0, and the December 9 QArena Archive</h1>
     <p class="lead">
-      This release packages thirteen open verification archives built on one local CPU server with zero paid cloud compute:
+      This release packages thirteen open verification archives built on one local CPU server:
       <strong>11 ophthalmic optics and optometry preprints</strong> pairing Lean 4.12.0 mathematical proofs (built with unmodified
       upstream <code>lamm-mit/FormalGen</code>, commit <code>84c9d2a5</code>, standard axioms only) with independent float64 numerical
       referee solvers (3D vector Snell ray-tracing, 2D Fourier wave optics, 2D bio-heat/FEM, Z3 SMT, and 3-grid Celik convergence);
@@ -79,7 +78,7 @@
         Lean 4 theorems prove mathematical properties of the declared optical and physical models under standard axioms
         (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>) only. Numerical solvers, modeled clinical witnesses,
         and engineering reference tools are <strong>not</strong> FDA-cleared medical devices, regulatory safety clearances, or clinical prescribing directives.
-        <strong>Status Note (2026-12-17):</strong> Active development on the <code>erdos504-lean</code> branch is currently <strong>paused</strong>.
+        <strong>Status Note (2026-12-17):</strong> Active development on <code>erdos504-lean</code> is currently <strong>paused</strong>. The latest release is <code>v0.3.0</code>; this post describes <code>v0.2.0</code>.
       </p>
     </div>
 
@@ -169,7 +168,7 @@
       <ul>
         <li><strong>Complete pure-kernel Sendov through <code>N &le; 64</code>:</strong> proves <code>sendov_n3</code>, <code>sendov_n4</code>, <code>sendov_n5</code> (closing <code>N = 21</code>), and <code>sendov_n6</code> (closing <code>N = 41</code>).</li>
         <li><strong>All-<code>n</code> structural bounds &amp; reductions:</strong> proves Sendov Band 1 and Band 2 upper half for every <code>n &ge; 3</code>, the all-<code>n</code> uniform stride bound <code>3N &lt; 2^(n+1)</code>, cyclic rotation &amp; polarity-relabeling compressions, and exact conditional bridges (<code>sendov_of_tb_bound</code>, <code>sendov_all_n_of_rotatedHalving</code>).</li>
-        <li><strong>Honest completeness notice:</strong> <strong>No <code>JSP-000404</code> award claim is made.</strong> The open band <code>5&middot;2^(n-3) &lt; N &le; 3&middot;2^(n-2)</code> for <code>n &ge; 7</code> remains open.</li>
+        <li><strong>Completeness notice:</strong> <strong>No <code>JSP-000404</code> award claim is made.</strong> The open band <code>5&middot;2^(n-3) &lt; N &le; 3&middot;2^(n-2)</code> for <code>n &ge; 7</code> remains open.</li>
       </ul>
       <p style="margin-bottom:0;">
         <a href="https://github.com/hamiltoneyeinc/erdos504-lean">GitHub (<code>v0.2.0</code>)</a> &middot;

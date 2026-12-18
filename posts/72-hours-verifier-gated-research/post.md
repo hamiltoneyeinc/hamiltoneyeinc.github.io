@@ -8,7 +8,7 @@ As of **2026-11-27 21:45 ET**, [QArena's](https://qarena.ai/u/christopherhamilto
 
 Over the same 72-hour window, I archived `cake_lpr`-checked binary LRAT proofs on Zenodo tightening published packing-coloring bounds on the infinite triangular and hexagonal lattices, published 10 DNA sequencing barcode libraries that strictly improve all 10 comparable libraries from Hawkins et al. (*PNAS* 2018), and released a synthetic-suite zero-knowledge R1CS output-uniqueness auditor.
 
-Everything ran on a single local CPU server (a hard-capped 8 E-core isolated Linux/KVM slice, 0 GPUs, `$0` billable cloud compute). The workflow uses three model families (Claude, OpenAI Codex/GPT-6.2, and Gemini 4 Neon) under one strict rule: no model is allowed to grade its own work. A result counts only when an independent deterministic checker accepts it. Every checker is public so you can rerun it yourself.
+Everything ran on a single local CPU server (a hard-capped 8 E-core isolated Linux/KVM slice, 0 GPUs). AI models from three vendors assisted with the work. A result counts only when an independent deterministic checker accepts it, never on a model's own assessment. Every checker is public so you can rerun it yourself.
 
 > **Identity & review disclosure:** I am Christopher Hamilton, O.D., a practicing optometrist and independent researcher publishing these repositories through `https://github.com/hamiltoneyeinc`. None of this work has undergone formal academic peer review; the multi-model checks described below are internal adversarial audits, not peer review. Models also assisted in drafting and fact-checking this write-up. I am accountable for every claim here.
 
@@ -36,15 +36,15 @@ Everything ran on a single local CPU server (a hard-capped 8 E-core isolated Lin
 - **Archive:** [zk-r1cs-auditor v1.0.1](https://github.com/hamiltoneyeinc/zk-r1cs-auditor) · DOI [10.5281/zenodo.24598985](https://doi.org/10.5281/zenodo.24598985).
 - Deterministic Z3 `QF_NIA` auditor + zero-shared-code blind R1CS witness-pair verifier over BN254. Synthetic Z0 suite only: `3/3` planted bugs caught & dual-verified, `3/3` controls `SOUND_UNSAT` (`0` false positives), tampered witness rejected. `verify_z0_only.py` checks inventory/archived summary only; full replay (`run_pilot2_z0.py`) requires `circom` 2.x and `z3`.
 
-## 2. What was stopped, killed, or left open
+## 2. What was stopped or left open
 - **Experiment A (QArena `#507` CSS code):** stopped at `1.31` CPU-hours (`3.57x`/weight LRAT blowup -> `~31–40 GB` projected vs `2.0 GB` cap).
-- **Pilot #3 (covering arrays):** killed `3–0` in internal review (beat NIST IPOG-F `71–77` with `69–71`, but published literature already has `46–53` in Torres-Jiménez et al., Table 4).
+- **Pilot #3 (covering arrays):** stopped after internal review (beat NIST IPOG-F `71–77` with `69–71`, but published literature already has `46–53` in Torres-Jiménez et al., Table 4).
 - **Open packing boundaries:** `B_6(k=10)` symmetry-free proof is partial (`1/90` leaves under `185 s` cap); `B_7(k=11)` VeriPB/CakePB dominance justification remains open; `H(3,3) >= 10` is excluded from R4 improvements (consistency check only vs Shao's `11`).
 
 ## 3. Pending work
 - **arXiv `math.CO`:** awaiting endorsement (`4DKXSS`); R4 companion prepared.
 - **IACR ePrint:** AES/arithmetic manuscript submission `xxxx/113581` under editorial review.
 - **bioRxiv:** DNA barcode manuscript package ready for upload.
-- **Experiment B (`SAT-SYNTH-BENCH`):** locally frozen (not externally preregistered) 216-call multi-model SAT-encoding study; as of **2026-11-27 21:45 ET**, `173/216` scored calls complete (`80.1%`), paused on a Claude Fable 5.2 rate limit; `60` held-out instances locked, zero results yet; will be published regardless of outcome with all dated protocol deviations disclosed.
+- **Experiment B (`SAT-SYNTH-BENCH`):** locally frozen (not externally preregistered) 216-call multi-model SAT-encoding study; as of **2026-11-27 21:45 ET**, `173/216` scored calls complete (`80.1%`), paused on a provider rate limit; `60` held-out instances locked, zero results yet; will be published regardless of outcome with all dated protocol deviations disclosed.
 
 Contact: `christopherhamiltonresearch@gmail.com`

@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Christopher Hamilton, O.D. — Verifier-Gated Research &amp; Machine-Checked Artifacts</title>
+  <title>Christopher Hamilton, O.D. | Clinical optics and eye-care research</title>
+  <subtitle>Preprints, software, and corrections. None of the preprints has been peer reviewed.</subtitle>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-17T22:05:00Z</updated>
+  <updated>2026-12-18T11:00:00-05:00</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
@@ -12,98 +13,106 @@
   </author>
 
   <entry>
-    <title>GenomeLogic: Formal Analysis and Structural Audit of Clinical Variant Classification Specifications (Lean 4.33.1, 260 CSpec RuleSets, 6.9M ClinVar SCVs)</title>
+    <title>Correction: KM-Bounds preprint v1.0.0 is on revision hold</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/km-bounds-20261216/</id>
+    <updated>2026-12-18T11:00:00-05:00</updated>
+    <summary>Correction notice dated 2026-12-17. Two time-horizon modeling errors were found in the reconstructions of published survival figures. The decision-flip claims about two published figures are withdrawn and must not be cited. The whole preprint (DOI 10.5281/zenodo.25271863) is on hold until the analysis is rebuilt and checked again.</summary>
+  </entry>
+
+  <entry>
+    <title>GenomeLogic: formal analysis and structural audit of clinical variant classification specifications</title>
     <link href="https://hamiltoneyeinc.github.io/posts/genomelogic-20261217/"/>
     <id>https://hamiltoneyeinc.github.io/posts/genomelogic-20261217/</id>
     <updated>2026-12-17T22:05:00Z</updated>
-    <summary>MIT preprint v1.0.0 (not yet peer reviewed): 32 Lean 4.33.1 theorems (leanchecker exit 0), 77-check verifier (0 discrepancies), exposing 19/23 non-monotone CSpec mainRules templates (75/90 RuleSets, 28 live 3-star eRepo curations), 15/54 pointRules Rule 4 operator inversions (including TP53, Glaucoma, and X-linked IRD), within-gene stratified PP3 x PM1 dependence (0.452 [0.334, 0.714], +1.09 pts) beneath Pejaver's 4-pt cap (92.0%), and 1,741/51,210 unreproducible ClinVar code submissions, plus cspec-lint --repair (Zenodo v1.0.0 10.5281/zenodo.25349528; Concept DOI 10.5281/zenodo.25349527).</summary>
+    <summary>Preprint v1.0.0, not yet peer reviewed. A structural audit of NIH/ClinGen variant classification specifications and ClinVar submissions, with machine-checked proofs and an independent verifier. DOI 10.5281/zenodo.25349528 (all versions: 10.5281/zenodo.25349527).</summary>
   </entry>
 
   <entry>
-    <title>PleioBound: Noise-Independent, Finite-Sample, and Box-Bounded Pleiotropy Sensitivity Bounds for Two-Sample Mendelian Randomization (Lean 4.33.1, 30 GWAS Pairs)</title>
+    <title>PleioBound: pleiotropy sensitivity bounds for two-sample Mendelian randomization</title>
     <link href="https://hamiltoneyeinc.github.io/posts/pleiobound-20261217/"/>
     <id>https://hamiltoneyeinc.github.io/posts/pleiobound-20261217/</id>
     <updated>2026-12-17T22:05:00Z</updated>
-    <summary>MIT preprint v1.0.0 (not yet peer reviewed): 29 Lean 4.33.1 theorems (leanchecker exit 0), noise-independent Gaussian tail law, finite-sample LCB (&gt;= 97.48% exact coverage across 24 defined cells; 2.7M MC draws), random-effects t-pivot, asymmetric 2D intercept frontier, OBBT-McCormick secant box dual (0.375 vs 4.75 sphere, 12.67x tighter), and 299-check independent verifier across 30 real published GWAS pairs including AMD (Zenodo v1.0.0 10.5281/zenodo.25349530; Concept DOI 10.5281/zenodo.25349529).</summary>
+    <summary>Preprint v1.0.0, not yet peer reviewed. Sensitivity bounds for pleiotropy in two-sample Mendelian randomization, checked on 30 published GWAS pairs including age-related macular degeneration. DOI 10.5281/zenodo.25349530 (all versions: 10.5281/zenodo.25349529).</summary>
   </entry>
 
   <entry>
-    <title>KernelHackAudit: Specification Gaming in Formal Theorem Proving (Lean 4.33.1, 70,267 Declarations)</title>
+    <title>Audit of Lean 4 benchmark statements (KernelHackAudit)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/kernel-hack-audit-20261216/"/>
     <id>https://hamiltoneyeinc.github.io/posts/kernel-hack-audit-20261216/</id>
     <updated>2026-12-17T18:45:00Z</updated>
-    <summary>MIT preprint v1.1.0 (not yet peer reviewed): 47 Lean 4.33.1 witness theorems, 8 inconsistent DeepSeek-ProverBench headers (7 unchanged, 1 Mathlib API rename; 20/325 defective), 91.5% unweighted / 96.0% stratum-weighted static-regex precision across 792 flagged AI proofs (842 instances), 18/18 counterfactual repair failures (15/18 identical proof body; 4/4 positive controls), 20/20 blind adjudication, and bundled local replay (Concept DOI 10.5281/zenodo.25271842; v1.1.0 record https://zenodo.org/records/25327826).</summary>
+    <summary>Archive, outside eye care. Preprint v1.1.0, not yet peer reviewed. An audit of formal statements in public Lean 4 benchmarks and training corpora, including benchmark headers from which a contradiction can be derived. All versions: DOI 10.5281/zenodo.25271842 (v1.1.0 record https://zenodo.org/records/25327826).</summary>
   </entry>
 
   <entry>
-    <title>The Spectral Cost of Adelic Divisibility: Sharp Variational Trade-Offs Between Factorial-Ratio Complexity and Zeros of the Riemann Zeta Function</title>
+    <title>The spectral cost of adelic divisibility</title>
     <link href="https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/"/>
     <id>https://hamiltoneyeinc.github.io/posts/spectral-cost-adelic-divisibility/</id>
     <updated>2026-12-17T18:00:00Z</updated>
-    <summary>Apache-2.0 analytic number theory preprint (v1.1.0, not yet peer reviewed): unconditional spectral lower bound, exact linear height collapse, explicit Möbius-convolution majorants, and exact scaling law lim log E(X)/log X = Θ − 1. Analytic and constructive core machine-checked in Lean 4.33.1 (213 public theorems/lemmas, leanchecker PASS), complemented by FormalGen (245 declarations, 12/12 mutations) and dual oracles (6/6 PASS, 0 discrepancies); the paper derives the Θ − 1 limit and RH equivalences from these Lean power bounds and Littlewood–Titchmarsh (Concept DOI 10.5281/zenodo.25177524; v1.0.2 deposit 10.5281/zenodo.25178503).</summary>
+    <summary>Archive, outside eye care. Analytic number theory preprint v1.1.0, not yet peer reviewed. The analytic and constructive core is machine-checked in Lean 4; the asymptotic limit and the equivalences with the Riemann hypothesis are proved in the manuscript. All versions: DOI 10.5281/zenodo.25177524.</summary>
   </entry>
 
   <entry>
-    <title>Quality-Passing Sensitivity Loss in Diabetic Retinopathy AI Under Simulated Anterior-Segment Optical Degradation and Capacity-Constrained Clinical Triage (v1.2.0; Academic/Non-Commercial License)</title>
+    <title>Silent Zone Retinal AI: sensitivity loss in images that pass a quality gate</title>
     <link href="https://hamiltoneyeinc.github.io/posts/silent-zone-retinal-ai/"/>
     <id>https://hamiltoneyeinc.github.io/posts/silent-zone-retinal-ai/</id>
     <updated>2026-12-17T13:41:00Z</updated>
-    <summary>Preprint v1.2.0 (not yet peer reviewed; Patent Pending 64/217,178; commercial &amp; patent rights reserved): 118,592 Messidor-2 inferences across 1,744 images and 870 bilateral patients, 2^3 factorial mitigation ablation, and exact monotone-RIQS CP-SAT triage (DOI 10.5281/zenodo.25328571).</summary>
+    <summary>Preprint v1.2.0, not yet peer reviewed. Three simulated optical problems of older eyes were applied to 1,744 Messidor-2 photographs and four open-weight diabetic retinopathy models were tested. Sensitivity across the five core conditions fell by 7.0 to 37.2 percentage points. The degradations are simulated, one prespecified accuracy threshold failed, and clinician grading is pending. Academic and non-commercial license; patent pending. DOI 10.5281/zenodo.25328571.</summary>
   </entry>
 
   <entry>
-    <title>Optics Statcheck: Formal Verification of Published Eye-Care Calculations (Lean 4.33.1 + FormalGen + Z3/CP-SAT)</title>
+    <title>Optics Statcheck: numerical consistency of published eye-care tables</title>
     <link href="https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/"/>
     <id>https://hamiltoneyeinc.github.io/posts/optics-statcheck-20261210/</id>
     <updated>2026-12-17T14:46:00Z</updated>
-    <summary>Apache-2.0 preprint v1.1.0 (not yet peer reviewed): 14 Lean 4.33.1 theorems + passing 25-theorem FormalGen artifact + Z3/exact-rational rounding-interval audit (plus CP-SAT integer-N calibration) of 2,069 PMC OA eye-care articles (60/244 retained primary studies rounding-UNSAT; DOI 10.5281/zenodo.25329481; concept 10.5281/zenodo.25076286).</summary>
+    <summary>Preprint v1.1.0, not yet peer reviewed. In 60 of 244 open-access eye-care studies with mathematically testable tables, at least one set of printed values cannot all be true under exact arithmetic. The check cannot tell which value is wrong and does not show misconduct. The rate does not describe the eye-care literature as a whole. DOI 10.5281/zenodo.25329481 (all versions: 10.5281/zenodo.25076286).</summary>
   </entry>
 
   <entry>
-    <title>11 Machine-Checked Ophthalmic Optics Preprints (P01–P11), Erdős #504 v0.2.0, and the Dec 9 QArena Archive</title>
+    <title>Eleven ophthalmic optics preprints (P01 to P11)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/"/>
     <id>https://hamiltoneyeinc.github.io/posts/formalgen-optics-and-erdos504-20261209/</id>
     <updated>2026-12-17T18:00:00Z</updated>
-    <summary>Thirteen open verification archives: eleven ophthalmic optics preprints upgraded to v1.1.0 on GitHub (P01, P03–P07, P11 live on Zenodo v1.1.0; P02, P08–P10 via evergreen Concept DOIs; Lean 4.12.0 + independent numerical solvers, not yet peer reviewed), erdos504-lean v0.2.0 (40/40 leanchecker-verified pure-kernel modules), and the Dec 9 QArena Zenodo dataset (DOI 10.5281/zenodo.25051405).</summary>
+    <summary>Eleven ophthalmic optics preprints, not yet peer reviewed, with machine-checked proofs of stated optical models and independent numerical solvers. The same release note covers erdos504-lean v0.2.0 (partial; the latest release is v0.3.0 and development has been paused since 2026-12-17) and a contest records dataset (DOI 10.5281/zenodo.25051405).</summary>
   </entry>
 
   <entry>
-    <title>QArena December 9 World-Record Sprint: +90 New Live Rank #1 Records</title>
+    <title>Quantum-circuit contest records of 9 December 2026</title>
     <link href="https://hamiltoneyeinc.github.io/posts/qarena-world-records-sprint-20261209/"/>
     <id>https://hamiltoneyeinc.github.io/posts/qarena-world-records-sprint-20261209/</id>
     <updated>2026-12-09T10:36:44Z</updated>
-    <summary>Ninety verifier-accepted Rank #1 submissions across 38 QArena boards (0 rejections), reaching 179 live Rank #1 cells across 55 boards at the Dec 9 census snapshot.</summary>
+    <summary>Archive, outside eye care. Ninety submissions accepted at rank 1 across 38 QArena boards (0 rejections) at the 9 December snapshot. Scores, digests, and links are public; solver code is not.</summary>
   </entry>
 
   <entry>
-    <title>Complete Pure-Kernel Lean 4 Formalization of Erdős Problem #883 (Parts i and ii)</title>
+    <title>Lean 4 formalization of Erdős Problem #883 (Parts i and ii)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/erdos883-pure-kernel-lean4-20261202/"/>
     <id>https://hamiltoneyeinc.github.io/posts/erdos883-pure-kernel-lean4-20261202/</id>
     <updated>2026-12-02T21:32:54Z</updated>
-    <summary>7,048 lines of pure-kernel Lean 4.33.1 / Mathlib formalizing Erdős #883 Parts i and ii (23/23 leanchecker verified, standard axioms only), plus partial erdos504-lean v0.1.0 and 112 QArena sprint records.</summary>
+    <summary>Archive, outside eye care. 7,048 lines of Lean 4 formalizing Erdős #883 Parts i and ii under standard axioms only, with a partial formalization toward Erdős #504 (v0.1.0 at that date).</summary>
   </entry>
 
   <entry>
-    <title>Pure-Kernel Lean 4 Proofs (Fonollosa, Gowers–Long), 300 cake_lpr UNSAT Boxes, and SAT-SYNTH-BENCH Wave 3</title>
+    <title>Lean 4 proofs for Fonollosa and Gowers–Long, 300 checked SAT certificates, and a SAT-encoding benchmark</title>
     <link href="https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/"/>
     <id>https://hamiltoneyeinc.github.io/posts/formal-proofs-sat-certs-and-bench-20261130/</id>
-    <summary>Machine-checked Lean 4 and cake_lpr certificates for Fonollosa Conjecture 1 and Gowers–Long, plus the 216-call controlled SAT-SYNTH-BENCH Wave 3 release with honest null reporting.</summary>
+    <summary>Archive, outside eye care. Machine-checked Lean 4 proofs and cake_lpr certificates for Fonollosa's Conjecture 1 and Gowers–Long, and a 216-call controlled SAT-encoding benchmark whose prespecified joint test gave a null result.</summary>
     <updated>2026-11-30T13:34:41Z</updated>
   </entry>
 
   <entry>
-    <title>Hardened secp256k1 Quantum Point Addition (#1 on ECDLP.ai), Exact DNA Minimizers, and Ramsey R(6,8) UNSAT</title>
+    <title>secp256k1 point-addition circuit, DNA minimizers, and a Ramsey R(6,8) certificate</title>
     <link href="https://hamiltoneyeinc.github.io/posts/secp256k1-dna-minimizers-ramsey-20261128/"/>
     <id>https://hamiltoneyeinc.github.io/posts/secp256k1-dna-minimizers-ramsey-20261128/</id>
     <updated>2026-11-28T22:01:38Z</updated>
-    <summary>1,306-qubit secp256k1 point-addition circuit accepted at #1 on ECDLP.ai (1,083,444,540, -7.77%), five dual-verified single-strand DNA minimizer orders, and a cake_lpr R(6,8) non-extendability certificate.</summary>
+    <summary>Archive, outside eye care. A 1,306-qubit secp256k1 point-addition circuit accepted on the ECDLP.ai leaderboard, five dual-verified single-strand DNA minimizer orders, and a cake_lpr non-extendability certificate for a 134-vertex R(6,8) graph.</summary>
   </entry>
 
   <entry>
-    <title>72 Hours of Verifier-Gated Research on One CPU Box</title>
+    <title>First six archives: packing colorings, circuits, DNA barcodes, and an R1CS auditor</title>
     <link href="https://hamiltoneyeinc.github.io/posts/72-hours-verifier-gated-research/"/>
     <id>https://hamiltoneyeinc.github.io/posts/72-hours-verifier-gated-research/</id>
     <updated>2026-11-27T22:28:00Z</updated>
-    <summary>Improved machine-checked bounds on triangular-grid packing colorings (15 &lt;= chi^{2,3}_rho(T) &lt;= 21, chi_{S_2}(T) in [13, 18]), 18 dual-verified QArena arithmetic/AES circuits, 10 lab-constrained DNA barcode libraries, and a deterministic BN254 R1CS auditor.</summary>
+    <summary>Archive, outside eye care. Machine-checked bounds on triangular-grid packing colorings (15 &lt;= chi^{2,3}_rho(T) &lt;= 21, chi_{S_2}(T) in [13, 18]), 18 dual-verified QArena arithmetic and AES circuits, 10 lab-constrained DNA barcode libraries, and a deterministic BN254 R1CS auditor.</summary>
   </entry>
 </feed>
