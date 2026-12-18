@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Engineering Notes on Three SIMD Data-Structure Kernels &mdash; Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Open-access technical note v1.0.0 (not yet peer reviewed): bit-identical AVX2 k-PtrHash scoring (3.76x-5.14x faster build), BalancedSimdQuickHeap (48 vs 10,194 adversarial layers; 1.12x-1.27x speedup), dense 31-bit BitmapSucc480 (3.63x 1T / 2.75x 6T faster in 14.88x less RAM), explicit negative results, and backwards-compatible Rust patches. Zenodo DOI 10.5281/zenodo.25392133.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/simd-hash-heap-succ-20261218/">
+  <meta name="citation_title" content="Engineering Notes on Three SIMD Data-Structure Kernels: Bit-Identical k-PtrHash Construction, Rebalanced QuickHeaps, and Dense 31-Bit Static Successor Search">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/18">
+  <meta name="citation_doi" content="10.5281/zenodo.25392133">
+  <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/hamiltoneyeinc/simd-hash-heap-succ/main/main.pdf">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Engineering Notes on Three SIMD Data-Structure Kernels (Rust / AVX2)">
+  <meta property="og:description" content="Bit-identical AVX2 k-PtrHash scoring (3.76x-5.14x), BalancedSimdQuickHeap (48 vs 10,194 adversarial layers), dense 31-bit BitmapSucc480 (3.63x in 14.88x less RAM), and backwards-compatible Rust patches.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/simd-hash-heap-succ-20261218/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/simd-hash-heap-succ-20261218/visual_proof_card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "Engineering Notes on Three SIMD Data-Structure Kernels: Bit-Identical k-PtrHash Construction, Rebalanced QuickHeaps, and Dense 31-Bit Static Successor Search",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton, O.D.",
+      "identifier": "https://orcid.org/0009-0007-5367-8615",
+      "url": "https://hamiltoneyeinc.github.io/"
+    },
+    "datePublished": "2026-12-18",
+    "identifier": "https://doi.org/10.5281/zenodo.25392133",
+    "sameAs": [
+      "https://doi.org/10.5281/zenodo.25392133",
+      "https://doi.org/10.5281/zenodo.25392132",
+      "https://zenodo.org/records/25392133",
+      "https://github.com/hamiltoneyeinc/simd-hash-heap-succ"
+    ],
+    "url": "https://hamiltoneyeinc.github.io/posts/simd-hash-heap-succ-20261218/",
+    "image": "https://hamiltoneyeinc.github.io/posts/simd-hash-heap-succ-20261218/visual_proof_card.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#research">Research</a>
+        <a href="/#publications">Publications</a>
+        <a href="/#software">Software</a>
+        <a href="/#corrections">Corrections</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="meta-line">
+      <span class="badge badge-live">Technical Note v1.0.0 &middot; 2026-12-18</span> &middot;
+      Algorithm Engineering &amp; Rust SIMD (Not Yet Peer Reviewed) &middot; AVX2 Benchmarks &amp; Upstream Patches
+    </div>
+    <h1>Engineering Notes on Three SIMD Data-Structure Kernels</h1>
+    <p class="lead">
+      Three AVX2 algorithm-engineering studies in Rust measured on an Intel Core Ultra 7 265 workstation against
+      pinned open-source baselines (<code>static-hash-sets@9264c07</code>, <code>quickheap@aeced38</code>,
+      <code>static-search-tree@e05b215</code>), accompanied by two minimal, backwards-compatible upstream patches
+      and explicit negative experimental results.
+    </p>
+
+    <div class="card">
+      <p style="margin:0;">
+        <strong>Peer-Review &amp; Benchmark Scope Notice:</strong> This technical note has <strong>not undergone formal peer review</strong>.
+        All timings were collected on a single x86-64 AVX2 workstation (<code>rustc 1.100.1</code>) without exclusive CPU
+        reservation or frequency locking; small speedups near <code>1&times;</code> (such as <code>1.03&times;&ndash;1.05&times;</code>
+        against <code>LayerSizeDependentPivot</code>) have overlapping ranges and should be treated as inconclusive.
+        ARM NEON and AVX-512 runtime execution were not tested.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="visual_proof_card.png" alt="Visual summary of SIMD data-structure kernel benchmarks: k-PtrHash AVX2 scoring 3.76x-5.14x speedup, BalancedSimdQuickHeap 1.12x-1.27x speedup and 48-layer adversarial cap, and BitmapSucc480 3.63x 1T / 2.75x 6T speedup in 14.88x less RAM" style="width:100%;height:auto;border-radius:8px;margin-bottom:1rem;">
+      <h2>Key Verified Results &amp; Negative Controls</h2>
+      <ul>
+        <li><strong>Bit-identical AVX2 <code>k-PtrHash</code> scoring (<code>patches/kphf-avx2-scoring.patch</code>):</strong> A 32-lane AVX2 byte-shuffle scorer achieves <code>3.76&times;</code> to <code>5.14&times;</code> faster <code>SortBump</code> construction across <code>10^6</code> to <code>10^8</code> distinct keys (at <code>10^8</code> keys: <code>31.37 s &rarr; 8.34 s</code> for <code>k=8</code> and <code>30.90 s &rarr; 6.20 s</code> for <code>k=16</code>) with bit-identical seeds, salts, recursive bump tables, and lookups.</li>
+        <li><strong><code>BalancedSimdQuickHeap</code> (<code>patches/quickheap-balanced.patch</code>):</strong> Opt-in key-only min-heap combining a zero-RNG deterministic ninther, exact-median skew fallback at <code>1:15</code>, and a 48-layer adjacent-bucket merge cap. Caps decreasing-duplicate depth at 48 vs. 10,194 layers at <code>n = 262,144</code> (<code>9.92</code> vs. <code>20.97 ns/op</code>; <code>std::collections::BinaryHeap</code> remains fastest on that trace at <code>6.86 ns/op</code>) while improving pinned single-core time by <code>1.12&times;</code> to <code>1.27&times;</code> vs. default <code>SimdQuickHeap</code> and <code>1.03&times;</code> to <code>1.22&times;</code> vs. <code>LayerSizeDependentPivot</code> across six workloads under <code>#[inline(never)]</code>.</li>
+        <li><strong><code>BitmapSucc480</code> (specialized dense 31-bit successor):</strong> For dense 31-bit value-only successor queries (space crossover <code>N &approx; 71.6M</code>; tested at <code>2.5&times;10^8</code> and <code>10^9</code> keys), a 480-bit cache-line bitmap with distance-32 prefetching improves median wall time per query (inverse throughput) by <code>3.63&times;</code> single-threaded and <code>2.75&times;</code> on six threads over an extracted <code>STree16</code> loop at <code>N = 10^9</code> in <code>14.88&times;</code> less memory (<code>286.3 MB</code> vs. <code>4.26 GB</code>). Strictly specialized; does not replace comparison trees for sparse, duplicate, rank, or 64-bit queries.</li>
+        <li><strong>Explicit negative results documented:</strong> Cubic <code>x^3</code> bucket remapping increased <code>k-PtrHash</code> root bump rates by <code>5.5&times;</code> to <code>129&times;</code> across all 8 trials; a 24-bit prefix directory (<code>InterpSTree</code>) was slower than <code>STree16</code> on every row; and <code>QuadRank3C</code> cut index overhead by <code>27.55%</code> but failed AVX2 and native Pareto tests.</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <a href="https://github.com/hamiltoneyeinc/simd-hash-heap-succ">GitHub Repository (CC-BY-4.0)</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/simd-hash-heap-succ/main/main.pdf">Technical Note PDF (8 pages, v1.0.0)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25392133">Zenodo v1.0.0 (10.5281/zenodo.25392133)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25392132">Concept DOI (10.5281/zenodo.25392132)</a>
+      </p>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Composition-Sensitive Lower Bounds on Forward Sampling Scheme Density &mdash; Christopher Hamilton, O.D.</title>
+  <meta name="description" content="Open-access preprint v1.0.0 (not yet peer reviewed): two closed-form analytic theorems, 78 new exact rational Farkas lower bounds up to 4^20 contexts (including DNA (4,2,6): 36,415/65,536 via a 14-row dyadic dual), a pure-Python Fraction verifier (131/131), and a zero-dependency Lean 4.33.1 formalization (leanchecker pass) including a remark on SUS-anchor Theorem 9. Zenodo DOI 10.5281/zenodo.25392131.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/forward-sampling-bounds-20261218/">
+  <meta name="citation_title" content="Composition-Sensitive Lower Bounds on Forward Sampling Scheme Density">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/18">
+  <meta name="citation_doi" content="10.5281/zenodo.25392131">
+  <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/hamiltoneyeinc/forward-sampling-bounds/main/main.pdf">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Composition-Sensitive Lower Bounds on Forward Sampling Scheme Density">
+  <meta property="og:description" content="Two closed-form analytic theorems, 78 new exact rational Farkas lower bounds up to 4^20 contexts in 11 ms, and a zero-dependency Lean 4.33.1 formalization.">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/forward-sampling-bounds-20261218/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/forward-sampling-bounds-20261218/visual_proof_card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d4ed8'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Composition-Sensitive Lower Bounds on Forward Sampling Scheme Density",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton, O.D.",
+      "identifier": "https://orcid.org/0009-0007-5367-8615",
+      "url": "https://hamiltoneyeinc.github.io/"
+    },
+    "datePublished": "2026-12-18",
+    "identifier": "https://doi.org/10.5281/zenodo.25392131",
+    "sameAs": [
+      "https://doi.org/10.5281/zenodo.25392131",
+      "https://doi.org/10.5281/zenodo.25392130",
+      "https://zenodo.org/records/25392131",
+      "https://github.com/hamiltoneyeinc/forward-sampling-bounds"
+    ],
+    "url": "https://hamiltoneyeinc.github.io/posts/forward-sampling-bounds-20261218/",
+    "image": "https://hamiltoneyeinc.github.io/posts/forward-sampling-bounds-20261218/visual_proof_card.png",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" href="/">Christopher Hamilton, O.D.</a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#research">Research</a>
+        <a href="/#publications">Publications</a>
+        <a href="/#software">Software</a>
+        <a href="/#corrections">Corrections</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="meta-line">
+      <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-18</span> &middot;
+      Combinatorics &amp; Bioinformatics Indexing (Not Yet Peer Reviewed) &middot; Lean 4.33.1 + Python <code>Fraction</code>
+    </div>
+    <h1>Composition-Sensitive Lower Bounds on Forward Sampling Scheme Density</h1>
+    <p class="lead">
+      Lifting the cyclic necklace lower bound of Kille et al. (<em>Bioinformatics</em>, 2025) to the multivariate
+      charged-context generating polynomial turns trailing-character extension into multiplication by
+      <code>(t_0 + ... + t_{&sigma;-1})^j</code>, which vanishes on the zero hyperplane <code>&sum; t_a = 0</code>
+      while keeping monochromatic excess identically zero. This produces two general closed-form analytic theorems,
+      78 strictly new exact rational Farkas lower bounds scaling to <code>4^20 &gt; 10^12</code> contexts in
+      <code>11 ms</code>, and a zero-dependency Lean 4.33.1 formalization.
+    </p>
+
+    <div class="card">
+      <p style="margin:0;">
+        <strong>Peer-Review &amp; Scope Notice:</strong> This manuscript is a <strong>preprint &mdash; not yet peer reviewed</strong>.
+        AI tools assisted with proof exploration, software implementation, verification scripting, and manuscript preparation.
+        Table 5 of the manuscript separates which results are verified in Lean 4.33.1 (<code>leanchecker --fresh</code>),
+        which are checked by the zero-solver Python <code>Fraction</code> verifier (131/131), and which are proved analytically in the text.
+        This work complements the earlier DNA upper-bound paper
+        (<a href="https://github.com/hamiltoneyeinc/dna-minimizer-certs"><code>dna-minimizer-certs</code></a>,
+        <a href="https://doi.org/10.5281/zenodo.24637267">DOI 10.5281/zenodo.24637267</a>).
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="visual_proof_card.png" alt="Visual summary of composition-sensitive lower bounds on forward sampling scheme density showing 78 new exact rational Farkas bounds, DNA (4,2,6) = 36,415/65,536, S_4-partition LP scaling to 4^20 contexts in 11 ms, and Lean 4.33.1 formalization" style="width:100%;height:auto;border-radius:8px;margin-bottom:1rem;">
+      <h2>Key Verified Results</h2>
+      <ul>
+        <li><strong>Theorem 1 (Real Hyperplane Boundary-Deficit Bound):</strong> Proves via Dirichlet's theorem that integer-rounded <code>g'_{&sigma;,w,k}</code> is strictly suboptimal on infinitely many <code>k</code> for every alphabet size <code>&sigma; &ge; 3</code> and window size <code>w &ge; 2</code>, matching the exact LP optimum on 20/20 tested <code>j = 1</code> prime cases.</li>
+        <li><strong>Theorem 2 (Sign-Aware Cyclotomic M&ouml;bius Bound):</strong> Proves exponential excess growth along explicit progressions: <code>&Theta;(3^{m/3}/m)</code> at <code>(w,r)=(2,3)</code>, <code>&Theta;(4^{m/4}/m)</code> at <code>(w,r)=(3,4)</code>, and <code>&Theta;(2^{m/4}/m)</code> even over binary alphabets <code>(w,r)=(3,2)</code>.</li>
+        <li><strong>Theorem 3 (<code>S_&sigma;</code>-Symmetry-Reduced Composition LP):</strong> Reduces <code>&sigma;^{w+k}</code> contexts to <code>p_&sigma;(w+k) - 1</code> non-monochromatic partition variables (14 variables at DNA <code>(4,2,6)</code>; 107 variables at <code>(4,2,18)</code> covering <code>4^20 &gt; 10^12</code> contexts in <code>11 ms</code>). Auditing all 131 verified exact rational Farkas duals against both integer-rounded <code>g'</code> and all 105 public Gurobi ILP logs yields <strong>78 strictly new lower bounds</strong>.</li>
+        <li><strong>Headline DNA <code>(4, 2, 6)</code> dual:</strong> A 14-row hand-verifiable dyadic Farkas dual (all multipliers in <code>{1/8, 1/4, 1/2, 3/4}</code>) proves <code>ch(f) &ge; 36,415</code> (<code>d(f) &ge; 36,415/65,536</code>) in <code>1.4 ms</code>, exceeding the 12-hour 128-thread Gurobi ILP bound (<code>33,973</code>) by 2,442 charged contexts.</li>
+        <li><strong>Zero-dependency Lean 4.33.1 formalization &amp; SUS-anchor remark:</strong> 1,519 lines of pure Lean 4 core proofs (zero Mathlib, <code>warningAsError = true</code>, 40/40 declarations pass <code>leanchecker --fresh</code> with axioms <code>&sube; {propext, Quot.sound}</code>) formalize the core lemmas, the <code>r=3</code> cyclotomic bound, three end-to-end scheme duals (including <code>dual_4_2_6</code>), and Proposition 1 on SUS-anchor charged contexts (proving the "only if" direction of Theorem 9 in WABI 2026 and refuting the "if" direction for every <code>&ell; &ge; 2, &sigma; &ge; 2</code> via <code>T = 1^{&ell;-1}00</code>, with 0-axiom concrete refutations).</li>
+      </ul>
+      <p style="margin-bottom:0;">
+        <a href="https://github.com/hamiltoneyeinc/forward-sampling-bounds">GitHub Repository (CC-BY-4.0)</a> &middot;
+        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/forward-sampling-bounds/main/main.pdf">Preprint PDF (15 pages, v1.0.0)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25392131">Zenodo v1.0.0 (10.5281/zenodo.25392131)</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25392130">Concept DOI (10.5281/zenodo.25392130)</a>
+      </p>
+    </div>
+
+    <p><a href="/">&larr; Back to Overview</a></p>
+  </main>
+</body>
+</html>
