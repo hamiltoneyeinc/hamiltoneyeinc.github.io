@@ -4,7 +4,7 @@
   <subtitle>Preprints, software, and corrections. None of the preprints has been peer reviewed.</subtitle>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-18T12:00:00-05:00</updated>
+  <updated>2026-12-18T14:45:00-05:00</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
@@ -13,10 +13,18 @@
   </author>
 
   <entry>
+    <title>Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) &gt;= 137</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/</id>
+    <updated>2026-12-18T14:45:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Two explicit, non-isomorphic, clean-room 136-vertex (6,8)-Ramsey graphs (3,999 and 4,006 red edges; 0 red K6, 0 blue I8) proving R(6,8) &gt;= 137, plus a clean-room 135-vertex witness, 34,270 deduplicated 134-vertex graphs, and a 5-second Python and C++20 verifier. Search strategy guided by December 18 advice from Prof. Brendan D. McKay (ANU). DOI 10.5281/zenodo.25392679 (all versions: 10.5281/zenodo.25392678).</summary>
+  </entry>
+
+  <entry>
     <title>Composition-Sensitive Lower Bounds on Forward Sampling Scheme Density</title>
     <link href="https://hamiltoneyeinc.github.io/posts/forward-sampling-bounds-20261218/"/>
     <id>https://hamiltoneyeinc.github.io/posts/forward-sampling-bounds-20261218/</id>
-    <updated>2026-12-18T12:00:00-05:00</updated>
+    <updated>2026-12-18T14:45:00-05:00</updated>
     <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Two closed-form analytic theorems, 78 new exact rational Farkas lower bounds up to 4^20 contexts (including DNA (4,2,6) = 36,415/65,536 via a 14-row dyadic dual), a pure-Python Fraction verifier (131/131), and a zero-dependency Lean 4.33.1 formalization including a remark on SUS-anchor Theorem 9. DOI 10.5281/zenodo.25392131 (all versions: 10.5281/zenodo.25392130).</summary>
   </entry>
 
@@ -24,7 +32,7 @@
     <title>Engineering Notes on Three SIMD Data-Structure Kernels (Rust / AVX2)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/simd-hash-heap-succ-20261218/"/>
     <id>https://hamiltoneyeinc.github.io/posts/simd-hash-heap-succ-20261218/</id>
-    <updated>2026-12-18T12:00:00-05:00</updated>
+    <updated>2026-12-18T14:45:00-05:00</updated>
     <summary>Archive, outside eye care. Technical note v1.0.0, not yet peer reviewed. Single-workstation AVX2 Rust benchmarks, explicit negative results, and backwards-compatible upstream patches for bit-identical k-PtrHash construction, BalancedSimdQuickHeap, and dense 31-bit static successor search. DOI 10.5281/zenodo.25392133 (all versions: 10.5281/zenodo.25392132).</summary>
   </entry>
 

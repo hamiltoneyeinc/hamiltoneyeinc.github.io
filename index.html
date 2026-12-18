@@ -20,57 +20,7 @@
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f4e79'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="/assets/style.css">
   <meta name="google-site-verification" content="NKPvORU4YiA0156UhwHzmF7ITgzSjcPHTYww3GJ0pdo" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://hamiltoneyeinc.github.io/#person",
-        "name": "Christopher Hamilton, O.D.",
-        "alternateName": "Christopher Hamilton",
-        "jobTitle": "Optometrist",
-        "description": "Practicing optometrist in Florida. Research on how optical measurements, retinal image quality, and calculation errors affect clinical decisions in eye care.",
-        "url": "https://hamiltoneyeinc.github.io/",
-        "email": "mailto:christopherhamiltonresearch@gmail.com",
-        "identifier": {
-          "@type": "PropertyValue",
-          "propertyID": "ORCID",
-          "value": "0009-0007-5367-8615",
-          "url": "https://orcid.org/0009-0007-5367-8615"
-        },
-        "sameAs": [
-          "https://orcid.org/0009-0007-5367-8615",
-          "https://github.com/hamiltoneyeinc"
-        ]
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://odlane.com/#software",
-        "name": "ODLane",
-        "url": "https://odlane.com/",
-        "applicationCategory": "ReferenceApplication",
-        "description": "Chairside optometry calculators for two-meridian toric contact lens vertexing, scleral vault and oxygen modeling, and wrapped spectacle remake optics, based on open-access preprints (not yet peer reviewed; not an FDA-cleared medical device).",
-        "author": {
-          "@id": "https://hamiltoneyeinc.github.io/#person"
-        }
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://hamiltoneyeinc.github.io/#website",
-        "url": "https://hamiltoneyeinc.github.io/",
-        "name": "Christopher Hamilton, O.D. | Clinical optics and eye-care research",
-        "inLanguage": "en",
-        "author": {
-          "@id": "https://hamiltoneyeinc.github.io/#person"
-        },
-        "publisher": {
-          "@id": "https://hamiltoneyeinc.github.io/#person"
-        }
-      }
-    ]
-  }
-  </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://hamiltoneyeinc.github.io/#person","name":"Christopher Hamilton, O.D.","alternateName":"Christopher Hamilton","jobTitle":"Optometrist","description":"Practicing optometrist in Florida. Research on how optical measurements, retinal image quality, and calculation errors affect clinical decisions in eye care.","url":"https://hamiltoneyeinc.github.io/","email":"mailto:christopherhamiltonresearch@gmail.com","identifier":{"@type":"PropertyValue","propertyID":"ORCID","value":"0009-0007-5367-8615","url":"https://orcid.org/0009-0007-5367-8615"},"sameAs":["https://orcid.org/0009-0007-5367-8615","https://github.com/hamiltoneyeinc"]},{"@type":"SoftwareApplication","@id":"https://odlane.com/#software","name":"ODLane","url":"https://odlane.com/","applicationCategory":"ReferenceApplication","description":"Chairside optometry calculators for two-meridian toric contact lens vertexing, scleral vault and oxygen modeling, and wrapped spectacle remake optics, based on open-access preprints (not yet peer reviewed; not an FDA-cleared medical device).","author":{"@id":"https://hamiltoneyeinc.github.io/#person"}},{"@type":"WebSite","@id":"https://hamiltoneyeinc.github.io/#website","url":"https://hamiltoneyeinc.github.io/","name":"Christopher Hamilton, O.D. | Clinical optics and eye-care research","inLanguage":"en","author":{"@id":"https://hamiltoneyeinc.github.io/#person"},"publisher":{"@id":"https://hamiltoneyeinc.github.io/#person"}}]}</script>
 </head>
 <body>
   <header class="site-header">
@@ -343,6 +293,14 @@
       </p>
       <ul class="archive-list">
         <li>
+          <a href="https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/ramsey-r68-n136">ramsey-r68-n136</a>.
+          Two explicit, non-isomorphic 136-vertex (6,8)-Ramsey graphs proving R(6,8) &ge; 137 (with a clean-room 135-vertex witness, 34,270 deduplicated 134-vertex graphs, and a 5-second Python and C++20 verifier).
+          <a href="/posts/ramsey-r68-n136-20261218/">Summary</a>,
+          <a href="https://doi.org/10.5281/zenodo.25392679">DOI v1.0.0</a>,
+          <a href="https://doi.org/10.5281/zenodo.25392678">all versions</a>,
+          <a href="https://raw.githubusercontent.com/hamiltoneyeinc/verified-research/main/experiments/ramsey-r68-n136/paper/main.pdf">PDF</a>
+        </li>
+        <li>
           <a href="https://github.com/hamiltoneyeinc/forward-sampling-bounds">forward-sampling-bounds</a>.
           Composition-sensitive lower bounds on forward sampling scheme density (two analytic theorems, 78 new exact rational Farkas duals up to 4<sup>20</sup> contexts, pure-Python Fraction verifier, and zero-dependency Lean 4.33.1 formalization including a remark on SUS-anchor Theorem 9).
           <a href="/posts/forward-sampling-bounds-20261218/">Summary</a>,
@@ -398,7 +356,7 @@
         </li>
         <li>
           <a href="https://github.com/hamiltoneyeinc/gowers-long-2inc-certs">gowers-long-2inc-certs</a>.
-          Gowers&ndash;Long 2-increasing triples: Lean 4 proofs and 300 checked SAT certificates. The general case is open.
+          2-increasing triples (question of Po-Shen Loh, arXiv:1505.07312; studied by Gowers and Long): Lean 4 proofs for small cases and 300 checked SAT certificates.
           <a href="https://doi.org/10.5281/zenodo.24685664">DOI</a>,
           <a href="https://raw.githubusercontent.com/hamiltoneyeinc/gowers-long-2inc-certs/main/paper/main.pdf">PDF</a>
         </li>
@@ -461,6 +419,7 @@
       </ul>
       <p>Dated release notes for the archive:</p>
       <ul class="archive-list">
+        <li><span class="pub-date">2026-12-18</span> <a href="/posts/ramsey-r68-n136-20261218/">Two explicit 136-vertex (6,8)-Ramsey graphs proving R(6,8) &ge; 137</a></li>
         <li><span class="pub-date">2026-12-18</span> <a href="/posts/forward-sampling-bounds-20261218/">Composition-sensitive lower bounds on forward sampling scheme density</a></li>
         <li><span class="pub-date">2026-12-18</span> <a href="/posts/simd-hash-heap-succ-20261218/">Engineering notes on three SIMD data-structure kernels</a></li>
         <li><span class="pub-date">2026-12-16</span> <a href="/posts/kernel-hack-audit-20261216/">Audit of Lean 4 benchmark statements</a></li>
