@@ -127,8 +127,9 @@
           Automated quality gates are meant to keep unreadable retinal photographs away from diabetic retinopathy
           models. I simulated three common optical problems of older eyes (tear-film irregularity, cataract
           straylight, and small-pupil defocus) on 1,744 Messidor-2 photographs and tested four open-weight models.
-          Under the milder simulated conditions, 53.2% to 72.4% of images still passed the gate, while sensitivity
-          across the five core conditions fell by 7.0 to 37.2 percentage points.
+          Under the milder simulated conditions, 53.2% to 72.4% of images still passed the gate. Across the five core
+          conditions, sensitivity fell by 7.0 to 37.2 percentage points in the full cohort (and 6.0 to 40.4 percentage
+          points in the paired quality-passing subset).
         </p>
         <p class="limits">
           <strong>Limits.</strong> The degradations are computer simulations, not paired clinical photographs. One
@@ -321,34 +322,14 @@
 
     <section id="method">
       <h2>How results are checked</h2>
-      <p>Each repository includes the code that tests its reported numbers. What a reader can rerun differs by project.</p>
+      <p>What a reader can rerun differs by project across scripts, formal proofs, and external contest ledgers.</p>
       <ul>
-        <li>
-          <strong>Result checks.</strong> Each repository includes scripts or machine-checked proofs that test the
-          reported results against the released files.
-        </li>
-        <li>
-          <strong>Partial replay.</strong> Some inputs are not public. Optics Statcheck withholds the raw article
-          files and private build receipts until authors have been contacted, so its corpus counts cannot be rebuilt
-          from the repository alone. Silent Zone replays from stored model scores, and a full rerun needs the
-          Messidor-2 images from their provider. The quantum-circuit contest entries in the archive publish scores,
-          digests, and links, but not solver code.
-        </li>
-        <li>
-          <strong>Full reproduction.</strong> Where every input is public, such as the Lean proof packages and SAT
-          certificates in the archive, the complete result can be rebuilt from source.
-        </li>
+        <li><strong>Result checks.</strong> Code repositories include scripts or machine-checked proofs that test computational results against released files, while quantum-circuit contest ledgers publish scores, digests, and links to external contest verifier bundles.</li>
+        <li><strong>Partial replay.</strong> Some inputs are not public. Optics Statcheck withholds raw article files and private build receipts until authors have been contacted, so its corpus counts cannot be rebuilt from the repository alone. Silent Zone replays from stored model scores, and a full rerun needs Messidor-2 images from their provider. Quantum-circuit contest entries in the archive publish scores, digests, and links, but not solver code.</li>
+        <li><strong>Full reproduction.</strong> Where every input is public, such as the Lean proof packages and SAT certificates in the archive, the complete result can be rebuilt from source.</li>
       </ul>
-      <p>
-        A passing check confirms a calculation. It does not confirm that the inputs, the model, or the
-        interpretation are right (see <a href="/#corrections">Corrections</a>), and it is not peer review or clinical
-        validation.
-      </p>
-      <p>
-        AI tools assisted with software implementation, verification scripting, and manuscript preparation. Every
-        reported result passed independent deterministic checks, and the author takes full responsibility for all
-        claims. In the formal-verification archive, AI tools also assisted with proof search and solver exploration.
-      </p>
+      <p>A passing check confirms a calculation. It does not confirm that the inputs, the model, or the interpretation are right (see <a href="/#corrections">Corrections</a>), and it is not peer review or clinical validation.</p>
+      <p>AI tools assisted with software implementation, verification scripting, and manuscript preparation. Formal and computational results were checked with deterministic scripts, proof checkers, or external contest verifiers where applicable; manuscript-only deductions and verification limits are noted in each paper, and the author takes full responsibility for all claims. In the formal-verification archive, AI tools also assisted with proof search and solver exploration.</p>
     </section>
 
     <section id="archive" class="quiet">
