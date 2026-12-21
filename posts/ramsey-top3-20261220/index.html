@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three Machine-Checked Ramsey Results: R(B6, B12) &le; 37, R(B3, B15) = 34 and R(3, 20) &ge; 113</title>
+  <meta name="description" content="Unified preprint and standalone verification kit establishing R(B6, B12) <= 37 purely in Lean 4, closing R(B3, B15) = 34 via Lean 4 reductions plus dual-encoder cake_lpr proofs across 2,836 roots, and exhibiting three pairwise non-isomorphic 112-vertex triangle-free witnesses for R(3, 20) >= 113.">
+  <meta name="citation_title" content="Three Machine-Checked Ramsey Results: R(B6, B12) <= 37, R(B3, B15) = 34 and R(3, 20) >= 113">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/20">
+  <meta name="citation_doi" content="10.5281/zenodo.25467818">
+  <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/ramsey-top3-20261220/ramsey-top3-2026-12_Hamilton_2026.pdf">
+  <meta name="citation_language" content="en">
+  <meta property="og:title" content="Three Machine-Checked Ramsey Results: R(B6, B12) <= 37, R(B3, B15) = 34 and R(3, 20) >= 113">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/ramsey-top3-20261220/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/ramsey-top3-20261220/visual_proof_card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Three Machine-Checked Ramsey Results: R(B6, B12) <= 37, R(B3, B15) = 34 and R(3, 20) >= 113",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton",
+      "sameAs": "https://orcid.org/0009-0007-5367-8615"
+    },
+    "datePublished": "2026-12-20",
+    "identifier": "https://doi.org/10.5281/zenodo.25467818",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://hamiltoneyeinc.github.io/posts/ramsey-top3-20261220/"
+  }
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 840px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #111; }
+    h1 { font-size: 1.65rem; line-height: 1.25; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.25rem; }
+    .meta { color: #444; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .card { width: 100%; border: 1px solid #ccc; border-radius: 4px; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+    th, td { border-top: 1px solid #ddd; padding: 0.5rem 0.6rem; text-align: left; }
+    th { border-top: 2px solid #222; border-bottom: 1px solid #222; }
+    code { background: #f4f6f8; padding: 0.15rem 0.3rem; border-radius: 3px; font-size: 0.88em; }
+    pre { background: #f4f6f8; padding: 0.9rem; overflow-x: auto; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Three Machine-Checked Ramsey Results: R(B<sub>6</sub>, B<sub>12</sub>) &le; 37, R(B<sub>3</sub>, B<sub>15</sub>) = 34 and R(3, 20) &ge; 113</h1>
+  <div class="meta">
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 20, 2026<br>
+    Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.25467818">doi:10.5281/zenodo.25467818</a> &middot;
+    Hexagon: <a href="https://hexagonmath.org/abs/2612.05195">2612.05195</a> &middot;
+    <a href="ramsey-top3-2026-12_Hamilton_2026.pdf">Preprint PDF</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/ramsey-top3-2026-12">Verification Repository</a> &middot;
+    Prior Day-1 Work: <a href="https://doi.org/10.5281/zenodo.25435254">10.5281/zenodo.25435254</a>
+  </div>
+
+  <img class="card" src="visual_proof_card.png" alt="Summary of three machine-checked Ramsey results: R(B6, B12) <= 37, R(B3, B15) = 34, and R(3, 20) >= 113">
+
+  <h2>Summary of Results</h2>
+  <table>
+    <thead>
+      <tr><th>Target</th><th>Prior Bound</th><th>New Result</th><th>Verification</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>R(B<sub>6</sub>, B<sub>12</sub>)</td><td>[36, 38]</td><td><strong>&le; 37</strong> ([36, 37], gap 1)</td><td>Pure-kernel Lean 4 (v4.33.1), 14 files, 0 SAT, 0 <code>sorry</code>, <code>leanchecker</code> PASS</td></tr>
+      <tr><td>R(B<sub>3</sub>, B<sub>15</sub>)</td><td>[34, 35]</td><td><strong>= 34</strong> (exact closure)</td><td>17-file Lean 4 reductions &amp; <code>Global6P2Kill</code> + dual zero-shared-code <code>cake_lpr</code> across all 2,836 roots (13,152 LRAT proofs); 33v LB witness credited to laserbear (2026)</td></tr>
+      <tr><td>R(3, 20)</td><td>&ge; 111 / &ge; 112</td><td><strong>&ge; 113</strong></td><td>Three pairwise non-isomorphic 112v triangle-free <code>graph6</code> witnesses (986/986/988 edges, |Aut| = 1, 3, 9, exact &alpha; = 19), dual C++20/C99 + Python verifiers, 18,648 mutant checks</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Standalone Local Verification</h2>
+  <p>Verify all checksums and exact clique/book bounds on the <code>graph6</code> witnesses using only the Python 3 standard library:</p>
+  <pre><code>sha256sum -c SHA256SUMS.txt
+python3 verify_all_witnesses.py --dir witnesses</code></pre>
+  <p>Replay both pure-kernel Lean 4.33.1 projects:</p>
+  <pre><code>(cd lean_b612 &amp;&amp; lake build BookRamsey612 &amp;&amp; lake env leanchecker BookRamsey612)
+(cd lean_sat_reductions &amp;&amp; lake build SATReductions &amp;&amp; lake env leanchecker SATReductions)</code></pre>
+
+  <h2>Attribution &amp; Scope</h2>
+  <p>For R(B<sub>3</sub>, B<sub>15</sub>) = 34, both the 33-vertex 194-edge tabu-search lower-bound witness (34, a four-edge spanning subgraph of the 198-edge 12-regular K<sub>4,3,3</sub> incidence graph) and the prior Lean 4 upper bound (35) are explicitly credited to laserbear (April / December 18, 2026, <code>leaps-in-bounds</code>). For R(B<sub>6</sub>, B<sub>12</sub>) &le; 37, the 35-vertex cyclic-block lower bound (36) narrowing the open interval to [36, 38] is likewise credited to laserbear (December 18, 2026). R(B<sub>3</sub>, B<sub>14</sub>) &le; 32 remains open and is not claimed as a theorem in this paper.</p>
+</body>
+</html>
