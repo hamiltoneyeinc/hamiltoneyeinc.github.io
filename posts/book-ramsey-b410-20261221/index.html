@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exact Determination of the Book Ramsey Number R(B4, B10) = 28</title>
+  <meta name="description" content="Machine-checked proof closing R(B4, B10) = 28 via pure-kernel Lean 4 structural and rerooting modules, 160,745 W17 and 10,739 exact Farkas certificates, dual zero-shared-code cake_lpr SAT proofs across all 49 surviving cubes, and an independently re-verified 27-vertex witness.">
+  <meta name="citation_title" content="Exact Determination of the Book Ramsey Number R(B4, B10) = 28">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/21">
+  <meta name="citation_doi" content="10.5281/zenodo.25504251">
+  <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/book-ramsey-b410-20261221/paper3-book-ramsey-b410-20261221.pdf">
+  <meta name="citation_language" content="en">
+  <meta property="og:title" content="Exact Determination of the Book Ramsey Number R(B4, B10) = 28">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/book-ramsey-b410-20261221/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/book-ramsey-b410-20261221/visual_proof_card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Exact Determination of the Book Ramsey Number R(B4, B10) = 28",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton",
+      "sameAs": "https://orcid.org/0009-0007-5367-8615"
+    },
+    "datePublished": "2026-12-21",
+    "identifier": "https://doi.org/10.5281/zenodo.25504251",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://hamiltoneyeinc.github.io/posts/book-ramsey-b410-20261221/"
+  }
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 840px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #111; }
+    h1 { font-size: 1.65rem; line-height: 1.25; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.25rem; }
+    .meta { color: #444; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .card { width: 100%; border: 1px solid #ccc; border-radius: 4px; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+    th, td { border-top: 1px solid #ddd; padding: 0.5rem 0.6rem; text-align: left; }
+    th { border-top: 2px solid #222; border-bottom: 1px solid #222; }
+    code { background: #f4f6f8; padding: 0.15rem 0.3rem; border-radius: 3px; font-size: 0.88em; }
+    pre { background: #f4f6f8; padding: 0.9rem; overflow-x: auto; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Exact Determination of the Book Ramsey Number R(B<sub>4</sub>, B<sub>10</sub>) = 28</h1>
+  <div class="meta">
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 21, 2026<br>
+    Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.25504251">doi:10.5281/zenodo.25504251</a> &middot;
+    Hexagon: <a href="https://hexagonmath.org/abs/2612.05623">2612.05623</a> &middot;
+    <a href="paper3-book-ramsey-b410-20261221.pdf">Preprint PDF</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/book-ramsey-b410">GitHub Repository (v1.0.0)</a> &middot;
+    <a href="/">Research Index</a>
+  </div>
+
+  <img class="card" src="visual_proof_card.png" alt="Summary of the exact determination of R(B4, B10) = 28 via Lean 4 rerooting, W17/Farkas certificates, dual cake_lpr SAT proofs, and 27-vertex witness verification">
+
+  <h2>Summary of Verification</h2>
+  <table>
+    <thead>
+      <tr><th>Component</th><th>Scope</th><th>Verification</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Pure-kernel Lean 4 modules</td><td><code>UniversalRamsey.lean</code>, <code>BurndownWeapons.lean</code>, <code>B410W17Sound.lean</code>, <code>B410Cube62Reroot.lean</code></td><td>Lean 4.33.1, 0 <code>sorry</code>, <code>leanchecker</code> PASS, standard axioms only (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>)</td></tr>
+      <tr><td>W17 &amp; Farkas reductions</td><td>160,745 W17 certificates + 10,739 exact integer Farkas certificates</td><td>Soundness proved in Lean 4; complete compressed certificate ledgers archived in <code>data/</code></td></tr>
+      <tr><td>Dual zero-shared-code SAT proofs</td><td>All 49 required surviving cubes (including cube #62 closed analytically via <code>B410Cube62Reroot.lean</code>)</td><td>Independent encodings (<code>b410_encA.py</code>, <code>b410_encB.py</code>), <code>cake_lpr</code> verified, positive SAT controls + corrupted-LRAT rejection + 6 sampled cold regenerations matching exact SHA-256 digests</td></tr>
+      <tr><td>Lower-bound witness</td><td>27-vertex (B<sub>4</sub>, B<sub>10</sub>)-free witness (<code>witness_b410_27v.g6</code>)</td><td>Independently re-verified across all 351 single-edge perturbations (<code>verifiers/verify_paper3_witness.py</code>)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Standalone Local Verification</h2>
+  <pre><code>sha256sum --strict -c SHA256SUMS
+python3 verifiers/verify_paper3_witness.py</code></pre>
+  <p>Both dual SAT encoders (<code>verifiers/b410_encA.py</code>, <code>verifiers/b410_encB.py</code>), the complete W17 and Farkas ledgers, the closed SAT/<code>cake_lpr</code> receipt ledger, and all four Lean 4.33.1 modules are included in the public repository and Zenodo archive.</p>
+
+  <h2>Attribution &amp; Scope</h2>
+  <p>The 27-vertex (B<sub>4</sub>, B<sub>10</sub>)-free lower-bound witness establishing R(B<sub>4</sub>, B<sub>10</sub>) &ge; 28 is explicitly credited to <code>yowayani517</code> (via <code>leaps-in-bounds</code>), and the prior upper bound R(B<sub>4</sub>, B<sub>10</sub>) &le; 29 is credited to <code>iFrav</code>. This work establishes the matching upper bound R(B<sub>4</sub>, B<sub>10</sub>) &le; 28 and closes the exact value R(B<sub>4</sub>, B<sub>10</sub>) = 28. This is a preprint and has not been peer reviewed. AI tools assisted with proof formalization, solver engineering, verification scripting, and manuscript preparation.</p>
+</body>
+</html>

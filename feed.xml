@@ -4,13 +4,37 @@
   <subtitle>Preprints, software, and corrections. None of the preprints has been peer reviewed.</subtitle>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-18T14:45:00-05:00</updated>
+  <updated>2026-12-21T15:50:00-05:00</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
     <email>christopherhamiltonresearch@gmail.com</email>
     <uri>https://orcid.org/0009-0007-5367-8615</uri>
   </author>
+
+  <entry>
+    <title>Exact Determination of the Book Ramsey Number R(B4, B10) = 28</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/book-ramsey-b410-20261221/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/book-ramsey-b410-20261221/</id>
+    <updated>2026-12-21T15:50:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Closes R(B4, B10) = 28 via pure-kernel Lean 4 structural and rerooting modules (including B410Cube62Reroot.lean), 160,745 W17 and 10,739 exact Farkas certificates, dual zero-shared-code cake_lpr SAT proofs across all 49 surviving cubes, and an independently re-verified 27-vertex lower-bound witness credited to yowayani517. DOI 10.5281/zenodo.25504251 (Hexagon 2612.05623).</summary>
+  </entry>
+
+  <entry>
+    <title>Exact Quadrilateral-Book and Even-Gap Book Ramsey Values with Pure-Kernel Lean 4 Proofs</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/book-and-c4-ramsey-20261221/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/book-and-c4-ramsey-20261221/</id>
+    <updated>2026-12-21T15:50:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Establishes R(C4, B15) = 25, R(C4, B17) = 28, R(C4, B19) = 30, R(C4, B20) = 31, R(B8, B14) &lt;= 45, and R(B10, B16) = 53 (pairing unconditional pure-kernel Lean 4 upper bounds with laserbear's Dec 18, 2026 52-vertex witness). DOI 10.5281/zenodo.25504249 (Hexagon 2612.05624).</summary>
+  </entry>
+
+  <entry>
+    <title>Three Machine-Checked Ramsey Results: R(B6, B12) &lt;= 37, R(B3, B15) = 34 and R(3, 20) &gt;= 113</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/ramsey-top3-20261220/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/ramsey-top3-20261220/</id>
+    <updated>2026-12-20T18:00:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Pure-kernel Lean 4 proof of R(B6, B12) &lt;= 37, hybrid Lean 4 + dual-encoder cake_lpr exact closure of R(B3, B15) = 34 across 2,836 roots, and three non-isomorphic 112v triangle-free witnesses proving R(3, 20) &gt;= 113. DOI 10.5281/zenodo.25467818 (Hexagon 2612.05195).</summary>
+  </entry>
 
   <entry>
     <title>Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) &gt;= 137</title>
