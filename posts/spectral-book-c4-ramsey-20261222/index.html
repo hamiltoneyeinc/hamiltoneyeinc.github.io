@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification</title>
+  <meta name="description" content="Unified preprint and Lean 4.33.1 formal verification archive determining 11 exact Ramsey numbers and 47 unconditional strict upper-bound improvements (50 Lean 4 upper bounds total) across gap-five book, even gap-six book, and quadrilateral-book Ramsey numbers.">
+  <meta name="citation_title" content="Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/22">
+  <meta name="citation_doi" content="10.5281/zenodo.25536723">
+  <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/Hamilton_2026_Spectral_Book_C4_Ramsey.pdf">
+  <meta name="citation_language" content="en">
+  <meta property="og:title" content="Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/visual_proof_card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton",
+      "sameAs": "https://orcid.org/0009-0007-5367-8615"
+    },
+    "datePublished": "2026-12-22",
+    "identifier": "https://doi.org/10.5281/zenodo.25536723",
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/"
+  }
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #111; }
+    h1 { font-size: 1.65rem; line-height: 1.25; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.25rem; }
+    .meta { color: #444; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .card { width: 100%; border: 1px solid #ccc; border-radius: 4px; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+    th, td { border-top: 1px solid #ddd; padding: 0.5rem 0.6rem; text-align: left; }
+    th { border-top: 2px solid #222; border-bottom: 1px solid #222; }
+    code { background: #f4f6f8; padding: 0.15rem 0.3rem; border-radius: 3px; font-size: 0.88em; }
+    pre { background: #f4f6f8; padding: 0.9rem; overflow-x: auto; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification</h1>
+  <div class="meta">
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 22, 2026<br>
+    Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.25536723">doi:10.5281/zenodo.25536723</a> &middot;
+    <a href="Hamilton_2026_Spectral_Book_C4_Ramsey.pdf">Preprint PDF (10 pages)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/spectral-book-c4-ramsey">GitHub Repository (v1.0.0)</a> &middot;
+    <code>leaps-in-bounds</code> PRs: <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/692">#692</a>, <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/693">#693</a> &middot;
+    <a href="/">Research Index</a>
+  </div>
+
+  <img class="card" src="visual_proof_card.png" alt="Summary of 11 exact Ramsey numbers and 47 unconditional strict upper-bound improvements across gap-five book, even gap-six book, and quadrilateral-book Ramsey numbers">
+
+  <h2>Summary of Results</h2>
+  <table>
+    <thead>
+      <tr><th>Family</th><th>Exact Values Determined</th><th>Lean 4 Upper Bounds</th><th>Lower-Bound Witness Basis</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Gap-five books <code>R(B<sub>m</sub>, B<sub>m+5</sub>)</code></td>
+        <td><strong>5 exact:</strong> <code>(8,13)=43</code>, <code>(10,15)=51</code>, <code>(13,18)=63</code>, <code>(15,20)=71</code>, <code>(18,23)=83</code></td>
+        <td><strong>37 strict improvements</strong> (<code>&le; 4m+11</code> for <code>m &isin; {7,8,9,10,13,15}</code> and all 31 non-square <code>4m+20</code> in <code>17 &le; m &le; 50</code>); narrows <code>R(B<sub>7</sub>,B<sub>12</sub>) &le; 39</code> and <code>R(B<sub>9</sub>,B<sub>14</sub>) &isin; {46,47}</code></td>
+        <td>External <code>laserbear</code> witnesses for <code>(8,13)</code>, <code>(10,15)</code>, and Royle&ndash;Holt <code>(9,14)</code>; archived dual-verified 2-block cyclic <code>graph6</code> witnesses for <code>(13,18)</code>, <code>(15,20)</code>, <code>(18,23)</code></td>
+      </tr>
+      <tr>
+        <td>Even gap-six books <code>R(B<sub>m</sub>, B<sub>m+6</sub>)</code></td>
+        <td><strong>3 exact:</strong> <code>(14,20)=69</code>, <code>(16,22)=77</code>, <code>(18,24)=85</code></td>
+        <td><strong>7 strict improvements</strong> (<code>&le; 4m+13</code> for <code>m &isin; {12,14,16,18,20,22,28}</code>)</td>
+        <td>Archived dual-verified orbit <code>graph6</code> witnesses (68v, 76v, 84v)</td>
+      </tr>
+      <tr>
+        <td>Quadrilateral-book <code>R(C<sub>4</sub>, B<sub>n</sub>)</code></td>
+        <td><strong>3 exact:</strong> <code>B<sub>29</sub>=42</code>, <code>B<sub>30</sub>=43</code>, <code>B<sub>31</sub>=44</code></td>
+        <td><strong>3 unconditional exact upper bounds</strong> + <strong>3 self-contained width-one windows</strong>: <code>B<sub>32</sub> &isin; {45,46}</code>, <code>B<sub>33</sub> &isin; {46,47}</code>, <code>B<sub>21</sub> &isin; {32,33}</code> (zero external star-Ramsey axioms)</td>
+        <td>Six kernel-verified ER(5) and PG(2,7) polarity subgraphs (31v&ndash;45v), also dual-verified in Python</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Standalone Local Verification</h2>
+  <p>Verify all SHA-256 digests and all twelve explicit <code>graph6</code> witness graphs using only the Python 3 standard library:</p>
+  <pre><code>sha256sum --strict -c SHA256SUMS
+env -i PATH=/usr/bin:/bin python3 scripts/verify_all.py</code></pre>
+  <p>Replay all 13 Lean 4.33.1 modules and external kernel checker (zero <code>sorry</code>, standard axioms <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code> only):</p>
+  <pre><code>lake build
+lake env leanchecker UniversalRamsey BurndownWeapons Gap5RegularScout C4Book29_30 C4Book31_32 C4Book32_33_21 Gap6ClosureEven Gap6ClosureEvenExt Gap5ClosureEven Gap5ClosureOdd Gap5ClosureOddExt Gap5ClosureExt2 Gap5ClosureExt3</code></pre>
+
+  <h2>Attribution &amp; Scope</h2>
+  <p>Matching 42-vertex (<code>B(8,13) &ge; 43</code>) and 50-vertex (<code>B(10,15) &ge; 51</code>) lower-bound witnesses are explicitly credited to <code>laserbear</code> (December 18, 2026); the 45-vertex <code>B(9,14) &ge; 46</code> witness is credited to the Gordon Royle and Derek Holt (2020) vertex-transitive census (DOI <code>10.5281/zenodo.4010122</code>), submitted by <code>laserbear</code>; <code>B(7,12) &ge; 37</code> on <code>leaps-in-bounds</code> <code>main</code> is credited to <code>iFrav</code> and <code>himin397</code>; and six overlapping catalogued lower bounds (including <code>R(B<sub>7</sub>, B<sub>12</sub>) &ge; 38</code>) were withdrawn upon detecting pending <code>leaps-in-bounds</code> PR #668 by <code>akfldk1028</code>. Shifted fifth-moment polynomial bounds in the <code>C<sub>4</sub></code>-book modules draw methodological inspiration from <code>zach7036/c4-star-ramsey</code> while proving every theorem self-contained inside Lean 4 / Mathlib. This is a preprint and has not been peer reviewed. AI tools assisted with proof formalization, verification scripting, and manuscript preparation.</p>
+</body>
+</html>

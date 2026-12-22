@@ -4,13 +4,21 @@
   <subtitle>Preprints, software, and corrections. None of the preprints has been peer reviewed.</subtitle>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-21T15:50:00-05:00</updated>
+  <updated>2026-12-22T12:20:00-05:00</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
     <email>christopherhamiltonresearch@gmail.com</email>
     <uri>https://orcid.org/0009-0007-5367-8615</uri>
   </author>
+
+  <entry>
+    <title>Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/</id>
+    <updated>2026-12-22T12:20:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Determines 11 exact Ramsey numbers (R(B8,B13)=43, R(B10,B15)=51 with laserbear lower bounds; R(B13,B18)=63, R(B15,B20)=71, R(B18,B23)=83, R(B14,B20)=69, R(B16,B22)=77, R(B18,B24)=85; R(C4,B29)=42, R(C4,B30)=43, R(C4,B31)=44) and 47 unconditional strict upper-bound improvements (50 Lean 4.33.1 upper bounds total) with 12 archived dual-verified graph6 witnesses. DOI 10.5281/zenodo.25536723.</summary>
+  </entry>
 
   <entry>
     <title>Exact Determination of the Book Ramsey Number R(B4, B10) = 28</title>
