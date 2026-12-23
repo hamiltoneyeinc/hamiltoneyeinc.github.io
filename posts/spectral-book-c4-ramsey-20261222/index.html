@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification</title>
-  <meta name="description" content="Unified preprint and Lean 4.33.1 formal verification archive determining 11 exact Ramsey numbers and 47 unconditional strict upper-bound improvements (50 Lean 4 upper bounds total) across gap-five book, even gap-six book, and quadrilateral-book Ramsey numbers.">
+  <meta name="description" content="Unified preprint v1.1.0 and Lean 4.33.1 formal verification archive establishing 9 new exact Ramsey numbers (+ 2 independent derivations of R(B8,B13)=43 and R(B10,B15)=51 credited to latenights054, DOI 10.5281/zenodo.25510270) and 45 new unconditional strict upper-bound improvements (50 Lean 4 upper bounds total).">
   <meta name="citation_title" content="Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification">
   <meta name="citation_author" content="Hamilton, Christopher">
   <meta name="citation_author_orcid" content="0009-0007-5367-8615">
   <meta name="citation_publication_date" content="2026/12/22">
-  <meta name="citation_doi" content="10.5281/zenodo.25536723">
+  <meta name="citation_doi" content="10.5281/zenodo.25579406">
   <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/Hamilton_2026_Spectral_Book_C4_Ramsey.pdf">
   <meta name="citation_language" content="en">
   <meta property="og:title" content="Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification">
@@ -27,7 +27,8 @@
       "sameAs": "https://orcid.org/0009-0007-5367-8615"
     },
     "datePublished": "2026-12-22",
-    "identifier": "https://doi.org/10.5281/zenodo.25536723",
+    "version": "1.1.0",
+    "identifier": "https://doi.org/10.5281/zenodo.25579406",
     "license": "https://opensource.org/licenses/MIT",
     "url": "https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/"
   }
@@ -48,10 +49,11 @@
 <body>
   <h1>Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification</h1>
   <div class="meta">
-    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 22, 2026<br>
-    Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.25536723">doi:10.5281/zenodo.25536723</a> &middot;
-    <a href="Hamilton_2026_Spectral_Book_C4_Ramsey.pdf">Preprint PDF (10 pages)</a> &middot;
-    <a href="https://github.com/hamiltoneyeinc/spectral-book-c4-ramsey">GitHub Repository (v1.0.0)</a> &middot;
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 22, 2026 (<strong>v1.1.0</strong>, updated December 23, 2026)<br>
+    Zenodo Permanent DOI (v1.1.0): <a href="https://doi.org/10.5281/zenodo.25579406">doi:10.5281/zenodo.25579406</a> (All versions: <a href="https://doi.org/10.5281/zenodo.25536722">10.5281/zenodo.25536722</a>) &middot;
+    <a href="https://hexagonmath.org/abs/2612.06125">Hexagon 2612.06125</a> &middot;
+    <a href="Hamilton_2026_Spectral_Book_C4_Ramsey.pdf">Preprint PDF (11 pages)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/spectral-book-c4-ramsey/tree/v1.1.0">GitHub Repository (v1.1.0)</a> &middot;
     <code>leaps-in-bounds</code> PRs: <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/692">#692</a>, <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/693">#693</a> &middot;
     <a href="/">Research Index</a>
   </div>
@@ -66,7 +68,7 @@
     <tbody>
       <tr>
         <td>Gap-five books <code>R(B<sub>m</sub>, B<sub>m+5</sub>)</code></td>
-        <td><strong>5 exact:</strong> <code>(8,13)=43</code>, <code>(10,15)=51</code>, <code>(13,18)=63</code>, <code>(15,20)=71</code>, <code>(18,23)=83</code></td>
+        <td><strong>3 new exact</strong> (<code>(13,18)=63</code>, <code>(15,20)=71</code>, <code>(18,23)=83</code>) + <strong>2 independent</strong> (<code>(8,13)=43</code>, <code>(10,15)=51</code>, priority credited to <code>latenights054</code>, DOI <a href="https://doi.org/10.5281/zenodo.25510270">10.5281/zenodo.25510270</a>)</td>
         <td><strong>37 strict improvements</strong> (<code>&le; 4m+11</code> for <code>m &isin; {7,8,9,10,13,15}</code> and all 31 non-square <code>4m+20</code> in <code>17 &le; m &le; 50</code>); narrows <code>R(B<sub>7</sub>,B<sub>12</sub>) &le; 39</code> and <code>R(B<sub>9</sub>,B<sub>14</sub>) &isin; {46,47}</code></td>
         <td>External <code>laserbear</code> witnesses for <code>(8,13)</code>, <code>(10,15)</code>, and Royle&ndash;Holt <code>(9,14)</code>; archived dual-verified 2-block cyclic <code>graph6</code> witnesses for <code>(13,18)</code>, <code>(15,20)</code>, <code>(18,23)</code></td>
       </tr>
@@ -93,7 +95,8 @@ env -i PATH=/usr/bin:/bin python3 scripts/verify_all.py</code></pre>
   <pre><code>lake build
 lake env leanchecker UniversalRamsey BurndownWeapons Gap5RegularScout C4Book29_30 C4Book31_32 C4Book32_33_21 Gap6ClosureEven Gap6ClosureEvenExt Gap5ClosureEven Gap5ClosureOdd Gap5ClosureOddExt Gap5ClosureExt2 Gap5ClosureExt3</code></pre>
 
-  <h2>Attribution &amp; Scope</h2>
+  <h2>Attribution &amp; Priority Update (v1.1.0)</h2>
+  <p><strong>Priority credit (v1.1.0):</strong> The exact values <code>R(B<sub>8</sub>, B<sub>13</sub>) = 43</code> and <code>R(B<sub>10</sub>, B<sub>15</sub>) = 51</code> were previously established by <code>latenights054</code> (DOI <a href="https://doi.org/10.5281/zenodo.25510270">10.5281/zenodo.25510270</a>, published December 22, 2026 at 02:08:10 UTC, 15 hours before our v1.0.0 release) using <code>laserbear</code>&rsquo;s lower witnesses; our Lean proofs are retained as independent derivations and excluded from novelty claims. Subsequent to v1.0.0, Adam Henriksson (DOIs <a href="https://doi.org/10.5281/zenodo.25566031">10.5281/zenodo.25566031</a> and <a href="https://doi.org/10.5281/zenodo.25566059">10.5281/zenodo.25566059</a>) constructed 17 cyclic lower witnesses combining with our v1.0.0 upper bounds to yield 17 additional exact book Ramsey numbers.</p>
   <p>Matching 42-vertex (<code>B(8,13) &ge; 43</code>) and 50-vertex (<code>B(10,15) &ge; 51</code>) lower-bound witnesses are explicitly credited to <code>laserbear</code> (December 18, 2026); the 45-vertex <code>B(9,14) &ge; 46</code> witness is credited to the Gordon Royle and Derek Holt (2020) vertex-transitive census (DOI <code>10.5281/zenodo.4010122</code>), submitted by <code>laserbear</code>; <code>B(7,12) &ge; 37</code> on <code>leaps-in-bounds</code> <code>main</code> is credited to <code>iFrav</code> and <code>himin397</code>; and six overlapping catalogued lower bounds (including <code>R(B<sub>7</sub>, B<sub>12</sub>) &ge; 38</code>) were withdrawn upon detecting pending <code>leaps-in-bounds</code> PR #668 by <code>akfldk1028</code>. Shifted fifth-moment polynomial bounds in the <code>C<sub>4</sub></code>-book modules draw methodological inspiration from <code>zach7036/c4-star-ramsey</code> while proving every theorem self-contained inside Lean 4 / Mathlib. This is a preprint and has not been peer reviewed. AI tools assisted with proof formalization, verification scripting, and manuscript preparation.</p>
 </body>
 </html>
