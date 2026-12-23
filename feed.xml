@@ -4,13 +4,21 @@
   <subtitle>Preprints, software, and corrections. None of the preprints has been peer reviewed.</subtitle>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-22T12:20:00-05:00</updated>
+  <updated>2026-12-23T11:35:00-05:00</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
     <email>christopherhamiltonresearch@gmail.com</email>
     <uri>https://orcid.org/0009-0007-5367-8615</uri>
   </author>
+
+  <entry>
+    <title>Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/</id>
+    <updated>2026-12-23T11:35:00-05:00</updated>
+    <summary>Archive, outside eye care. Three-part preprint series v1.0.0 (8p unified compendium + standalone Parts I, II, III), not yet peer reviewed. Backed by 45 zero-sorry Lean 4.33.1 modules, 9 dual-verified graph6 witnesses, dual cake_lpr LRAT proofs of R(C4, B21) = 32, negative resolution of FRS 1978 Problem 1 for every remaining open prime power q &gt;= 7, q != 11 (density 1), composite Mersenne exact closures, R(C4, B41) = 56, off-diagonal Book/SRG rigidity theorems, and 11 unconditional pure-kernel classical/multicolor lower-bound records (R(5,14)&gt;=277, R(3,3,14)&gt;=277, R(5,15)&gt;=313, R(5,16)&gt;=355, R(5,18)&gt;=427, R(5,19)&gt;=469, R(5,22)&gt;=625, R(5,23)&gt;=661, R(7,17)&gt;=736, R(7,22)&gt;=1261, R(7,23)&gt;=1256). DOI 10.5281/zenodo.25574630.</summary>
+  </entry>
 
   <entry>
     <title>Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification</title>

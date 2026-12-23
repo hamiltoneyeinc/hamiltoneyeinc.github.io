@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds</title>
+  <meta name="description" content="Three-part pure-mathematics preprint series (8-page unified compendium plus standalone Parts I, II, and III) backed by 45 zero-sorry Lean 4.33.1 modules, 9 dual-verified graph6 witnesses, dual cake_lpr LRAT refutations for R(C4, B21) = 32, negative resolution of FRS 1978 Problem 1 for every remaining prime power q >= 7, q != 11, and 11 unconditional pure-kernel classical/multicolor lower-bound records.">
+  <meta name="citation_title" content="Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/23">
+  <meta name="citation_doi" content="10.5281/zenodo.25574630">
+  <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/Hamilton_2026_Formal_Ramsey_Three_Families.pdf">
+  <meta name="citation_language" content="en">
+  <meta property="og:title" content="Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/">
+  <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/visual_proof_card.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton",
+      "sameAs": "https://orcid.org/0009-0007-5367-8615"
+    },
+    "datePublished": "2026-12-23",
+    "identifier": "https://doi.org/10.5281/zenodo.25574630",
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/"
+  }
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 880px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #111; }
+    h1 { font-size: 1.65rem; line-height: 1.25; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.25rem; }
+    .meta { color: #444; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .card { width: 100%; border: 1px solid #ccc; border-radius: 4px; margin: 1rem 0; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+    th, td { border-top: 1px solid #ddd; padding: 0.5rem 0.6rem; text-align: left; vertical-align: top; }
+    th { border-top: 2px solid #222; border-bottom: 2px solid #222; }
+    code { background: #f4f6f8; padding: 0.15rem 0.3rem; border-radius: 3px; font-size: 0.88em; }
+    pre { background: #f4f6f8; padding: 0.9rem; overflow-x: auto; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds</h1>
+  <div class="meta">
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 23, 2026<br>
+    Zenodo Permanent DOI: <a href="https://doi.org/10.5281/zenodo.25574630">doi:10.5281/zenodo.25574630</a> (All versions: <a href="https://doi.org/10.5281/zenodo.25574629">10.5281/zenodo.25574629</a>) &middot;
+    <a href="https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026">GitHub Repository (v1.0.0)</a> &middot;
+    <a href="/">Research Index</a><br>
+    PDFs:
+    <a href="Hamilton_2026_Formal_Ramsey_Three_Families.pdf">Unified Compendium (8 pages)</a> &middot;
+    <a href="Paper1_Quadrilateral_Book_Ramsey.pdf">Part I: C<sub>4</sub>-Book (3p)</a> &middot;
+    <a href="Paper2_OffDiagonal_Book_SRG_Rigidity.pdf">Part II: Book &amp; SRG (3p)</a> &middot;
+    <a href="Paper3_Universal_Copy_Lift_Ramsey_Lower_Bounds.pdf">Part III: Copy-Lift Records (3p)</a>
+  </div>
+
+  <img class="card" src="visual_proof_card.png" alt="Summary of Formal Ramsey Theory Across Three Families: 45 zero-sorry Lean 4.33.1 modules, R(C4, B21)=32, FRS 1978 Problem 1 negative resolution for all prime powers q >= 7, q != 11, and 11 unconditional pure-kernel classical/multicolor lower-bound records.">
+
+  <h2>Series Summary</h2>
+  <table>
+    <thead>
+      <tr><th>Part</th><th>Lean 4.33.1 Modules</th><th>Principal Machine-Checked Results</th><th>Explicit Status &amp; Scope Boundaries</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Part I</strong><br>Quadrilateral&ndash;Book<br><code>R(C<sub>4</sub>, B<sub>n</sub>)</code></td>
+        <td>17 modules</td>
+        <td>
+          Resolves Problem 1 of Faudree&ndash;Rousseau&ndash;Sheehan (1978) in the negative for every remaining open prime power <code>q &ge; 7, q &ne; 11</code> (<code>R(C<sub>4</sub>, B<sub>q&sup2;&minus;q+1</sub>) &le; q&sup2;+q+3</code>) with natural density 1 across all integers <code>q</code>;
+          proves <code>R(C<sub>4</sub>, B<sub>21</sub>) = 32</code> (pure-kernel Lean case tree + dual-encoding CaDiCaL/<code>cake_lpr</code> UNSAT proofs);
+          formalizes Li&ndash;Lin&ndash;Peng (2023) polarity deletions and extends to even-prime-power <code>k = 1</code> boundary, new composite Mersenne exact closures (<code>B<sub>210</sub> = 241</code>, <code>B<sub>3906</sub> = 4033</code>, <code>B<sub>64770</sub> = 65281</code>), new exact value <code>R(C<sub>4</sub>, B<sub>41</sub>) = 56</code>, and 6 new lower bounds (<code>B<sub>35</sub> &ge; 48</code> through <code>B<sub>46</sub> &ge; 61</code>).
+        </td>
+        <td>
+          <code>q = 4</code> credited to Tse and <code>q = 5</code> to companion preprint <a href="https://doi.org/10.5281/zenodo.25536723">10.5281/zenodo.25536723</a>. Sole prime-power exception <code>q = 11</code> (<code>R(C<sub>4</sub>, B<sub>111</sub>) &le; 135</code>) reduced to an exact 45-triple lift excluding 5- and 7-cycle defect quotients; remains open.
+        </td>
+      </tr>
+      <tr>
+        <td><strong>Part II</strong><br>Off-Diagonal Book &amp; SRG Rigidity<br><code>R(B<sub>m</sub>, B<sub>n</sub>)</code></td>
+        <td>16 modules</td>
+        <td>
+          All-gap density-1 regular-coloring exclusions; unconditional gap-3 upper bounds for non-square <code>m + 2</code>; unique gap-4 regularity (<code>m = 66</code>); complete gap-5 mod-4 exclusions and square degree-loss windows (<code>m &isin; {20, 31, 44}</code>); Fermat-prime and prime-pair SRG global uniqueness; degree bounds for <code>B(3, 14)</code> and <code>B(2, n)</code> (sharp for odd <code>n &ge; 3</code>); odd gap-6 spectral exclusions eliminating <code>h = 3</code> at <code>N = 41</code> (<code>B(7, 13)</code>) and constraining <code>N = 49, h = 3</code> (<code>B(9, 15)</code>); archived C99 2-block enumerator ruling out 13 symmetry classes across 6 open Book targets.
+        </td>
+        <td>
+          <code>R(B<sub>3</sub>, B<sub>14</sub>) &le; 32</code>, <code>R(B<sub>7</sub>, B<sub>13</sub>) &le; 41</code>, and <code>R(B<sub>9</sub>, B<sub>15</sub>) &le; 49</code> remain open. <code>R(B<sub>4</sub>, B<sub>9</sub>) = 27</code> is credited to <code>tre1d</code> (December 3, 2026) and excluded from novelty claims.
+        </td>
+      </tr>
+      <tr>
+        <td><strong>Part III</strong><br>Copy-Lift Lower Bounds &amp; Deletion Surgery<br><code>R(s, t)</code>, <code>R(3, 3, t)</code></td>
+        <td>12 modules<br>(37 source files)</td>
+        <td>
+          Zero-deletion odd-<code>s</code> 5-copy lifts, 6-copy multicolor lifts, and ordered-pentagon / anti-heptagon deletion surgery establishing <strong>11 unconditional pure-kernel world-record lower bounds</strong> over live December 23, 2026 <code>ramseygraphs.org</code> tables and <code>/new</code>:
+          <code>R(5,14) &ge; 277</code> (+10), <code>R(3,3,14) &ge; 277</code> (+6), <code>R(5,15) &ge; 313</code> (+12 vs. W. Mitchell 301; +21 vs. table 292), <code>R(5,16) &ge; 355</code> (+32), <code>R(5,18) &ge; 427</code> (+31), <code>R(5,19) &ge; 469</code> (+48), <code>R(5,22) &ge; 625</code> (+84), <code>R(5,23) &ge; 661</code> (+50), <code>R(7,17) &ge; 736</code> (first pure-kernel proof matching pending unchecked <code>7-17-735-1</code> by Byungkun Jang), <code>R(7,22) &ge; 1261</code> (+35 vs. step-rule 1226), and <code>R(7,23) &ge; 1256</code> (<code>&ge; 1261</code> by monotonicity), plus 10 unconditional beyond-table multicolor bounds up to 9,072 vertices.
+        </td>
+        <td>
+          Three explicit-hypothesis cited-base records (<code>R(5,26) &ge; 717</code> assuming <code>&alpha;(G<sub>140</sub>) &lt; 23</code>; <code>R(7,23) &ge; 1291</code> assuming <code>&alpha;(G<sub>258</sub>) &lt; 20</code>; <code>R(7,24) &ge; 1331</code> assuming <code>&alpha;(G<sub>266</sub>) &lt; 21</code>) are strictly separated as Tier B. All 20 tied or dominated synthesis corollaries are explicitly disclosed.
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Clean-Room Local Verification</h2>
+  <p>Verify all 113 archived file digests, pinned verification receipts, all 9 Part I <code>graph6</code> witnesses, both dual <code>cake_lpr</code> receipts, and Lean source hygiene using only the Python 3 standard library:</p>
+  <pre><code>sha256sum --strict -c SHA256SUMS
+env -i PATH=/usr/bin:/bin python3 -B -OO scripts/verify_all.py</code></pre>
+  <p>Replay all 45 Lean 4.33.1 modules and external kernel verification (zero <code>sorry</code>, zero <code>native_decide</code>, standard axioms <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code> only):</p>
+  <pre><code>lake build
+lake env leanchecker C4Paper1MasterSynthesis C4Q11DeepObstructions BookPaper2MasterSynthesis OddGap6Exact41And49 ClassicalR5_26AndPaper3Synthesis</code></pre>
+
+  <h2>Attribution &amp; Disclosure</h2>
+  <p>Base Ramsey witness graphs lifted in Part III are credited to G. Exoo (2013), A. Nagda, P. Raghavan, and A. Thakurta, M. Kolodyazhny, S. Coniglio et al., Charlie (Hok Pun) Yu, <code>jamesal1</code>, and <code>ste-al</code>; live December 23, 2026 baselines credit Kuznetsov, Beisel, W. Mitchell, Byungkun Jang, Su Wenlong, Luo Haipeng, Dauth, Angeltveit&ndash;McKay, and Radziszowski (DS1 Rev. 18). Book and C<sub>4</sub>-book baselines credit Faudree&ndash;Rousseau&ndash;Sheehan, Li&ndash;Lin&ndash;Peng, Tse, Boza&ndash;Radziszowski, <code>zach7036</code>, Nikiforov&ndash;Rousseau, Lidick&yacute; et al., Wesley, <code>laserbear</code>, Royle&ndash;Holt, <code>iFrav</code>, <code>himin397</code>, <code>akfldk1028</code>, and <code>tre1d</code>. This is a preprint series and has not been peer reviewed. AI tools assisted with proof formalization, witness search, verification scripting, and manuscript preparation; the author takes full responsibility for all claims.</p>
+</body>
+</html>
