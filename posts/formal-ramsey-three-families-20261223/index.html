@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds</title>
-  <meta name="description" content="Three-part pure-mathematics preprint series v1.1.0 (9-page unified compendium plus standalone Parts I, II, and III of 4 pages each) backed by 45 zero-sorry Lean 4.33.1 modules, 9 dual-verified graph6 witnesses, reproducible two-encoding cake_lpr LRAT proofs of R(C4, B21) = 32, negative resolution of FRS 1978 Problem 1 for every remaining prime power q >= 7 except q = 11, and 47 copy-lift formalizations (zero Part III numerical records claimed).">
+  <meta name="description" content="Three-part pure-mathematics preprint series v1.2.0 (11-page unified compendium plus standalone Parts I [5p], II [4p], and III [4p]) backed by 45 zero-sorry Lean 4.33.1 modules (79 byte-identical files) and 9 dual-verified graph6 witnesses. Explicitly publishes preexisting Lean C4-book advances in C4OddBooks.lean, C4MersenneAndExact41.lean, and C4BookOffset2And4Infinite.lean, and reconciles all prior-art attributions crediting Luis Boza (10.5281/zenodo.22086492), Furedi, Firke et al., Chen-Zhong, Kazuya H, J. Yong, tre1d, Beisel, jamesal1, W. Mitchell, and B. Jang.">
   <meta name="citation_title" content="Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds">
   <meta name="citation_author" content="Hamilton, Christopher">
   <meta name="citation_author_orcid" content="0009-0007-5367-8615">
   <meta name="citation_publication_date" content="2026/12/23">
-  <meta name="citation_doi" content="10.5281/zenodo.25579345">
+  <meta name="citation_doi" content="10.5281/zenodo.25657401">
   <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/Hamilton_2026_Formal_Ramsey_Three_Families.pdf">
   <meta name="citation_language" content="en">
-  <meta property="og:title" content="Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds">
+  <meta property="og:title" content="Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds (v1.2.0)">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/">
   <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/visual_proof_card.png">
@@ -27,8 +27,9 @@
       "sameAs": "https://orcid.org/0009-0007-5367-8615"
     },
     "datePublished": "2026-12-23",
-    "version": "1.1.0",
-    "identifier": "https://doi.org/10.5281/zenodo.25579345",
+    "dateModified": "2026-12-26",
+    "version": "1.2.0",
+    "identifier": "https://doi.org/10.5281/zenodo.25657401",
     "license": "https://opensource.org/licenses/MIT",
     "url": "https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/"
   }
@@ -49,70 +50,57 @@
 <body>
   <h1>Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds</h1>
   <div class="meta">
-    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 23, 2026 (<strong>v1.1.0</strong>)<br>
-    Zenodo Permanent DOI (v1.1.0): <a href="https://doi.org/10.5281/zenodo.25579345">doi:10.5281/zenodo.25579345</a> (All versions: <a href="https://doi.org/10.5281/zenodo.25574629">10.5281/zenodo.25574629</a>) &middot;
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 23, 2026 (<strong>v1.2.0</strong>, updated December 26, 2026)<br>
+    Zenodo Permanent DOI (v1.2.0): <a href="https://doi.org/10.5281/zenodo.25657401">doi:10.5281/zenodo.25657401</a> (All versions: <a href="https://doi.org/10.5281/zenodo.25574629">10.5281/zenodo.25574629</a>) &middot;
     <a href="https://hexagonmath.org/abs/2612.06640">Hexagon 2612.06640</a> &middot;
-    <a href="https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026/tree/v1.1.0">GitHub Repository (v1.1.0)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/formal-ramsey-three-families-2026/tree/v1.2.0">GitHub Repository (v1.2.0)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/c4-b111-lift45-addendum">q = 11 Hybrid Addendum</a> (<a href="https://doi.org/10.5281/zenodo.25657402">v1.1.0</a>) &middot;
     <a href="/">Research Index</a><br>
     PDFs:
-    <a href="Hamilton_2026_Formal_Ramsey_Three_Families.pdf">Unified Compendium (9 pages)</a> &middot;
-    <a href="Paper1_Quadrilateral_Book_Ramsey.pdf">Part I: C<sub>4</sub>-Book (4p)</a> &middot;
+    <a href="Hamilton_2026_Formal_Ramsey_Three_Families.pdf">Unified Compendium (11 pages)</a> &middot;
+    <a href="Paper1_Quadrilateral_Book_Ramsey.pdf">Part I: C<sub>4</sub>-Book (5p)</a> &middot;
     <a href="Paper2_OffDiagonal_Book_SRG_Rigidity.pdf">Part II: Book &amp; SRG (4p)</a> &middot;
     <a href="Paper3_Formal_Ramsey_Copy_Constructions.pdf">Part III: Copy-Lift Formalizations (4p)</a>
   </div>
 
-  <img class="card" src="visual_proof_card.png" alt="Summary of Formal Ramsey Theory Across Three Families (v1.1.0): 45 zero-sorry Lean 4.33.1 modules, R(C4, B21)=32 via two CNF encodings, FRS 1978 Problem 1 negative resolution for every remaining prime power q >= 7 except q = 11, and 47 copy-lift formalizations.">
+  <img class="card" src="visual_proof_card.png" alt="Summary of Formal Ramsey Theory Across Three Families (v1.2.0): 45 zero-sorry Lean 4.33.1 modules (79 byte-identical files), newly published odd sub0/sub1 and EvenT4 C4-book advances, full Boza and prior-art reconciliation, Book/SRG rigidity, and 47 copy-lift formalizations.">
 
-  <h2>Series Summary (v1.1.0)</h2>
+  <h2>Series Summary (v1.2.0)</h2>
   <table>
     <thead>
-      <tr><th>Part</th><th>Lean 4.33.1 Modules</th><th>Principal Machine-Checked Results</th><th>Explicit Status &amp; Scope Boundaries</th></tr>
+      <tr><th>Part</th><th>Lean 4.33.1 Modules</th><th>Principal Machine-Checked Results</th><th>Explicit Status &amp; Prior-Art Scope</th></tr>
     </thead>
     <tbody>
       <tr>
         <td><strong>Part I</strong><br>Quadrilateral&ndash;Book<br><code>R(C<sub>4</sub>, B<sub>n</sub>)</code></td>
         <td>17 modules</td>
-        <td>
-          Resolves Problem 1 of Faudree&ndash;Rousseau&ndash;Sheehan (1978) in the negative for every remaining open prime power <code>q &ge; 7</code> except <code>q = 11</code> (<code>R(C<sub>4</sub>, B<sub>q&sup2;&minus;q+1</sub>) &le; q&sup2;+q+3</code>) with natural density 1 across all integers <code>q</code>;
-          proves <code>R(C<sub>4</sub>, B<sub>21</sub>) = 32</code> (pure-kernel Lean case tree + two distinct CNF encodings solved by CaDiCaL and verified by <code>cake_lpr</code>, with deterministic CNF generators reproducing all 37 CNFs byte-for-byte);
-          formalizes Li&ndash;Lin&ndash;Peng (2023) polarity deletions and extends to even-prime-power <code>k = 1</code> boundary, new composite Mersenne exact closures (<code>B<sub>210</sub> = 241</code>, <code>B<sub>3906</sub> = 4033</code>, <code>B<sub>64770</sub> = 65281</code>), universal Reiman-type bound, new exact value <code>R(C<sub>4</sub>, B<sub>41</sub>) = 56</code>, and 6 new lower bounds (<code>B<sub>35</sub> &ge; 48</code> through <code>B<sub>46</sub> &ge; 61</code>).
-        </td>
-        <td>
-          <code>q = 4</code> credited to Tse and <code>q = 5</code> to companion preprint <a href="https://doi.org/10.5281/zenodo.25579406">10.5281/zenodo.25579406</a>. Sole remaining prime-power exception <code>q = 11</code> (<code>R(C<sub>4</sub>, B<sub>111</sub>) &le; 135</code>) excludes defect-cycle counts <code>c = 5, 7</code> and all 27-cycles and reduces via <code>Lift45</code> to 45 triangles or 5 triangles + 20 hexagons; remains open.
-        </td>
+        <td><strong>Newly published preexisting Lean advances (archived since Dec 23 v1.0.0 16:31 UTC):</strong> (1) Infinite odd <code>sub1</code> family <code>r_c4_book_sub1_le</code> (<code>q &ge; 9</code>, <code>R(C<sub>4</sub>, B<sub>q&sup2;&minus;q&minus;1</sub>) &le; q&sup2;+q</code>; paired with [ZhaCC3] + Boza Prop. 3.4 gives <code>B<sub>71</sub> = 90</code>, <code>B<sub>109</sub> = 132</code>, <code>B<sub>155</sub> = 182</code>); (2) Uncovered odd <code>sub0</code> gap <code>9 &le; q &le; 189</code> (<code>r_c4_b72_eq_91</code>, <code>r_c4_b110_eq_133</code>, <code>r_c4_b156_eq_183</code>, 41 non-Mersenne odd prime powers <code>17 &le; q &le; 181</code>, and Mersenne <code>q &isin; {15, 31, 63, 127}</code> including composite <code>r_c4_b210_eq_241</code> and <code>r_c4_b3906_eq_4033</code>, filling the F&uuml;redi 1988 <code>q &le; 190</code> gap); (3) Infinite relative-density-zero uncovered <code>EvenT4</code> complement (<code>r_c4_book_even_t4_band_le</code>) beyond Alcantara Thm. 2 + Boza Cor. 3.2. Also provides direct Lean formalizations/confirmations of <code>R(C<sub>4</sub>, B<sub>21</sub>) = 32</code> (Lean + two-encoding <code>cake_lpr</code>), <code>R(C<sub>4</sub>, B<sub>41</sub>) = 56</code>, FRS <code>q &ne; 11</code>, <code>AllT2</code>, <code>t = 3</code>, <code>Lift45</code> reduction at <code>q = 11</code>, universal Reiman bound, and polarity deletions.</td>
+        <td>Full reconciliation with Luis Boza (Aug 24, 2026, <a href="https://doi.org/10.5281/zenodo.22086492">10.5281/zenodo.22086492</a>), F&uuml;redi (1988), Firke et al. (2013), Waddle, Yi Yu, Kawane, Alcantara, Jain, Notario, and Chen&ndash;Zhong (Dec 23 unrefereed, noting same-day independent <code>sub0</code>/<code>sub1</code>/Mersenne arguments and <code>B<sub>111</sub> = 134</code>). Zero new finite lower bounds claimed among <code>B<sub>35..37</sub>, B<sub>44..46</sub></code> (4 tie Boza; 2 weaker). Subsequent Dec 25 hybrid <code>Lift45</code> addendum (<a href="https://doi.org/10.5281/zenodo.25657402">v1.1.0</a>) proves <code>R(C<sub>4</sub>, B<sub>111</sub>) &le; 135</code> independently.</td>
       </tr>
       <tr>
         <td><strong>Part II</strong><br>Off-Diagonal Book &amp; SRG Rigidity<br><code>R(B<sub>m</sub>, B<sub>n</sub>)</code></td>
         <td>16 modules</td>
-        <td>
-          All-gap density-1 regular-coloring exclusions; independent re-formalization of Kazuya H&rsquo;s (<code>NeoKazuya</code>, PR #203, Dec 2, 2026) gap-3 non-square theorem and forced regularity within our Goodman-variance framework; unique gap-4 regularity (<code>m = 66</code>); complete gap-5 regular exclusions for <code>m &ne; 1 (mod 4)</code> and square degree-loss windows (<code>m &isin; {20, 31, 44}</code>); Fermat-prime (4 known Fermat primes) and prime-pair SRG parameter rigidity; degree bounds for <code>B(3, 14)</code> and <code>B(2, n)</code>; odd gap-6 spectral exclusions eliminating <code>h = 3</code> at <code>N = 41</code> (<code>B(7, 13)</code>) and constraining <code>N = 49, h = 3</code> (<code>B(9, 15)</code>); archived C99 2-block enumerator ruling out 13 tested symmetry configurations across 6 open Book targets.
-        </td>
-        <td>
-          <code>R(B<sub>3</sub>, B<sub>14</sub>) &le; 32</code>, <code>R(B<sub>7</sub>, B<sub>13</sub>) &le; 41</code>, and <code>R(B<sub>9</sub>, B<sub>15</sub>) &le; 49</code> remain open. <code>R(B<sub>4</sub>, B<sub>9</sub>) = 27</code> is credited to <code>tre1d</code> (December 3, 2026) and excluded from novelty claims.
-        </td>
+        <td>All-gap density-1 regular-coloring exclusions; independent re-formalization of Kazuya H&rsquo;s (<code>NeoKazuya</code>, PR #203, Dec 2, 2026) gap-3 non-square theorem and forced regularity within our Goodman-variance framework; unique gap-4 regularity (<code>m = 66</code>); complete gap-5 regular exclusions for <code>m &ne; 1 (mod 4)</code> and square degree-loss windows (<code>m &isin; {20, 31, 44}</code>); Fermat-prime (4 known Fermat primes) and prime-pair SRG parameter rigidity; degree bounds for <code>B(3, 14)</code> and <code>B(2, n)</code>; odd gap-6 spectral exclusions eliminating <code>h = 3</code> at <code>N = 41</code> (<code>B(7, 13)</code>) and constraining <code>N = 49, h = 3</code> (<code>B(9, 15)</code>); archived C99 2-block enumerator ruling out 13 tested symmetry configurations across 6 open Book targets.</td>
+        <td><code>R(B<sub>3</sub>, B<sub>14</sub>) &le; 32</code>, <code>R(B<sub>7</sub>, B<sub>13</sub>) &le; 41</code>, and <code>R(B<sub>9</sub>, B<sub>15</sub>) &le; 49</code> remain open. <code>R(B<sub>4</sub>, B<sub>9</sub>) = 27</code> is credited to J. Yong (Oct 20, 2026, unrefereed, <a href="https://doi.org/10.5281/zenodo.23510386">23510386</a>) and <code>tre1d</code> (Dec 3, 2026, Lean) and excluded from novelty claims.</td>
       </tr>
       <tr>
         <td><strong>Part III</strong><br>Copy-Lift Formalizations &amp; Deletion Surgery<br><code>R(s, t)</code>, <code>R(3, 3, t)</code></td>
         <td>12 modules<br>(37 source files)</td>
-        <td>
-          Pure-kernel Lean 4 formalizations of Beisel&rsquo;s six-copy multicolor lift (Nov 29, 2026, Theorem 1) and <code>jamesal1</code>&rsquo;s ordered six-label lift (<code>ramsey_records</code> v1.1.0, Dec 23, 07:03 UTC), plus new zero-deletion odd-<code>s</code> 5-copy lift (<code>(N, 2t+1, k) &rarr; (5N, 5t, k+3)</code>) and ordered-pentagon (<code>6N &minus; 2|D|</code>) / anti-heptagon (<code>5N &minus; |H|</code>) hitting-set deletion theorems. Reconciles all 47 Lean 4 lower-bound statements (33 unconditional, 14 conditional), including&mdash;to our knowledge as of December 23, 2026&mdash;the first pure-kernel Lean 4 proofs of <code>R(3,3,14) &ge; 277</code> (Beisel), <code>R(5,14) &ge; 277</code>, <code>R(5,15) &ge; 313</code>, and <code>R(5,23) &ge; 661</code> (<code>jamesal1</code> lift / W. Mitchell same-day unchecked uploads), <code>R(5,19) &ge; 469</code> (<code>jamesal1</code>), and <code>R(7,17) &ge; 736</code> (B. Jang, unchecked).
-        </td>
-        <td>
-          <strong>Zero new numerical world records are claimed in Part III (v1.1.0).</strong> Version 1.1.0 withdraws all 14 v1.0.0 record claims after crediting Beisel (Nov 29) for <code>R(3,3,14) &ge; 277</code> and reconciling contemporaneous Dec 23 releases (<code>jamesal1</code> v1.1.0 and W. Mitchell&rsquo;s unchecked uploads).
-        </td>
+        <td>Pure-kernel Lean 4 formalizations of Beisel&rsquo;s six-copy multicolor lift (Nov 29, 2026, Theorem 1) and <code>jamesal1</code>&rsquo;s ordered six-label lift (<code>ramsey_records</code> v1.1.0, Dec 23, 07:03 UTC), plus new zero-deletion odd-<code>s</code> 5-copy lift (<code>(N, 2t+1, k) &rarr; (5N, 5t, k+3)</code>) and ordered-pentagon (<code>6N &minus; 2|D|</code>) / anti-heptagon (<code>5N &minus; |H|</code>) hitting-set deletion theorems. Reconciles all 47 Lean 4 lower-bound statements (33 unconditional, 14 conditional), including 6 selected first-formal candidates in pure-kernel Lean 4 as of December 23, 2026 (<code>R(3,3,14) &ge; 277</code>, <code>R(5,14) &ge; 277</code>, <code>R(5,15) &ge; 313</code>, <code>R(5,19) &ge; 469</code>, <code>R(5,23) &ge; 661</code>, <code>R(7,17) &ge; 736</code>).</td>
+        <td><strong>Zero new numerical world records are claimed in Part III.</strong> Version 1.1.0 withdrew all 14 v1.0.0 record claims after crediting Beisel (Nov 29) and reconciling contemporaneous Dec 23 releases (<code>jamesal1</code> v1.1.0, W. Mitchell, and B. Jang).</td>
       </tr>
     </tbody>
   </table>
 
   <h2>Clean-Room Local Verification</h2>
-  <p>Verify all 113 archived file digests, pinned verification receipts, all 9 Part I <code>graph6</code> witnesses, 37/37 regenerated <code>R(C<sub>4</sub>, B<sub>21</sub>)</code> DIMACS CNFs, both <code>cake_lpr</code> receipts, and Lean source hygiene using only the Python 3 standard library:</p>
+  <p>Verify every archived file digest in <code>SHA256SUMS</code>, pinned verification receipts, all 9 Part I <code>graph6</code> witnesses, 37/37 regenerated <code>R(C<sub>4</sub>, B<sub>21</sub>)</code> DIMACS CNFs, both <code>cake_lpr</code> receipts, and Lean source hygiene using only the Python 3 standard library:</p>
   <pre><code>sha256sum --strict -c SHA256SUMS
 env -i PATH=/usr/bin:/bin python3 -B -OO scripts/verify_all.py</code></pre>
-  <p>Replay all 45 Lean 4.33.1 modules and external kernel verification (zero <code>sorry</code>, zero <code>native_decide</code>, standard axioms <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code> only):</p>
+  <p>Replay all 45 Lean 4.33.1 modules (79 byte-identical source files) and external kernel verification (zero <code>sorry</code>, zero <code>native_decide</code>, standard axioms <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code> only):</p>
   <pre><code>lake build
 lake env leanchecker C4Paper1MasterSynthesis C4Q11DeepObstructions BookPaper2MasterSynthesis OddGap6Exact41And49 ClassicalR5_26AndPaper3Synthesis</code></pre>
 
-  <h2>Attribution &amp; Revision Notice (v1.1.0)</h2>
-  <p>Version 1.1.0 corrects the baseline and attribution of <code>R(3,3,14) &ge; 277</code> to C. J. Beisel (November 29, 2026), withdraws all 14 Part III numerical world-record claims after reconciling contemporaneous December 23 releases (<code>jamesal1/ramsey_records</code> v1.1.0 and W. Mitchell&rsquo;s unchecked uploads), credits Kazuya H (<code>leaps-in-bounds</code> PR #203, December 2, 2026) for the gap-3 non-square theorem in Part II, tightens Part I/II wording, and archives deterministic CNF generators reproducing all 37 <code>R(C<sub>4</sub>, B<sub>21</sub>) = 32</code> CNFs byte-for-byte. This is a preprint series and has not been peer reviewed. AI tools assisted with proof formalization, witness search, verification scripting, and manuscript preparation; the author takes full responsibility for all claims.</p>
+  <h2>Attribution &amp; Revision Notice (v1.2.0)</h2>
+  <p>Version 1.2.0 (December 26, 2026) performs a full Part I prior-art reconciliation following correspondence from Luis Boza Prieto (<a href="https://doi.org/10.5281/zenodo.22086492">10.5281/zenodo.22086492</a>, August 24, 2026): it reclassifies FRS (<code>q &ne; 11</code>), <code>AllT2</code>, <code>t = 3</code>, <code>R(C<sub>4</sub>, B<sub>21</sub>) = 32</code>, <code>R(C<sub>4</sub>, B<sub>41</sub>) = 56</code>, and the six finite witnesses against Boza, F&uuml;redi (1988), Firke et al. (2013), Waddle, Yi Yu, Kawane, Alcantara, Jain, Notario, and Chen&ndash;Zhong, fixes all <code>[LiLP]</code> attribution boundaries, credits J. Yong (<a href="https://doi.org/10.5281/zenodo.23510386">23510386</a>) ahead of <code>tre1d</code> on <code>R(B<sub>4</sub>, B<sub>9</sub>) = 27</code>, and explicitly publishes the genuine preexisting Lean 4 <code>C<sub>4</sub></code>-book advances archived since v1.0.0 in <code>C4OddBooks.lean</code>, <code>C4MersenneAndExact41.lean</code>, and <code>C4BookOffset2And4Infinite.lean</code>. All 79 Lean source files, 9 witnesses, verifiers, CNF generators, C99 enumerator, and legacy verification receipts remain byte-identical to v1.1.0. This is a preprint series and has not been peer reviewed. AI tools assisted with proof formalization, witness search, verification scripting, and manuscript preparation; the author takes full responsibility for all claims.</p>
 </body>
 </html>

@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Exact Quadrilateral-Book and Even-Gap Book Ramsey Values with Pure-Kernel Lean 4 Proofs</title>
-  <meta name="description" content="Machine-checked proofs and independently re-verified witness graphs establishing R(C4, B15) = 25, R(C4, B17) = 28, R(C4, B19) = 30, R(C4, B20) = 31, R(B8, B14) <= 45, and R(B10, B16) = 53.">
-  <meta name="citation_title" content="Exact Quadrilateral-Book and Even-Gap Book Ramsey Values with Pure-Kernel Lean 4 Proofs">
+  <title>Quadrilateral-Book Confirmations and Even-Gap Book Bounds with Lean 4, SAT, and Graph Witnesses</title>
+  <meta name="description" content="Preprint v1.2.0 (8 pages): unconditional pure-kernel Lean 4 bounds R(B8, B14) <= 45 (live [44, 45] with laserbear PR #773) and R(B10, B16) = 53 (paired with laserbear 52v witness), plus independent confirmations of Luis Boza's August 24, 2026 values R(C4, B15) = 25, R(C4, B17) = 28, R(C4, B19) = 30, and R(C4, B20) = 31 (DOI 10.5281/zenodo.22086492).">
+  <meta name="citation_title" content="Quadrilateral-Book Confirmations and Even-Gap Book Bounds with Lean 4, SAT, and Graph Witnesses">
   <meta name="citation_author" content="Hamilton, Christopher">
   <meta name="citation_author_orcid" content="0009-0007-5367-8615">
   <meta name="citation_publication_date" content="2026/12/21">
-  <meta name="citation_doi" content="10.5281/zenodo.25504249">
+  <meta name="citation_doi" content="10.5281/zenodo.25657399">
   <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/book-and-c4-ramsey-20261221/paper2-book-and-c4-ramsey-20261221.pdf">
   <meta name="citation_language" content="en">
-  <meta property="og:title" content="Exact Quadrilateral-Book and Even-Gap Book Ramsey Values with Pure-Kernel Lean 4 Proofs">
+  <meta property="og:title" content="Quadrilateral-Book Confirmations and Even-Gap Book Bounds with Lean 4, SAT, and Graph Witnesses (v1.2.0)">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/book-and-c4-ramsey-20261221/">
   <meta property="og:image" content="https://hamiltoneyeinc.github.io/posts/book-and-c4-ramsey-20261221/visual_proof_card.png">
@@ -20,14 +20,16 @@
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
-    "headline": "Exact Quadrilateral-Book and Even-Gap Book Ramsey Values with Pure-Kernel Lean 4 Proofs",
+    "headline": "Quadrilateral-Book Confirmations and Even-Gap Book Bounds with Lean 4, SAT, and Graph Witnesses",
     "author": {
       "@type": "Person",
       "name": "Christopher Hamilton",
       "sameAs": "https://orcid.org/0009-0007-5367-8615"
     },
     "datePublished": "2026-12-21",
-    "identifier": "https://doi.org/10.5281/zenodo.25504249",
+    "dateModified": "2026-12-26",
+    "version": "1.2.0",
+    "identifier": "https://doi.org/10.5281/zenodo.25657399",
     "license": "https://creativecommons.org/licenses/by/4.0/",
     "url": "https://hamiltoneyeinc.github.io/posts/book-and-c4-ramsey-20261221/"
   }
@@ -40,36 +42,36 @@
     .card { width: 100%; border: 1px solid #ccc; border-radius: 4px; margin: 1rem 0; }
     table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
     th, td { border-top: 1px solid #ddd; padding: 0.5rem 0.6rem; text-align: left; }
-    th { border-top: 2px solid #222; border-bottom: 1px solid #222; }
+    th { border-top: 2px solid #222; border-bottom: 2px solid #222; }
     code { background: #f4f6f8; padding: 0.15rem 0.3rem; border-radius: 3px; font-size: 0.88em; }
     pre { background: #f4f6f8; padding: 0.9rem; overflow-x: auto; border-radius: 4px; }
   </style>
 </head>
 <body>
-  <h1>Exact Quadrilateral-Book and Even-Gap Book Ramsey Values with Pure-Kernel Lean 4 Proofs</h1>
+  <h1>Quadrilateral&ndash;Book Confirmations and Even-Gap Book Bounds with Lean 4, SAT, and Graph Witnesses</h1>
   <div class="meta">
-    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 21, 2026<br>
-    Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.25504249">doi:10.5281/zenodo.25504249</a> &middot;
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 21, 2026 (<strong>v1.2.0</strong>, updated December 26, 2026)<br>
+    Zenodo Permanent DOI (v1.2.0): <a href="https://doi.org/10.5281/zenodo.25657399">doi:10.5281/zenodo.25657399</a> (All versions: <a href="https://doi.org/10.5281/zenodo.25504248">10.5281/zenodo.25504248</a>) &middot;
     Hexagon: <a href="https://hexagonmath.org/abs/2612.05624">2612.05624</a> &middot;
-    <a href="paper2-book-and-c4-ramsey-20261221.pdf">Preprint PDF</a> &middot;
-    <a href="https://github.com/hamiltoneyeinc/book-and-c4-ramsey">GitHub Repository (v1.0.0)</a> &middot;
+    <a href="paper2-book-and-c4-ramsey-20261221.pdf">Preprint PDF (8 pages)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/book-and-c4-ramsey/tree/v1.2.0">GitHub Repository (v1.2.0)</a> &middot;
     <a href="/">Research Index</a>
   </div>
 
-  <img class="card" src="visual_proof_card.png" alt="Summary of six machine-checked quadrilateral-book and even-gap book Ramsey results: R(C4, B15)=25, R(C4, B17)=28, R(C4, B19)=30, R(C4, B20)=31, R(B8, B14)<=45, and R(B10, B16)=53">
+  <img class="card" src="visual_proof_card.png" alt="Summary of v1.2.0: new pure-kernel Lean 4 upper bounds R(B10, B16) <= 53 (paired with laserbear's 52v witness for = 53) and R(B8, B14) <= 45, plus four independent confirmations of Luis Boza (August 24, 2026) on R(C4, B15), R(C4, B17), R(C4, B19), and R(C4, B20).">
 
-  <h2>Summary of Results</h2>
+  <h2>Summary of Results (v1.2.0)</h2>
   <table>
     <thead>
-      <tr><th>Target</th><th>Result</th><th>Upper Bound Basis</th><th>Lower Bound Witness</th></tr>
+      <tr><th>Target</th><th>Result &amp; Classification</th><th>Upper Bound Basis</th><th>Lower Bound Witness</th></tr>
     </thead>
     <tbody>
-      <tr><td>R(C<sub>4</sub>, B<sub>15</sub>)</td><td><strong>= 25</strong></td><td>Lean 4 degree 5/6 root-6 structure (3K<sub>2</sub> + 6 private triples) + dual zero-shared-code <code>cake_lpr</code> SAT refutations</td><td>24v <code>graph6</code> witness (57 edges, max blue common neighbors 14), dual-checked + exhaustive 1-edge mutants</td></tr>
-      <tr><td>R(C<sub>4</sub>, B<sub>17</sub>)</td><td><strong>= 28</strong></td><td>Cited Boza&ndash;Radziszowski (2025) Cor. 10 (&le; 28)</td><td>27v <code>graph6</code> witness (68 edges, max blue common neighbors 16), dual-checked + exhaustive 1-edge mutants</td></tr>
-      <tr><td>R(C<sub>4</sub>, B<sub>19</sub>)</td><td><strong>= 30</strong></td><td>Cited [WuSR] star bound R(C<sub>4</sub>, K<sub>1,19</sub>) = 24 / [BoRa] Cor. 10 + Lean 4 &delta; &ge; 6 counting bound (900 &gt; 870)</td><td>29v <code>graph6</code> witness (74 edges, max blue common neighbors 18), dual-checked + exhaustive 1-edge mutants</td></tr>
-      <tr><td>R(C<sub>4</sub>, B<sub>20</sub>)</td><td><strong>= 31</strong></td><td>Cited [WuSR] star bound R(C<sub>4</sub>, K<sub>1,20</sub>) = 25 / [BoRa] Cor. 10 + Lean 4 6-regular trace impossibility (tr(A<sup>5</sup>) = 7626 &equiv; 1 mod 5)</td><td>30v <code>graph6</code> witness (ER(5) minus an absolute point, 85 edges, max blue common neighbors 19), dual-checked + mutants</td></tr>
-      <tr><td>R(B<sub>8</sub>, B<sub>14</sub>)</td><td><strong>&le; 45</strong></td><td>Unconditional pure-kernel Lean 4.33.1 proof (0 <code>sorry</code>, <code>leanchecker</code> PASS, standard axioms only), tightening [43, 46] to [43, 45]</td><td>Prior lower bound 43</td></tr>
-      <tr><td>R(B<sub>10</sub>, B<sub>16</sub>)</td><td><strong>= 53</strong></td><td>Unconditional pure-kernel Lean 4.33.1 proof (0 <code>sorry</code>, <code>leanchecker</code> PASS, standard axioms only)</td><td>52v 2-block cyclic-shift witness credited to <code>laserbear</code> (Dec 18, 2026), independently re-verified here</td></tr>
+      <tr><td>R(B<sub>10</sub>, B<sub>16</sub>)</td><td><strong>= 53</strong> (New paired exact)</td><td>Unconditional pure-kernel Lean 4.33.1 proof (0 <code>sorry</code>, <code>leanchecker</code> PASS, standard axioms only)</td><td>52v 2-block cyclic-shift witness credited to <code>laserbear</code> (Dec 18, 2026), independently re-verified here</td></tr>
+      <tr><td>R(B<sub>8</sub>, B<sub>14</sub>)</td><td><strong>&le; 45</strong> (New strict upper bound)</td><td>Unconditional pure-kernel Lean 4.33.1 proof (0 <code>sorry</code>, <code>leanchecker</code> PASS), tightening [43, 46] to [43, 45] at release</td><td>Prior LB 43 (<code>laserbear</code>); subsequently tightened to live [44, 45] by <code>laserbear</code> PR #773 (Dec 25, 2026)</td></tr>
+      <tr><td>R(C<sub>4</sub>, B<sub>15</sub>)</td><td><strong>= 25</strong> (Confirmation of Boza Thm. 6.1)</td><td>Lean 4 degree 5/6 root-6 structure (3K<sub>2</sub> + 6 private triples) + dual zero-shared-code <code>cake_lpr</code> SAT refutations (avoiding star-Ramsey premises)</td><td>24v <code>graph6</code> witness (57 edges, canonically isomorphic to Boza Sec. 6), dual-checked + exhaustive 1-edge mutants</td></tr>
+      <tr><td>R(C<sub>4</sub>, B<sub>17</sub>)</td><td><strong>= 28</strong> (Confirmation of Boza Cor. 4.2; also El-Shafie &amp; Basmac&#305;)</td><td>Cited published upper bound &le; 28 ([BoRa], [LiLP]); no Hamilton Lean 4 proof</td><td>27v <code>graph6</code> witness (68 edges, max blue common neighbors 16), dual-checked + exhaustive 1-edge mutants</td></tr>
+      <tr><td>R(C<sub>4</sub>, B<sub>19</sub>)</td><td><strong>= 30</strong> (Confirmation of Boza Cor. 4.2)</td><td>Cited [WuSR] star bound R(C<sub>4</sub>, K<sub>1,19</sub>) = 24 / [BoRa] + Lean 4 &delta; &ge; 6 counting bound (900 &gt; 870)</td><td>29v <code>graph6</code> witness (74 edges, max blue common neighbors 18), dual-checked + exhaustive 1-edge mutants</td></tr>
+      <tr><td>R(C<sub>4</sub>, B<sub>20</sub>)</td><td><strong>= 31</strong> (Confirmation of Boza Cor. 4.2)</td><td>Cited [WuSR] star bound R(C<sub>4</sub>, K<sub>1,20</sub>) = 25 / [BoRa] + Lean 4 trace impossibility (tr(A<sup>5</sup>) = 7626 &equiv; 1 mod 5); unconditional Lean equality later added in companion archive (<a href="https://doi.org/10.5281/zenodo.25657401">25657401</a>)</td><td>30v <code>graph6</code> witness (ER(5) minus an absolute point, 85 edges), dual-checked + mutants</td></tr>
     </tbody>
   </table>
 
@@ -80,7 +82,7 @@ python3 verifiers/verify_paper2_witnesses.py
 python3 verifiers/verify_c4_b15_dual.py</code></pre>
   <p>All Lean 4.33.1 modules under <code>lean/</code> compile with zero <code>sorry</code> placeholders and pass <code>leanchecker</code> using only the standard axioms (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>).</p>
 
-  <h2>Attribution &amp; Scope</h2>
-  <p>For R(B<sub>10</sub>, B<sub>16</sub>) = 53, the 52-vertex (B<sub>10</sub>, B<sub>16</sub>)-free 2-block cyclic-shift lower-bound witness (<code>witnesses/witness_b10_b16_52v.g6</code>) is explicitly credited to <code>laserbear</code> (December 18, 2026, <code>leaps-in-bounds</code>) and independently re-verified here. Upper bounds for R(C<sub>4</sub>, B<sub>17</sub>), R(C<sub>4</sub>, B<sub>19</sub>), and R(C<sub>4</sub>, B<sub>20</sub>) explicitly distinguish cited published star-Ramsey inputs ([WuSR], [BoRa] Corollary 10) from the Lean 4 &delta; &ge; 6 counting and spectral/trace impossibility consequences. This is a preprint and has not been peer reviewed. AI tools assisted with proof formalization, verification scripting, and manuscript preparation.</p>
+  <h2>Attribution &amp; Revision Notice (v1.2.0)</h2>
+  <p>Following correspondence from Luis Boza Prieto regarding his August 24, 2026 Zenodo preprint (<a href="https://doi.org/10.5281/zenodo.22086492">10.5281/zenodo.22086492</a>), revision v1.2.0 (previously titled <em>Exact Quadrilateral-Book and Even-Gap Book Ramsey Values with Pure-Kernel Lean 4 Proofs</em> in v1.0.0 and v1.1.0) reclassifies R(C<sub>4</sub>, B<sub>15</sub>) = 25 (Boza Thm. 6.1 &amp; Cor. 4.1), R(C<sub>4</sub>, B<sub>17</sub>) = 28 (Boza Cor. 4.2; also independently confirmed by El-Shafie Dec 14 and Basmac&#305; Dec 22), R(C<sub>4</sub>, B<sub>19</sub>) = 30, and R(C<sub>4</sub>, B<sub>20</sub>) = 31 (Boza Cor. 4.2) as independent confirmations, records canonical isomorphism of our 24v B<sub>15</sub> witness with Boza Section 6, notes <code>laserbear</code> PR #773 on B(8, 14) &ge; 44, and keeps all Lean proofs, witnesses, verifiers, and <code>receipts/verification_receipt.json</code> byte-identical to v1.0.0. This is a preprint and has not been peer reviewed. AI tools assisted with proof formalization, verification scripting, and manuscript preparation.</p>
 </body>
 </html>

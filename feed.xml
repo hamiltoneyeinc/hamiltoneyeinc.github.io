@@ -4,7 +4,7 @@
   <subtitle>Preprints, software, and corrections. None of the preprints has been peer reviewed.</subtitle>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-23T14:46:00-05:00</updated>
+  <updated>2026-12-26T08:30:00-05:00</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
@@ -13,19 +13,19 @@
   </author>
 
   <entry>
-    <title>Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds</title>
+    <title>Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds (v1.2.0)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/"/>
     <id>https://hamiltoneyeinc.github.io/posts/formal-ramsey-three-families-20261223/</id>
-    <updated>2026-12-23T14:46:00-05:00</updated>
-    <summary>Archive, outside eye care. Three-part preprint series v1.1.0 (9p unified compendium + standalone Parts I, II, III of 4p each), not yet peer reviewed. Backed by 45 zero-sorry Lean 4.33.1 modules, 9 dual-verified graph6 witnesses, reproducible two-encoding cake_lpr LRAT proofs of R(C4, B21) = 32 (37/37 CNFs regenerated from source), negative resolution of FRS 1978 Problem 1 for every remaining open prime power q &gt;= 7 except q = 11 (density 1), composite Mersenne exact closures, R(C4, B41) = 56, off-diagonal Book/SRG parameter rigidity, and 47 copy-lift formalizations (zero Part III numerical records claimed; crediting Beisel, jamesal1, W. Mitchell, B. Jang, and Kazuya H). DOI 10.5281/zenodo.25579345; Hexagon 2612.06640.</summary>
+    <updated>2026-12-26T08:30:00-05:00</updated>
+    <summary>Archive, outside eye care. Three-part preprint series v1.2.0 (11p compendium + standalone Parts I [5p], II [4p], III [4p]), not yet peer reviewed. Explicitly publishes preexisting Lean 4.33.1 C4-book advances in C4OddBooks.lean, C4MersenneAndExact41.lean, and C4BookOffset2And4Infinite.lean (infinite odd sub1 q &gt;= 9 yielding B71=90, B109=132, B155=182 w/ [ZhaCC3]+Boza; uncovered odd sub0 gap 9 &lt;= q &lt;= 189 including B72=91, B110=133, B156=183, 41 non-Mersenne odd prime powers, and composite Mersenne B210=241, B3906=4033; infinite uncovered EvenT4 complement), reconciles prior art crediting Luis Boza (10.5281/zenodo.22086492), Furedi, Firke et al., Chen-Zhong, Kazuya H, J. Yong, tre1d, Beisel, jamesal1, W. Mitchell, and B. Jang, and formalizes 47 copy lifts (zero Part III numerical records claimed). DOI 10.5281/zenodo.25657401 (all versions: 10.5281/zenodo.25574629); Hexagon 2612.06640; q=11 hybrid addendum v1.1.0 DOI 10.5281/zenodo.25657402.</summary>
   </entry>
 
   <entry>
-    <title>Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification</title>
+    <title>Exact Book and Quadrilateral-Book Ramsey Numbers via Spectral Moment Obstructions and Formal Verification (v1.2.0)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/"/>
     <id>https://hamiltoneyeinc.github.io/posts/spectral-book-c4-ramsey-20261222/</id>
-    <updated>2026-12-23T14:46:00-05:00</updated>
-    <summary>Archive, outside eye care. Preprint v1.1.0, not yet peer reviewed. Establishes 9 new exact Ramsey numbers (R(B13,B18)=63, R(B15,B20)=71, R(B18,B23)=83, R(B14,B20)=69, R(B16,B22)=77, R(B18,B24)=85, R(C4,B29)=42, R(C4,B30)=43, R(C4,B31)=44; plus 2 independent derivations of R(B8,B13)=43 and R(B10,B15)=51 credited to latenights054, DOI 10.5281/zenodo.25510270) and 45 new unconditional strict upper-bound improvements (50 Lean 4.33.1 upper bounds total) with 12 archived dual-verified graph6 witnesses. DOI 10.5281/zenodo.25579406; Hexagon 2612.06125.</summary>
+    <updated>2026-12-26T08:30:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.2.0 (12p), not yet peer reviewed. Establishes 7 new exact advances (6 solo book: R(B13,B18)=63, R(B15,B20)=71, R(B18,B23)=83, R(B14,B20)=69, R(B16,B22)=77, R(B18,B24)=85 + upper-bound closure R(C4,B31)=44; plus 4 independent confirmations: B(8,13)=43 and B(10,15)=51 credited to latenights054, DOI 10.5281/zenodo.25510270, and R(C4,B29)=42, R(C4,B30)=43 credited to Luis Boza, DOI 10.5281/zenodo.22086492) and 43 new unconditional strict upper-bound improvements (50 Lean 4.33.1 upper bounds total; 24 exact + 19 upper-only after Adam Henriksson's 17 downstream pairings) with 12 archived dual-verified graph6 witnesses. DOI 10.5281/zenodo.25657400 (all versions: 10.5281/zenodo.25536722); Hexagon 2612.06125.</summary>
   </entry>
 
   <entry>
@@ -33,31 +33,39 @@
     <link href="https://hamiltoneyeinc.github.io/posts/book-ramsey-b410-20261221/"/>
     <id>https://hamiltoneyeinc.github.io/posts/book-ramsey-b410-20261221/</id>
     <updated>2026-12-21T15:50:00-05:00</updated>
-    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Closes R(B4, B10) = 28 via pure-kernel Lean 4 structural and rerooting modules (including B410Cube62Reroot.lean), 160,745 W17 and 10,739 exact Farkas certificates, dual zero-shared-code cake_lpr SAT proofs across all 49 surviving cubes, and an independently re-verified 27-vertex lower-bound witness credited to yowayani517. DOI 10.5281/zenodo.25504251 (Hexagon 2612.05623).</summary>
+    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Closes R(B4, B10) = 28 via pure-kernel Lean 4 structural and rerooting modules (including B410Cube62Reroot.lean closing cube #62 analytically), 160,745 W17 and 10,739 exact Farkas certificates, dual zero-shared-code cake_lpr SAT proofs across all 49 surviving SAT cubes, and an independently re-verified 27-vertex lower-bound witness credited to yowayani517. DOI 10.5281/zenodo.25504251 (Hexagon 2612.05623).</summary>
   </entry>
 
   <entry>
-    <title>Exact Quadrilateral-Book and Even-Gap Book Ramsey Values with Pure-Kernel Lean 4 Proofs</title>
+    <title>Quadrilateral-Book Confirmations and Even-Gap Book Bounds with Lean 4, SAT, and Graph Witnesses (v1.2.0)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/book-and-c4-ramsey-20261221/"/>
     <id>https://hamiltoneyeinc.github.io/posts/book-and-c4-ramsey-20261221/</id>
-    <updated>2026-12-21T15:50:00-05:00</updated>
-    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Establishes R(C4, B15) = 25, R(C4, B17) = 28, R(C4, B19) = 30, R(C4, B20) = 31, R(B8, B14) &lt;= 45, and R(B10, B16) = 53 (pairing unconditional pure-kernel Lean 4 upper bounds with laserbear's Dec 18, 2026 52-vertex witness). DOI 10.5281/zenodo.25504249 (Hexagon 2612.05624).</summary>
+    <updated>2026-12-26T08:30:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.2.0 (8p), not yet peer reviewed. Establishes unconditional pure-kernel Lean 4 bounds R(B8, B14) &lt;= 45 (live [44, 45] with laserbear PR #773) and R(B10, B16) = 53 (paired with laserbear's Dec 18, 2026 52-vertex witness), plus independent confirmations of Luis Boza's (DOI 10.5281/zenodo.22086492) R(C4, B15) = 25, R(C4, B17) = 28, R(C4, B19) = 30, and R(C4, B20) = 31. DOI 10.5281/zenodo.25657399 (all versions: 10.5281/zenodo.25504248; Hexagon 2612.05624).</summary>
   </entry>
 
   <entry>
-    <title>Three Machine-Checked Ramsey Results: R(B6, B12) &lt;= 37, R(B3, B15) = 34 and R(3, 20) &gt;= 113</title>
+    <title>Three Machine-Checked Ramsey Results: R(B6, B12) &lt;= 37, R(B3, B15) = 34 and R(3, 20) &gt;= 113 (v1.1.0)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/ramsey-top3-20261220/"/>
     <id>https://hamiltoneyeinc.github.io/posts/ramsey-top3-20261220/</id>
-    <updated>2026-12-20T18:00:00-05:00</updated>
-    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Pure-kernel Lean 4 proof of R(B6, B12) &lt;= 37, hybrid Lean 4 + dual-encoder cake_lpr exact closure of R(B3, B15) = 34 across 2,836 roots, and three non-isomorphic 112v triangle-free witnesses proving R(3, 20) &gt;= 113. DOI 10.5281/zenodo.25467818 (Hexagon 2612.05195).</summary>
+    <updated>2026-12-26T08:30:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.1.0 (15p), not yet peer reviewed. Pure-kernel Lean 4 proof (11 modules + 3 config files) of R(B6, B12) &lt;= 37, hybrid Lean 4 (15 modules + 3 config files) + dual-encoder cake_lpr exact closure of R(B3, B15) = 34 across 2,836 roots (subsequent pure-Lean confirmation credited to dschobel PR #641), and three non-isomorphic 112v triangle-free witnesses proving R(3, 20) &gt;= 113 (best Dec 20-23; superseded Dec 23 by jamesal1 &gt;= 115). DOI 10.5281/zenodo.25657407 (all versions: 10.5281/zenodo.25467817; Hexagon 2612.05195).</summary>
   </entry>
 
   <entry>
-    <title>Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) &gt;= 137</title>
+    <title>Classical Ramsey Lower Bounds R(6,7) &gt;= 116, R(6,8) &gt;= 138, and R(8,11) &gt;= 461, with Independent Confirmations of R(B4,B7) = 22 and R(B2,B14) = 31 (v1.1.0)</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/ramsey-gold-20261219/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/ramsey-gold-20261219/</id>
+    <updated>2026-12-26T08:30:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.1.0 (15p), not yet peer reviewed. Explicit witnesses for R(6,7) &gt;= 116 (115v), R(6,8) &gt;= 138 (137v; crediting sharpbound Dec 17 ahead of W. Mitchell for &gt;= 136), and Theorem 9 corollary R(8,11) &gt;= 461 (460v), plus independent dual-encoder cake_lpr confirmations of R(B4, B7) = 22 (earliest located: J. Yong Oct 20 unrefereed; R. Varfolomeev Dec 11 / PR #671) and R(B2, B14) = 31 (crediting laserbear PR #603). DOI 10.5281/zenodo.25657403 (all versions: 10.5281/zenodo.25435253; Hexagon 2612.04608).</summary>
+  </entry>
+
+  <entry>
+    <title>Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) &gt;= 137 (v1.1.0)</title>
     <link href="https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/"/>
     <id>https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/</id>
-    <updated>2026-12-18T14:45:00-05:00</updated>
-    <summary>Archive, outside eye care. Preprint v1.0.0, not yet peer reviewed. Two explicit, non-isomorphic, clean-room 136-vertex (6,8)-Ramsey graphs (3,999 and 4,006 red edges; 0 red K6, 0 blue I8) proving R(6,8) &gt;= 137, plus a clean-room 135-vertex witness, 34,270 deduplicated 134-vertex graphs, and a 5-second Python and C++20 verifier. Search strategy guided by December 18 advice from Prof. Brendan D. McKay (ANU). DOI 10.5281/zenodo.25392679 (all versions: 10.5281/zenodo.25392678).</summary>
+    <updated>2026-12-26T08:30:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.1.0 (9p), not yet peer reviewed. Two explicit, non-isomorphic, clean-room 136-vertex (6,8)-Ramsey graphs (3,999 and 4,006 red edges; 0 red K6, 0 blue I8) proving R(6,8) &gt;= 137 (superseded Dec 19 by our 137v witness R(6,8) &gt;= 138), crediting sharpbound Dec 17 ahead of W. Mitchell for &gt;= 136 and Prof. Brendan D. McKay (ANU) for search advice. DOI 10.5281/zenodo.25657406 (all versions: 10.5281/zenodo.25392678).</summary>
   </entry>
 
   <entry>

@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Two explicit 136-vertex (6,8)-Ramsey graphs proving R(6,8) &ge; 137 &mdash; Christopher Hamilton, O.D.</title>
-  <meta name="description" content="Open-access preprint v1.0.0 (not yet peer reviewed): two explicit, non-isomorphic, clean-room 136-vertex (6,8)-Ramsey graphs (3,999 and 4,006 red edges; 0 red K6, 0 blue I8) proving R(6,8) >= 137, with a 5-second Python and C++20 verifier. Zenodo DOI 10.5281/zenodo.25392679.">
+  <meta name="description" content="Open-access preprint v1.1.0 (9 pages, not yet peer reviewed): two explicit, non-isomorphic, clean-room 136-vertex (6,8)-Ramsey graphs (3,999 and 4,006 red edges; 0 red K6, 0 blue I8) proving R(6,8) >= 137 (superseded Dec 19 by our 137v witness R(6,8) >= 138; crediting sharpbound Dec 17 ahead of W. Mitchell for >= 136). Zenodo DOI 10.5281/zenodo.25657406.">
   <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/">
   <meta name="citation_title" content="Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) >= 137 via Blue-Triangle Obstruction Surgery">
   <meta name="citation_author" content="Hamilton, Christopher">
   <meta name="citation_author_orcid" content="0009-0007-5367-8615">
   <meta name="citation_publication_date" content="2026/12/18">
-  <meta name="citation_doi" content="10.5281/zenodo.25392679">
+  <meta name="citation_doi" content="10.5281/zenodo.25657406">
   <meta name="citation_pdf_url" content="https://raw.githubusercontent.com/hamiltoneyeinc/verified-research/main/experiments/ramsey-r68-n136/paper/main.pdf">
   <meta property="og:type" content="article">
   <meta property="og:title" content="Two explicit 136-vertex (6,8)-Ramsey graphs proving R(6,8) &ge; 137">
@@ -23,7 +23,7 @@
   <meta name="twitter:image" content="https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/r68_n136_card.png">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f4e79'/%3E%3Ctext x='16' y='22' font-family='system-ui,sans-serif' font-size='16' font-weight='700' fill='%23ffffff' text-anchor='middle'%3ECH%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="/assets/style.css">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) >= 137 via Blue-Triangle Obstruction Surgery","author":{"@type":"Person","name":"Christopher Hamilton, O.D.","identifier":"https://orcid.org/0009-0007-5367-8615","url":"https://hamiltoneyeinc.github.io/"},"datePublished":"2026-12-18","identifier":"https://doi.org/10.5281/zenodo.25392679","sameAs":["https://doi.org/10.5281/zenodo.25392679","https://doi.org/10.5281/zenodo.25392678","https://zenodo.org/records/25392679","https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/ramsey-r68-n136"],"url":"https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/","image":"https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/r68_n136_card.png","license":"https://creativecommons.org/licenses/by/4.0/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Two Explicit 136-Vertex (6,8)-Ramsey Graphs Proving R(6,8) >= 137 via Blue-Triangle Obstruction Surgery","author":{"@type":"Person","name":"Christopher Hamilton, O.D.","identifier":"https://orcid.org/0009-0007-5367-8615","url":"https://hamiltoneyeinc.github.io/"},"datePublished":"2026-12-18","dateModified":"2026-12-26","version":"1.1.0","identifier":"https://doi.org/10.5281/zenodo.25657406","sameAs":["https://doi.org/10.5281/zenodo.25657406","https://doi.org/10.5281/zenodo.25392678","https://zenodo.org/records/25657406","https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/ramsey-r68-n136"],"url":"https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/","image":"https://hamiltoneyeinc.github.io/posts/ramsey-r68-n136-20261218/r68_n136_card.png","license":"https://creativecommons.org/licenses/by/4.0/"}</script>
 </head>
 <body>
   <header class="site-header">
@@ -40,43 +40,24 @@
 
   <main class="container">
     <div class="meta-line">
-      <span class="badge badge-live">Preprint v1.0.0 &middot; 2026-12-18</span> &middot;
+      <span class="badge badge-live">Preprint v1.1.0 &middot; 2026-12-18 (updated 2026-12-26)</span> &middot;
       Combinatorics &amp; Ramsey Theory (Not Yet Peer Reviewed) &middot; Python + C++20 Verifiers
     </div>
     <h1>Two explicit 136-vertex (6,8)-Ramsey graphs proving R(6,8) &ge; 137</h1>
-    <p class="lead">
-      R(6,8) is the smallest number n such that every graph on n vertices contains a clique of size 6 or an
-      independent set of size 8. This release gives two explicit, non-isomorphic graphs on 136 vertices with
-      neither pattern, proving R(6,8) &ge; 137.
-    </p>
+    <p class="lead">R(6,8) is the smallest number n such that every graph on n vertices contains a clique of size 6 or an independent set of size 8. This release gives two explicit, non-isomorphic graphs on 136 vertices with neither pattern, proving R(6,8) &ge; 137.</p>
 
     <div class="card">
       <img src="r68_n136_card.png" alt="Visual summary of two explicit 136-vertex (6,8)-Ramsey graphs proving R(6,8) >= 137 with 0 red K6 and 0 blue I8" style="width:100%;height:auto;border-radius:8px;margin-bottom:1rem;">
       <h2>Summary</h2>
-      <p>
-        The previous lower bound was R(6,8) &ge; 136, from a 135-vertex graph by W. Mitchell
-        (<code>ramseygraphs.org</code>, <code>6-8-135-1</code>). Before that, Fritz Cremer gave a 134-vertex
-        graph (<code>arXiv:2610.12122</code>) proving R(6,8) &ge; 135.
-      </p>
-      <p>
-        This release also includes an independently found 135-vertex graph and a catalog of 34,270 pairwise
-        non-isomorphic 134-vertex (6,8)-Ramsey graphs deduplicated with <code>nauty</code>.
-      </p>
-      <p style="margin-bottom:0;">
-        <a href="https://doi.org/10.5281/zenodo.25392679">Preprint v1.0.0 (DOI 10.5281/zenodo.25392679)</a> &middot;
-        <a href="https://doi.org/10.5281/zenodo.25392678">All versions (Concept DOI)</a> &middot;
-        <a href="https://raw.githubusercontent.com/hamiltoneyeinc/verified-research/main/experiments/ramsey-r68-n136/paper/main.pdf">PDF</a> &middot;
-        <a href="https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/ramsey-r68-n136">Graphs and verifiers</a> &middot;
-        <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/584">leaps-in-bounds #584 (open pull request)</a>
-      </p>
+      <p><strong>Supersession notice:</strong> This December 18, 2026 bound (R(6,8) &ge; 137) was superseded one day later by our explicit 137-vertex witness proving <strong>R(6,8) &ge; 138</strong> (<a href="/posts/ramsey-gold-20261219/">summary</a>, <a href="https://doi.org/10.5281/zenodo.25657403">DOI 10.5281/zenodo.25657403</a>).</p>
+      <p>The previous lower bound was R(6,8) &ge; 136, first posted by <code>sharpbound</code> (<code>beatarxiv</code> #119, December 17, 2026 15:39:37 UTC) and independently by W. Mitchell (<code>ramseygraphs.org</code>, <code>6-8-135-1</code>, December 18, 2026 03:22:02 UTC). Before that, Fritz Cremer gave a 134-vertex graph (<code>arXiv:2610.12122</code>) proving R(6,8) &ge; 135.</p>
+      <p>This release also includes an independently found 135-vertex graph and a catalog of 34,270 pairwise non-isomorphic 134-vertex (6,8)-Ramsey graphs deduplicated with <code>nauty</code>.</p>
+      <p style="margin-bottom:0;"><a href="https://doi.org/10.5281/zenodo.25657406">Preprint v1.1.0 (DOI 10.5281/zenodo.25657406)</a> &middot; <a href="https://doi.org/10.5281/zenodo.25392678">All versions (Concept DOI)</a> &middot; <a href="https://raw.githubusercontent.com/hamiltoneyeinc/verified-research/main/experiments/ramsey-r68-n136/paper/main.pdf">PDF (9p)</a> &middot; <a href="https://github.com/hamiltoneyeinc/verified-research/tree/main/experiments/ramsey-r68-n136">Graphs and verifiers</a> &middot; <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/584">leaps-in-bounds #584 (merged)</a></p>
     </div>
 
     <div class="card">
       <h2>Key verified witnesses</h2>
-      <p>
-        Red edges are the edges of the graph; blue edges are the non-edges. A red K<sub>6</sub> is a clique of
-        size 6, and a blue I<sub>8</sub> is an independent set of size 8.
-      </p>
+      <p>Red edges are the edges of the graph; blue edges are the non-edges. A red K<sub>6</sub> is a clique of size 6, and a blue I<sub>8</sub> is an independent set of size 8.</p>
       <table>
         <thead>
           <tr><th>Property</th><th>Primary (n = 136)</th><th>Alternate (n = 136)</th><th>Clean-room (n = 135)</th></tr>
@@ -93,58 +74,36 @@
           <tr><td>Monochromatic triangles (Goodman)</td><td>107,670</td><td>107,450</td><td>&ndash;</td></tr>
         </tbody>
       </table>
-      <p>
-        The primary and alternate 136-vertex graphs are not isomorphic: their red edge counts differ (3,999 vs.
-        4,006), and as published their colorings differ on 265 vertex pairs.
-      </p>
+      <p>The primary and alternate 136-vertex graphs are not isomorphic: their red edge counts differ (3,999 vs. 4,006), and as published their colorings differ on 265 vertex pairs.</p>
     </div>
 
     <div class="card">
       <h2>How to verify in under 5 seconds</h2>
       <p>Requires Python 3 (standard library only) and <code>g++</code> with C++20 support:</p>
-      <pre><code>git clone --depth 1 https://github.com/hamiltoneyeinc/verified-research.git &amp;&amp; cd verified-research/experiments/ramsey-r68-n136 &amp;&amp; python3 verifiers/verify_all.py</code></pre>
-      <p>After cloning, the script runs in under 5 seconds and checks:</p>
-      <ul style="margin-bottom:0;">
-        <li>matrix format, zero diagonal, and symmetry;</li>
-        <li>exact equivalence between <code>.g6</code> and adjacency-matrix encodings;</li>
-        <li>exact counts of every red K<sub>1</sub>&ndash;K<sub>6</sub> and blue I<sub>1</sub>&ndash;I<sub>8</sub>;</li>
-        <li>Goodman's triangle identity from vertex degrees;</li>
-        <li>a compiled standalone C++20 verifier;</li>
-        <li>8 negative controls (2 single-edge flips and 6 planted forbidden cliques) that must fail;</li>
-        <li>every release file against <code>MANIFEST.sha256</code>.</li>
-      </ul>
+      <pre><code>git clone --depth 1 https://github.com/hamiltoneyeinc/verified-research.git &amp;&amp; cd verified-research/experiments/ramsey-r68-n136
+sha256sum -c --strict MANIFEST.sha256
+mkdir -p build &amp;&amp; g++ -O3 -std=c++20 -Wall -Wextra -Werror verifiers/indep_cpp_verifier.cpp -o build/indep_cpp_verifier
+./build/indep_cpp_verifier witnesses/witness_n136_primary.txt 136
+./build/indep_cpp_verifier witnesses/witness_n136_alt.txt 136
+python3 ../ramsey-n134-ext-unsat/verifiers/ramsey_v1.py --verify witnesses/witness_n136_primary.txt --s 6 --t 8 --n 136 --exact-count
+python3 ../ramsey-n134-ext-unsat/verifiers/ramsey_v2.py --verify witnesses/witness_n136_primary.g6 --format g6 --s 6 --t 8 --n 136 --exact-count</code></pre>
+      <p>The Zenodo archive (<a href="https://doi.org/10.5281/zenodo.25657406">10.5281/zenodo.25657406</a>) additionally bundles the standalone <code>verify_all.py</code> runner (matrix format, <code>.g6</code> equivalence, exact K<sub>1</sub>&ndash;K<sub>6</sub> / I<sub>1</sub>&ndash;I<sub>8</sub> counts, Goodman&rsquo;s triangle identity, 8 negative controls) and the complete 34,270-graph <code>n = 134</code> catalog.</p>
     </div>
 
     <div class="card">
       <h2>Method, attribution, and limits</h2>
-      <p>
-        The search started from Fritz Cremer's published 134-vertex graph (<code>arXiv:2610.12122</code>) without
-        using W. Mitchell's 135-vertex graph as an input. On December 18, 2026, Prof. Brendan D. McKay
-        (Australian National University) gave search-strategy advice that guided the search from n = 134 to
-        n = 136; the paper and archive metadata credit him explicitly, and any errors remain mine.
-      </p>
-      <p>
-        AI tools assisted with software implementation, search exploration, verification scripting, and manuscript
-        preparation; every reported witness was checked by independent deterministic verifiers, and I take full
-        responsibility for all claims.
-      </p>
+      <p>The search started from Fritz Cremer's published 134-vertex graph (<code>arXiv:2610.12122</code>) without using either <code>sharpbound</code>'s or W. Mitchell's 135-vertex graph as an input. On December 18, 2026, Prof. Brendan D. McKay (Australian National University) gave search-strategy advice that guided the search from n = 134 to n = 136; the paper and archive metadata credit him explicitly, and any errors remain mine.</p>
+      <p>AI tools assisted with software implementation, search exploration, verification scripting, and manuscript preparation; every reported witness was checked by independent deterministic verifiers, and I take full responsibility for all claims.</p>
       <ul style="margin-bottom:0;">
-        <li>This manuscript is a preprint (v1.0.0) and has not been peer reviewed.</li>
-        <li>Subgraph isomorphism against W. Mitchell's 135-vertex graph (<code>ramseygraphs.org</code>, <code>6-8-135-1</code>) has not yet been checked, so containment of Mitchell's graph is not ruled out.</li>
-        <li>This result raises the lower bound only; it says nothing new about the upper bound, and the exact value of R(6,8) remains unknown.</li>
+        <li>This manuscript is a preprint (v1.1.0, revised 2026-12-26) and has not been peer reviewed. All witnesses, verifiers, and C++20 search engines remain byte-identical to v1.0.0.</li>
+        <li>Subgraph isomorphism against <code>sharpbound</code>'s and W. Mitchell's 135-vertex graphs has not been checked, so containment of either 135-vertex graph is not ruled out.</li>
+        <li>This result raises the lower bound only (and was subsequently superseded by our 137-vertex witness proving R(6,8) &ge; 138); it says nothing new about the upper bound, and the exact value of R(6,8) remains unknown.</li>
       </ul>
     </div>
 
     <div class="card">
       <h2>Report an error / Contact</h2>
-      <p style="margin-bottom:0;">
-        To report an error or request companion data, email
-        <a href="mailto:christopherhamiltonresearch@gmail.com">christopherhamiltonresearch@gmail.com</a> or open an
-        issue or discussion in
-        <a href="https://github.com/hamiltoneyeinc/verified-research"><code>hamiltoneyeinc/verified-research</code></a>.
-        Dated corrections are posted at <a href="/#corrections">Corrections</a>.
-        ORCID: <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>.
-      </p>
+      <p style="margin-bottom:0;">To report an error or request companion data, email <a href="mailto:christopherhamiltonresearch@gmail.com">christopherhamiltonresearch@gmail.com</a> or open an issue or discussion in <a href="https://github.com/hamiltoneyeinc/verified-research"><code>hamiltoneyeinc/verified-research</code></a>. Dated corrections are posted at <a href="/#corrections">Corrections</a>. ORCID: <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>.</p>
     </div>
 
     <p><a href="/">&larr; Back to Overview</a></p>

@@ -66,7 +66,7 @@
     <tbody>
       <tr><td>Pure-kernel Lean 4 modules</td><td><code>UniversalRamsey.lean</code>, <code>BurndownWeapons.lean</code>, <code>B410W17Sound.lean</code>, <code>B410Cube62Reroot.lean</code></td><td>Lean 4.33.1, 0 <code>sorry</code>, <code>leanchecker</code> PASS, standard axioms only (<code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>)</td></tr>
       <tr><td>W17 &amp; Farkas reductions</td><td>160,745 W17 certificates + 10,739 exact integer Farkas certificates</td><td>Soundness proved in Lean 4; complete compressed certificate ledgers archived in <code>data/</code></td></tr>
-      <tr><td>Dual zero-shared-code SAT proofs</td><td>All 49 required surviving cubes (including cube #62 closed analytically via <code>B410Cube62Reroot.lean</code>)</td><td>Independent encodings (<code>b410_encA.py</code>, <code>b410_encB.py</code>), <code>cake_lpr</code> verified, positive SAT controls + corrupted-LRAT rejection + 6 sampled cold regenerations matching exact SHA-256 digests</td></tr>
+      <tr><td>Dual zero-shared-code SAT proofs &amp; Cube #62 rerooting</td><td>All 49 required surviving SAT cubes (plus Cube #62 closed analytically via <code>B410Cube62Reroot.lean</code> without SAT)</td><td>Independent encodings (<code>b410_encA.py</code>, <code>b410_encB.py</code>), <code>cake_lpr</code> verified, positive SAT controls + corrupted-LRAT rejection + 6 sampled cold regenerations matching exact SHA-256 digests</td></tr>
       <tr><td>Lower-bound witness</td><td>27-vertex (B<sub>4</sub>, B<sub>10</sub>)-free witness (<code>witness_b410_27v.g6</code>)</td><td>Independently re-verified across all 351 single-edge perturbations (<code>verifiers/verify_paper3_witness.py</code>)</td></tr>
     </tbody>
   </table>
