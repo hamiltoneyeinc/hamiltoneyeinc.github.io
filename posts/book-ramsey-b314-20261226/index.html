@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exact Book Ramsey Numbers R(B4, B10) = 28 and R(B3, B14) = 32 via Flag Algebras, Structural Reduction, and Lean 4 Verification</title>
+  <meta name="description" content="Machine-checked Lean 4.36.0 proofs closing R(B4, B10) = 28 (merged as Leaps in Bounds PR #810) and R(B3, B14) = 32 (8,775 proof modules, submitted as Leaps in Bounds PR #898), with companion Zenodo archive and independent C++20 verification.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/book-ramsey-b314-20261226/">
+  <meta name="citation_title" content="Exact Book Ramsey Numbers R(B_4, B_10) = 28 and R(B_3, B_14) = 32 via Flag Algebras, Structural Reduction, and Lean 4 Verification">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/26">
+  <meta name="citation_doi" content="10.5281/zenodo.25669197">
+  <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/book-ramsey-b314-20261226/Hamilton_2026_Book_Ramsey_B410_B314.pdf">
+  <meta name="citation_language" content="en">
+  <meta property="og:title" content="Exact Book Ramsey Numbers R(B4, B10) = 28 and R(B3, B14) = 32 via Flag Algebras, Structural Reduction, and Lean 4 Verification">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/book-ramsey-b314-20261226/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Exact Book Ramsey Numbers R(B_4, B_10) = 28 and R(B_3, B_14) = 32 via Flag Algebras, Structural Reduction, and Lean 4 Verification",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton",
+      "sameAs": "https://orcid.org/0009-0007-5367-8615"
+    },
+    "datePublished": "2026-12-26",
+    "identifier": "https://doi.org/10.5281/zenodo.25669197",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://hamiltoneyeinc.github.io/posts/book-ramsey-b314-20261226/",
+    "encoding": {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://hamiltoneyeinc.github.io/posts/book-ramsey-b314-20261226/Hamilton_2026_Book_Ramsey_B410_B314.pdf"
+    }
+  }
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 840px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #111; }
+    h1 { font-size: 1.65rem; line-height: 1.25; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.25rem; }
+    .meta { color: #444; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+    th, td { border-top: 1px solid #ddd; padding: 0.5rem 0.6rem; text-align: left; }
+    th { border-top: 2px solid #222; border-bottom: 2px solid #222; }
+    code { background: #f4f6f8; padding: 0.15rem 0.3rem; border-radius: 3px; font-size: 0.88em; }
+    pre { background: #f4f6f8; padding: 0.9rem; overflow-x: auto; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Exact Book Ramsey Numbers R(B<sub>4</sub>, B<sub>10</sub>) = 28 and R(B<sub>3</sub>, B<sub>14</sub>) = 32 via Flag Algebras, Structural Reduction, and Lean 4 Verification</h1>
+  <div class="meta">
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 26, 2026<br>
+    Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.25669197">doi:10.5281/zenodo.25669197</a> (<a href="https://doi.org/10.5281/zenodo.25669196">All versions</a>) &middot;
+    <a href="Hamilton_2026_Book_Ramsey_B410_B314.pdf">Preprint PDF (7p)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/book-ramsey-3-14-lean">GitHub Proof Repository (v1.0.0)</a> &middot;
+    <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/810">Leaps in Bounds PR #810</a> &middot;
+    <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/898">PR #898</a> &middot;
+    <a href="/">Research Index</a>
+  </div>
+
+  <h2>Summary of Verification</h2>
+  <table>
+    <thead>
+      <tr><th>Result</th><th>Scope</th><th>Verification</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>R(B<sub>4</sub>, B<sub>10</sub>) &le; 28</td><td>74 Lean 4.36.0 modules (459,872 B), entry <code>LeapsInBounds.Proofs.B410.upper28</code></td><td>Clean <code>lake build --wfail</code>, upstream <code>scripts/check_lean.lean</code> (1,033.05 s), 74/74 <code>leanchecker</code>, merged as <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/810">Leaps in Bounds PR #810</a></td></tr>
+      <tr><td>R(B<sub>3</sub>, B<sub>14</sub>) &le; 32 structural reduction</td><td>165 Lean 4.36.0 modules (1,002,660 B): <code>noSpoke</code>, <code>noTall</code>, <code>faceRequired_unconditional</code>, <code>upper32_of_maximal_face</code></td><td>165/165 single-module <code>leanchecker</code> PASS; standard axioms only</td></tr>
+      <tr><td>R(B<sub>3</sub>, B<sub>14</sub>) &le; 32 full closure</td><td>8,775 Lean 4.36.0 modules (204,134,725 B) closing all 36 maximal-face roots; entries <code>Search.upper32</code> and <code>Search.upper32_mathlib</code> (<code>Iff.rfl</code> match in <code>StatementMatch.lean</code>)</td><td>Full kernel replay via <code>replays/check_parallel.py</code> (27,949.9 s, peak 19.36 GiB): 3/3 positive checks accepted at 32, 3/3 negative controls rejected by type at 31; axioms <code>[propext, Classical.choice, Quot.sound]</code> only; submitted as <a href="https://github.com/daniel-munro/leaps-in-bounds/pull/898">Leaps in Bounds PR #898</a></td></tr>
+      <tr><td>Independent C++20 closure &amp; 31-vertex control</td><td>Exhaustive C++20 search over all 36 roots plus guided 31-vertex avoiding colouring control</td><td>Excludes all 36 roots at N = 32 in 299.76 s; recovers 31-vertex witness (173 red edges, 77 red triangles, SHA-256 verified); archived in Zenodo deposit <code>25669197</code></td></tr>
+    </tbody>
+  </table>
+
+  <h2>Standalone Local Verification</h2>
+  <pre><code>git clone https://github.com/hamiltoneyeinc/book-ramsey-3-14-lean b314-upper-32
+cd b314-upper-32
+git checkout v1.0.0
+sha256sum -c SHA256SUMS.txt
+lake exe cache get &amp;&amp; lake build &amp;&amp; python3 -B replays/check_parallel.py</code></pre>
+  <p>Pinned proof commit: <code>f74086a976da0a6483af876b1c7fcd275a0614f1</code>. The companion Zenodo archive (<a href="https://doi.org/10.5281/zenodo.25669197">10.5281/zenodo.25669197</a>) contains the 7-page PDF/A-4 manuscript, Typst source, C++20 search and 31-vertex control verification code, and complete SHA-256 manifest.</p>
+
+  <h2>Attribution &amp; Scope</h2>
+  <p>The lower-bound witnesses are not new: the 27-vertex witness establishing R(B<sub>4</sub>, B<sub>10</sub>) &ge; 28 is credited to <code>yowayani517</code> (prior upper bound 29 by R. Varfolomeev), and the 31-vertex witness establishing R(B<sub>3</sub>, B<sub>14</sub>) &ge; 32 (and prior upper bound 33) is credited to <code>laserbear</code> via Leaps in Bounds. Paired with those witnesses, the Lean 4.36.0 upper bounds give the exact values R(B<sub>4</sub>, B<sub>10</sub>) = 28 and R(B<sub>3</sub>, B<sub>14</sub>) = 32. This is a preprint and has not been peer reviewed. Found and formalised with AI agents under the direction of the submitter, who ran the verification checks.</p>
+</body>
+</html>

@@ -4,13 +4,21 @@
   <subtitle>Preprints, software, and corrections. None of the preprints has been peer reviewed.</subtitle>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-26T08:30:00-05:00</updated>
+  <updated>2026-12-26T17:35:00-05:00</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
     <email>christopherhamiltonresearch@gmail.com</email>
     <uri>https://orcid.org/0009-0007-5367-8615</uri>
   </author>
+
+  <entry>
+    <title>Exact Book Ramsey Numbers R(B4, B10) = 28 and R(B3, B14) = 32 via Flag Algebras, Structural Reduction, and Lean 4 Verification</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/book-ramsey-b314-20261226/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/book-ramsey-b314-20261226/</id>
+    <updated>2026-12-26T17:35:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.0.0 (7p), not yet peer reviewed. Proves R(B4, B10) &lt;= 28 in 74 Lean 4.36.0 modules (merged as Leaps in Bounds PR #810) and R(B3, B14) &lt;= 32 across 8,775 Lean 4.36.0 modules (204,134,725 B, standard axioms only, full kernel replay in 27,949.9 s, submitted as Leaps in Bounds PR #898), establishing R(B4, B10) = 28 and R(B3, B14) = 32 with the existing witnesses by yowayani517 and laserbear. DOI 10.5281/zenodo.25669197 (all versions: 10.5281/zenodo.25669196); Lean proof repository https://github.com/hamiltoneyeinc/book-ramsey-3-14-lean (commit f74086a976da0a6483af876b1c7fcd275a0614f1).</summary>
+  </entry>
 
   <entry>
     <title>Formal Ramsey Theory Across Three Families: Quadrilateral-Book Exact Closures, Off-Diagonal Book Rigidity, and Copy-Lift Lower Bounds (v1.2.0)</title>
