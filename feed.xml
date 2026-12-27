@@ -4,13 +4,29 @@
   <subtitle>Preprints, software, and corrections. None of the preprints has been peer reviewed.</subtitle>
   <link href="https://hamiltoneyeinc.github.io/feed.xml" rel="self"/>
   <link href="https://hamiltoneyeinc.github.io/"/>
-  <updated>2026-12-26T17:35:00-05:00</updated>
+  <updated>2026-12-27T13:15:00-05:00</updated>
   <id>https://hamiltoneyeinc.github.io/</id>
   <author>
     <name>Christopher Hamilton, O.D.</name>
     <email>christopherhamiltonresearch@gmail.com</email>
     <uri>https://orcid.org/0009-0007-5367-8615</uri>
   </author>
+
+  <entry>
+    <title>Exact Book Ramsey Number R(B9, B16) = 51 via Projected Eigenlattice Determinants, Six-Vertex Flags, and Lean 4 Verification</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/book-ramsey-9-16-20261227/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/book-ramsey-9-16-20261227/</id>
+    <updated>2026-12-27T13:15:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.0.0 (6p), not yet peer reviewed. Proves R(B9, B16) &lt;= 51 across 1,493 Lean 4.36.0 modules (138,310 lines, 45,921,845 B, standard axioms only, full six-control replay via unmodified scripts/check_lean.lean), establishing R(B9, B16) = 51 with Maksimovic's (2018) strongly regular (50, 21, 8, 9) witness (submitted to Leaps in Bounds by R. Varfolomeev). DOI 10.5281/zenodo.25694288 (all versions: 10.5281/zenodo.25694287); Hexagon 2612.09524 (under review); Lean proof repository https://github.com/hamiltoneyeinc/book-ramsey-9-16-exact-lean (commit 20ef84bfd42b7f26aac4ced92fac50b8b4839c1a).</summary>
+  </entry>
+
+  <entry>
+    <title>Exact Book Ramsey Number R(B9, B15) = 49 via Bordered Spectral Obstructions and Lean 4 Verification</title>
+    <link href="https://hamiltoneyeinc.github.io/posts/book-ramsey-9-15-20261227/"/>
+    <id>https://hamiltoneyeinc.github.io/posts/book-ramsey-9-15-20261227/</id>
+    <updated>2026-12-27T13:15:00-05:00</updated>
+    <summary>Archive, outside eye care. Preprint v1.0.0 (5p), not yet peer reviewed. Proves R(B9, B15) &lt;= 49 across 547 Lean 4.36.0 modules (105,639 lines, 15,404,626 B, standard axioms only, full six-control replay via unmodified scripts/check_lean.lean), establishing R(B9, B15) = 49 with laserbear's 48-vertex avoiding witness. DOI 10.5281/zenodo.25687384 (all versions: 10.5281/zenodo.25687383); Hexagon 2612.09523 (under review); Lean proof repository https://github.com/hamiltoneyeinc/book-ramsey-exact-lean (commit 3afed7b60a1a42b443e7d797b8df0ef1cb57da80).</summary>
+  </entry>
 
   <entry>
     <title>Exact Book Ramsey Numbers R(B4, B10) = 28 and R(B3, B14) = 32 via Flag Algebras, Structural Reduction, and Lean 4 Verification</title>

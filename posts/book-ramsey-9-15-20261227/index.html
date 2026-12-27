@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exact Book Ramsey Number R(B9, B15) = 49 via Bordered Spectral Obstructions and Lean 4 Verification</title>
+  <meta name="description" content="Machine-checked Lean 4.36.0 proof closing R(B9, B15) = 49 across 547 modules (105,639 lines, standard axioms only), tightening Rousseau and Sheehan (1978) to match laserbear's 48-vertex avoiding graph.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/book-ramsey-9-15-20261227/">
+  <meta name="citation_title" content="Exact Book Ramsey Number R(B_9, B_15) = 49 via Bordered Spectral Obstructions and Lean 4 Verification">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/27">
+  <meta name="citation_doi" content="10.5281/zenodo.25687384">
+  <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/book-ramsey-9-15-20261227/Hamilton_2026_Book_Ramsey_B9_B15_49.pdf">
+  <meta name="citation_language" content="en">
+  <meta property="og:title" content="Exact Book Ramsey Number R(B9, B15) = 49 via Bordered Spectral Obstructions and Lean 4 Verification">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/book-ramsey-9-15-20261227/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Exact Book Ramsey Number R(B_9, B_15) = 49 via Bordered Spectral Obstructions and Lean 4 Verification",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton",
+      "sameAs": "https://orcid.org/0009-0007-5367-8615"
+    },
+    "datePublished": "2026-12-27",
+    "identifier": "https://doi.org/10.5281/zenodo.25687384",
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://hamiltoneyeinc.github.io/posts/book-ramsey-9-15-20261227/",
+    "encoding": {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://hamiltoneyeinc.github.io/posts/book-ramsey-9-15-20261227/Hamilton_2026_Book_Ramsey_B9_B15_49.pdf"
+    }
+  }
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 840px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #111; }
+    h1 { font-size: 1.65rem; line-height: 1.25; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.25rem; }
+    .meta { color: #444; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+    th, td { border-top: 1px solid #ddd; padding: 0.5rem 0.6rem; text-align: left; }
+    th { border-top: 2px solid #222; border-bottom: 2px solid #222; }
+    code { background: #f4f6f8; padding: 0.15rem 0.3rem; border-radius: 3px; font-size: 0.88em; }
+    pre { background: #f4f6f8; padding: 0.9rem; overflow-x: auto; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Exact Book Ramsey Number R(B<sub>9</sub>, B<sub>15</sub>) = 49 via Bordered Spectral Obstructions and Lean 4 Verification</h1>
+  <div class="meta">
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 27, 2026<br>
+    Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.25687384">doi:10.5281/zenodo.25687384</a> (<a href="https://doi.org/10.5281/zenodo.25687383">All versions</a>) &middot;
+    Hexagon: <code>2612.09523</code> (submitted, under review) &middot;
+    <a href="Hamilton_2026_Book_Ramsey_B9_B15_49.pdf">Preprint PDF (5p)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/book-ramsey-exact-lean">GitHub Proof Repository (v1.0.0)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/leaps-in-bounds/tree/book-ramsey-9-15-upper-49">Leaps in Bounds Certificate Branch</a> &middot;
+    <a href="/">Research Index</a>
+  </div>
+
+  <h2>Summary of Verification</h2>
+  <table>
+    <thead>
+      <tr><th>Component</th><th>Scope</th><th>Verification</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Bordered spectral reduction</td><td>Commuting 50 &times; 50 matrices <code>T^2 = 65I - 4K</code>, restricting total red degree loss <code>h = sum(23 - d_i)</code> to <code>{3, 5, 7, 9, 11, 13}</code></td><td>Formalized in <code>Degree.lean</code>, <code>Clean.lean</code>, <code>Cycles.lean</code>, and <code>Charge.lean</code></td></tr>
+      <tr><td>All six degree-loss branches</td><td>Losses 5, 7, 13 via Bernstein outer bounds and clean-column projection; losses 9, 11 via algebraic-integer norms on <code>X = (t - 7)/2</code> and 41 integer separating forms; loss 3 via 11 internal deficit shapes and 46 labeled forms</td><td>Discharged unconditionally across 547 Lean 4.36.0 modules (105,639 lines, 15,404,626 bytes)</td></tr>
+      <tr><td>Full kernel &amp; six-control replay</td><td>Entries <code>LeapsInBounds.Proofs.BookRamsey915.upper</code>, <code>upper49_mathlib</code>, and <code>StatementMatch.statement</code> (<code>Iff.rfl</code>) against unmodified upstream <code>LeapsInBounds/Statements/BookRamsey.lean</code></td><td><code>lake build --wfail</code> (0 warnings), 547/547 single-module <code>leanchecker</code>, axioms <code>[propext, Classical.choice, Quot.sound]</code> only, unmodified <code>scripts/check_lean.lean</code> (5,887.0 s / 14.30 GiB literal <code>{}</code>; six-control replay 5,613.0 s / 14.33 GiB: 3/3 order-49 accepted, 3/3 order-48 type-mismatch rejected)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Standalone Local Verification</h2>
+  <pre><code>git clone https://github.com/hamiltoneyeinc/book-ramsey-exact-lean b915-upper-49
+cd b915-upper-49
+git checkout v1.0.0
+sha256sum -c SHA256SUMS.txt
+lake exe cache get &amp;&amp; lake build --wfail &amp;&amp; python3 -B replays/check.py</code></pre>
+  <p>Pinned proof commit: <code>3afed7b60a1a42b443e7d797b8df0ef1cb57da80</code>. The companion Zenodo archive (<a href="https://doi.org/10.5281/zenodo.25687384">10.5281/zenodo.25687384</a>) contains the 5-page manuscript PDF (SHA-256 <code>0ddb769915044afc41d8437483f79e6b911a55b225819da1aef73e9c6cbfc833</code>) and complete MIT-licensed source and replay bundle.</p>
+
+  <h2>Attribution &amp; Scope</h2>
+  <p>The lower-bound witness is not new: the 48-vertex avoiding graph establishing R(B<sub>9</sub>, B<sub>15</sub>) &ge; 49 is credited to <code>laserbear</code> (December 18, 2026, Leaps in Bounds certificate <code>book-ramsey-9-15-lower-49.yml</code>), and the prior classical upper bound R(B<sub>9</sub>, B<sub>15</sub>) &le; 50 is due to Rousseau and Sheehan (1978). Paired with <code>laserbear</code>&rsquo;s 48-vertex witness, our Lean 4.36.0 upper bound R(B<sub>9</sub>, B<sub>15</sub>) &le; 49 establishes the exact value R(B<sub>9</sub>, B<sub>15</sub>) = 49. This is a preprint and has not been peer reviewed. Found and formalised with AI agents under the direction of the author, who ran the verification checks.</p>
+</body>
+</html>

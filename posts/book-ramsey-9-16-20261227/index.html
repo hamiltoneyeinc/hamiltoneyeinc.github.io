@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exact Book Ramsey Number R(B9, B16) = 51 via Projected Eigenlattice Determinants, Six-Vertex Flags, and Lean 4 Verification</title>
+  <meta name="description" content="Machine-checked Lean 4.36.0 proof closing R(B9, B16) = 51 across 1,493 modules (138,310 lines, standard axioms only), tightening Rousseau and Sheehan (1978) to match Maksimovic's strongly regular (50, 21, 8, 9) avoiding graph.">
+  <link rel="canonical" href="https://hamiltoneyeinc.github.io/posts/book-ramsey-9-16-20261227/">
+  <meta name="citation_title" content="Exact Book Ramsey Number R(B_9, B_16) = 51 via Projected Eigenlattice Determinants, Six-Vertex Flags, and Lean 4 Verification">
+  <meta name="citation_author" content="Hamilton, Christopher">
+  <meta name="citation_author_orcid" content="0009-0007-5367-8615">
+  <meta name="citation_publication_date" content="2026/12/27">
+  <meta name="citation_doi" content="10.5281/zenodo.25694288">
+  <meta name="citation_pdf_url" content="https://hamiltoneyeinc.github.io/posts/book-ramsey-9-16-20261227/Hamilton_2026_Book_Ramsey_B9_B16_51.pdf">
+  <meta name="citation_language" content="en">
+  <meta property="og:title" content="Exact Book Ramsey Number R(B9, B16) = 51 via Projected Eigenlattice Determinants, Six-Vertex Flags, and Lean 4 Verification">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://hamiltoneyeinc.github.io/posts/book-ramsey-9-16-20261227/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Exact Book Ramsey Number R(B_9, B_16) = 51 via Projected Eigenlattice Determinants, Six-Vertex Flags, and Lean 4 Verification",
+    "author": {
+      "@type": "Person",
+      "name": "Christopher Hamilton",
+      "sameAs": "https://orcid.org/0009-0007-5367-8615"
+    },
+    "datePublished": "2026-12-27",
+    "identifier": "https://doi.org/10.5281/zenodo.25694288",
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://hamiltoneyeinc.github.io/posts/book-ramsey-9-16-20261227/",
+    "encoding": {
+      "@type": "MediaObject",
+      "encodingFormat": "application/pdf",
+      "contentUrl": "https://hamiltoneyeinc.github.io/posts/book-ramsey-9-16-20261227/Hamilton_2026_Book_Ramsey_B9_B16_51.pdf"
+    }
+  }
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 840px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.6; color: #111; }
+    h1 { font-size: 1.65rem; line-height: 1.25; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 0.25rem; }
+    .meta { color: #444; font-size: 0.95rem; margin-bottom: 1.5rem; }
+    table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+    th, td { border-top: 1px solid #ddd; padding: 0.5rem 0.6rem; text-align: left; }
+    th { border-top: 2px solid #222; border-bottom: 2px solid #222; }
+    code { background: #f4f6f8; padding: 0.15rem 0.3rem; border-radius: 3px; font-size: 0.88em; }
+    pre { background: #f4f6f8; padding: 0.9rem; overflow-x: auto; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Exact Book Ramsey Number R(B<sub>9</sub>, B<sub>16</sub>) = 51 via Projected Eigenlattice Determinants, Six-Vertex Flags, and Lean 4 Verification</h1>
+  <div class="meta">
+    <strong>Christopher Hamilton</strong> (Independent Researcher, ORCID <a href="https://orcid.org/0009-0007-5367-8615">0009-0007-5367-8615</a>) &middot; December 27, 2026<br>
+    Zenodo Archive: <a href="https://doi.org/10.5281/zenodo.25694288">doi:10.5281/zenodo.25694288</a> (<a href="https://doi.org/10.5281/zenodo.25694287">All versions</a>) &middot;
+    Hexagon: <code>2612.09524</code> (submitted, under review) &middot;
+    <a href="Hamilton_2026_Book_Ramsey_B9_B16_51.pdf">Preprint PDF (6p)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/book-ramsey-9-16-exact-lean">GitHub Proof Repository (v1.0.0)</a> &middot;
+    <a href="https://github.com/hamiltoneyeinc/leaps-in-bounds/tree/book-ramsey-9-16-upper-51">Leaps in Bounds Certificate Branch</a> &middot;
+    <a href="/">Research Index</a>
+  </div>
+
+  <h2>Summary of Verification</h2>
+  <table>
+    <thead>
+      <tr><th>Component</th><th>Scope</th><th>Verification</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Bordered spectral &amp; degree reduction</td><td>Commuting 52 &times; 52 matrices <code>C^2 = 76I - 4F</code>, restricting red degrees to <code>D = 24</code>, <code>e &isin; {21, 22, 23}</code>, and clean count <code>h &le; 13</code></td><td>Formalized without flags in <code>Degree.lean</code>, <code>Short.lean</code>, <code>Maximum.lean</code>, <code>Regular.lean</code>, and <code>ZeroRows.lean</code></td></tr>
+      <tr><td>Binary graphs (<code>e = 23</code>)</td><td>All 25 even counts <code>w &isin; [2, 50]</code>: five- and six-vertex flags for <code>w &isin; {2, 4, 6, 8, 10}</code>, counting/variance/norm bounds for <code>w &ge; 24</code>, and spectral-profile + eigenlattice separation for <code>w &isin; {12, 14, 16, 18, 20, 22}</code></td><td>Discharged unconditionally in <code>FlagsClosed.lean</code>, <code>ProfilesAll.lean</code>, and supporting modules</td></tr>
+      <tr><td>Nonbinary graphs (<code>e &isin; {21, 22}</code>) &amp; eigenlattice recurrence</td><td>All 516 <code>e = 21</code> and 235 <code>e = 22</code> histograms via clean-vertex splitting, Blichfeldt&rsquo;s 1929 radial covolume bound, and a <code>2/11</code> rank-one coordinate-section recurrence discharging all 1,000 branches of the final 7 histograms via 35 integer forms</td><td>Discharged unconditionally across 1,493 Lean 4.36.0 modules (138,310 lines, 45,921,845 bytes)</td></tr>
+      <tr><td>Full kernel &amp; six-control replay</td><td>Entries <code>LeapsInBounds.Proofs.BookRamsey916.upper</code>, <code>upper51_mathlib</code>, and parameterized <code>StatementCheck.statement</code> (<code>Iff.rfl</code>) against unmodified upstream <code>LeapsInBounds/Statements/BookRamsey.lean</code></td><td><code>lake build --wfail</code> (9,301 jobs, 0 warnings), 1,493/1,493 single-module <code>leanchecker</code>, axioms <code>[propext, Classical.choice, Quot.sound]</code> only, unmodified <code>scripts/check_lean.lean</code> (5,816.0 s / 11.35 GiB literal <code>{}</code>; six-control replay 5,854.0 s / 11.35 GiB: 3/3 order-51 accepted, 3/3 order-50 type-mismatch rejected)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Standalone Local Verification</h2>
+  <pre><code>git clone https://github.com/hamiltoneyeinc/book-ramsey-9-16-exact-lean b916-upper-51
+cd b916-upper-51
+git checkout v1.0.0
+sha256sum -c SHA256SUMS.txt
+lake exe cache get &amp;&amp; lake build --wfail &amp;&amp; python3 -B replays/check.py</code></pre>
+  <p>Pinned proof commit: <code>20ef84bfd42b7f26aac4ced92fac50b8b4839c1a</code>. The companion Zenodo archive (<a href="https://doi.org/10.5281/zenodo.25694288">10.5281/zenodo.25694288</a>) contains the 6-page manuscript PDF (SHA-256 <code>d0772df84af8462dc1287ec2f98adb504ef1891f698b3bf5cbe65f43a68326f3</code>) and complete MIT-licensed source and replay bundle.</p>
+
+  <h2>Attribution &amp; Scope</h2>
+  <p>The lower-bound witness is not new: the strongly regular <code>(50, 21, 8, 9)</code> avoiding graph establishing R(B<sub>9</sub>, B<sub>16</sub>) &ge; 51 is due to Marija Maksimovi&#263; (2018), submitted to Leaps in Bounds by Ruslan Varfolomeev (<code>book-ramsey-9-16-lower-51.yml</code>), and the prior classical upper bound R(B<sub>9</sub>, B<sub>16</sub>) &le; 52 is due to Rousseau and Sheehan (1978), formalized in Leaps in Bounds by <code>calderaprime</code> via Varfolomeev&rsquo;s <code>BookRamseyCount.counting</code>. Paired with that 50-vertex witness, our Lean 4.36.0 upper bound R(B<sub>9</sub>, B<sub>16</sub>) &le; 51 establishes the exact value R(B<sub>9</sub>, B<sub>16</sub>) = 51. This is a preprint and has not been peer reviewed. Found and formalised with AI agents under the direction of the author, who ran the verification checks.</p>
+</body>
+</html>
